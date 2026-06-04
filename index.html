@@ -3,318 +3,196 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="X-Content-Type-Options" content="nosniff">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'unsafe-inline';">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Bookmaxxing</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Mono:wght@300&display=swap" rel="stylesheet">
+  <title>bookmaxxing.com — For Sale</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --cream: #f7f4ef;
-      --ink: #1a1814;
-      --muted: #9a9186;
-      --border: #e2ddd6;
-      --accent: #c8a96e;
-    }
-
-    *, *::before, *::after {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
-      background: var(--cream);
-      color: var(--ink);
-      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-family: 'DM Sans', sans-serif;
+      background: #f4f1ea;
+      color: #1a1714;
       min-height: 100vh;
-      display: grid;
-      place-items: center;
-      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    #hero {
+      width: calc(100% - 2rem);
+      max-width: 860px;
+      height: 220px;
       position: relative;
       overflow: hidden;
+      border-radius: 10px;
+      margin: 2.5rem auto 0;
+      background: #1a1714;
+    }
+    @media (max-width: 480px) {
+      #hero { height: 160px; margin-top: 1.5rem; }
     }
 
-    /* Subtle paper texture via SVG noise */
-    body::before {
-      content: '';
-      position: fixed;
+    .slide {
+      position: absolute;
       inset: 0;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.025'/%3E%3C/svg%3E");
-      pointer-events: none;
-      z-index: 0;
-      opacity: 0.6;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      transition: opacity 1.4s ease-in-out;
     }
+    .slide.active { opacity: 1; }
 
-    /* Decorative rule lines */
-    body::after {
-      content: '';
-      position: fixed;
-      top: 0; left: 50%;
-      transform: translateX(-50%);
-      width: 1px;
-      height: 100%;
-      background: linear-gradient(to bottom, transparent 0%, var(--border) 20%, var(--border) 80%, transparent 100%);
-      pointer-events: none;
-      z-index: 0;
-      opacity: 0.4;
-    }
-
-    .container {
-      position: relative;
+    #hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, rgba(10,8,6,0.1), rgba(10,8,6,0.52));
       z-index: 1;
-      text-align: center;
-      max-width: 540px;
-      width: 100%;
-      animation: rise 1s cubic-bezier(0.16, 1, 0.3, 1) both;
     }
 
-    @keyframes rise {
-      from { opacity: 0; transform: translateY(18px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-
-    .eyebrow {
-      font-family: 'DM Mono', monospace;
-      font-size: 0.65rem;
-      font-weight: 300;
-      letter-spacing: 0.22em;
+    #caption {
+      position: absolute;
+      bottom: 0.75rem;
+      left: 1rem;
+      font-size: 10px;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 1.8rem;
-      animation: rise 1s 0.1s cubic-bezier(0.16, 1, 0.3, 1) both;
+      color: rgba(255,255,255,0.45);
+      z-index: 2;
+    }
+
+    .content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 2.5rem 1.5rem 4rem;
     }
 
     h1 {
-      font-size: clamp(3rem, 10vw, 4.8rem);
-      font-weight: 300;
-      line-height: 1;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 9vw, 4.5rem);
+      font-weight: 700;
+      line-height: 1.05;
+      margin-bottom: 0.85rem;
+    }
+
+    .sub { font-size: 16px; color: #6b665c; margin-bottom: 0.75rem; }
+
+    .email a {
+      font-size: 16px;
+      color: #1a1714;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .price {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.8rem, 6vw, 3rem);
+      font-weight: 700;
+      margin: 1.25rem 0 1rem;
       letter-spacing: -0.01em;
-      color: var(--ink);
-      margin-bottom: 1.4rem;
-      animation: rise 1s 0.15s cubic-bezier(0.16, 1, 0.3, 1) both;
     }
 
-    h1 em {
-      font-style: italic;
-      color: var(--accent);
-    }
+    /* pills */
+    .pills { display: flex; gap: 10px; justify-content: center; }
 
-    .divider {
-      width: 32px;
-      height: 1px;
-      background: var(--accent);
-      margin: 0 auto 1.6rem;
-      animation: rise 1s 0.2s cubic-bezier(0.16, 1, 0.3, 1) both;
-    }
-
-    .tagline {
-      font-size: 1.15rem;
-      font-weight: 300;
-      line-height: 1.65;
-      color: var(--muted);
-      margin-bottom: 2.8rem;
-      font-style: italic;
-      animation: rise 1s 0.25s cubic-bezier(0.16, 1, 0.3, 1) both;
-    }
-
-    .form-wrap {
-      animation: rise 1s 0.32s cubic-bezier(0.16, 1, 0.3, 1) both;
-    }
-
-    .signup-form {
-      display: flex;
-      gap: 0;
-      border: 1px solid var(--border);
-      border-radius: 2px;
+    .pill {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 15px;
+      font-size: 11px;
+      font-weight: 500;
+      border-radius: 25px;
       overflow: hidden;
-      background: rgba(255,255,255,0.6);
-      backdrop-filter: blur(4px);
-      transition: border-color 0.25s, box-shadow 0.25s;
+      cursor: default;
+      transition: transform 0.2s;
+    }
+    .pill:hover { transform: translateY(-1px); }
+    .pill::before {
+      content: '';
+      position: absolute;
+      top: 0; left: -100%;
+      width: 50%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.5), transparent);
+      transform: skewX(-25deg);
+      animation: shine 2.5s infinite;
+    }
+    @keyframes shine {
+      0%, 100% { left: -100%; }
+      50%       { left: 100%; }
     }
 
-    .signup-form:focus-within {
-      border-color: var(--accent);
-      box-shadow: 0 0 0 3px rgba(200, 169, 110, 0.12);
+    .pill-btc {
+      color: #333;
+      background: linear-gradient(145deg, #ffd700, #ffeb3b);
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1), inset 0 1px 3px rgba(255,255,255,0.4);
     }
-
-    .signup-form input[type="email"] {
-      flex: 1;
-      padding: 0.85rem 1.1rem;
-      border: none;
-      background: transparent;
-      font-family: 'DM Mono', monospace;
-      font-size: 0.78rem;
-      font-weight: 300;
-      color: var(--ink);
-      outline: none;
-      letter-spacing: 0.03em;
+    .pill-usdc {
+      color: #0d2a6e;
+      background: linear-gradient(145deg, #2979ff, #64b5f6);
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1), inset 0 1px 3px rgba(255,255,255,0.3);
     }
-
-    .signup-form input[type="email"]::placeholder {
-      color: var(--muted);
-      opacity: 0.7;
-    }
-
-    .signup-form button {
-      padding: 0.85rem 1.4rem;
-      background: var(--ink);
-      color: var(--cream);
-      border: none;
-      font-family: 'DM Mono', monospace;
-      font-size: 0.65rem;
-      font-weight: 300;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      cursor: pointer;
-      transition: background 0.2s, letter-spacing 0.2s;
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-
-    .signup-form button:hover {
-      background: #3a3530;
-      letter-spacing: 0.2em;
-    }
-
-    .signup-form button:active {
-      background: var(--accent);
-    }
-
-    .honeypot { display: none; }
-
-    .error-message {
-      font-family: 'DM Mono', monospace;
-      font-size: 0.68rem;
-      letter-spacing: 0.04em;
-      color: #b85c38;
-      margin-top: 0.75rem;
-      display: none;
-      animation: rise 0.3s ease both;
-    }
-
-    .success-message {
-      font-family: 'DM Mono', monospace;
-      font-size: 0.72rem;
-      letter-spacing: 0.06em;
-      color: #5c7a5c;
-      margin-top: 0.75rem;
-      display: none;
-      animation: rise 0.3s ease both;
-    }
-
-    footer {
-      position: fixed;
-      bottom: 1.6rem;
-      left: 0; right: 0;
-      text-align: center;
-      font-family: 'DM Mono', monospace;
-      font-size: 0.62rem;
-      font-weight: 300;
-      letter-spacing: 0.1em;
-      color: var(--muted);
-      z-index: 1;
-      animation: rise 1s 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
-    }
-
-    footer a {
-      color: var(--muted);
-      text-decoration: none;
-      transition: color 0.2s;
-    }
-
-    footer a:hover {
-      color: var(--ink);
-    }
-
-    footer .sep {
-      margin: 0 0.5rem;
-      opacity: 0.4;
-    }
-
-    @media (max-width: 480px) {
-      .signup-form {
-        flex-direction: column;
-      }
-      .signup-form button {
-        padding: 0.85rem;
-        border-top: 1px solid var(--border);
-      }
+    .pill-usdc::before {
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.35), transparent);
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <p class="eyebrow">Coming Soon</p>
-    <h1>Book<em>maxxing</em></h1>
-    <div class="divider"></div>
-    <p class="tagline">A new way to maximize<br>your love for books.</p>
 
-    <div class="form-wrap">
-      <form class="signup-form" action="https://formspree.io/f/meokwkoz" method="POST" onsubmit="return handleSubmit(event)">
-        <input type="email" name="email" id="email" placeholder="your@email.com" required autocomplete="off">
-        <input type="text" name="_gotcha" class="honeypot">
-        <input type="hidden" name="form-name" value="bookmaxxing-waitlist">
-        <button type="submit">Notify Me</button>
-      </form>
-      <p class="error-message" id="error-message">Enter a valid email address.</p>
-      <p class="success-message" id="success-message">You're on the list — we'll be in touch.</p>
-    </div>
+<div id="hero">
+  <div id="hero-overlay"></div>
+  <div id="caption"></div>
+</div>
+
+<div class="content">
+  <h1>bookmaxxing.com</h1>
+  <p class="sub">This domain is for sale.</p>
+  <a class="email" href="mailto:tifelabs@gmail.com">tifelabs@gmail.com</a>
+  <p class="price">$100,000 USD</p>
+  <div class="pills">
+    <span class="pill pill-btc"><img src="images/btc.svg" width="14" height="14"> Bitcoin</span>
+    <span class="pill pill-usdc"><img src="images/usdc.svg" width="14" height="14"> USDC</span>
   </div>
+</div>
 
-  <footer>
-    <span>© 2026 Bookmaxxing</span>
-    <span class="sep">·</span>
-    <a href="mailto:tifelabs@gmail.com">Contact</a>
-    <span class="sep">·</span>
-    <a href="./Privacy/">Privacy</a>
-  </footer>
+<script>
+  const imgs = [
+    ['https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=1400&q=80', 'Ancient library'],
+    ['https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1400&q=80', 'Grand library'],
+    ['https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=1400&q=80', 'Old books'],
+    ['https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=1400&q=80', 'Vintage reading'],
+    ['https://images.unsplash.com/photo-1568667256549-094345857637?w=1400&q=80', 'Library shelves'],
+    ['https://images.unsplash.com/photo-1533669955142-6a73332af4db?w=1400&q=80', 'Candlelight reading'],
+    ['https://images.unsplash.com/photo-1532012197267-da84d127e765?w=1400&q=80', 'Mythology'],
+    ['https://images.unsplash.com/photo-1614935151651-0bea6508db6b?w=1400&q=80', 'Science'],
+    ['https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1400&q=80', 'Cosmos'],
+    ['https://images.unsplash.com/photo-1509228468518-180dd4864904?w=1400&q=80', 'Mathematics'],
+    ['https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=1400&q=80', 'Philosophy'],
+    ['https://images.unsplash.com/photo-1604872441539-ef1db9b25f92?w=1400&q=80', 'Philosophers'],
+  ];
 
-  <script>
-    function validateEmail(email) {
-      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(email).toLowerCase().trim());
-    }
+  const hero = document.getElementById('hero');
+  const caption = document.getElementById('caption');
+  const overlay = document.getElementById('hero-overlay');
+  let cur = 0;
 
-    function handleSubmit(event) {
-      const email = document.getElementById('email').value;
-      const err = document.getElementById('error-message');
-      const ok = document.getElementById('success-message');
+  const slides = imgs.map(([url, label], i) => {
+    const el = Object.assign(document.createElement('div'), { className: 'slide' + (i === 0 ? ' active' : '') });
+    el.style.backgroundImage = `url(${url})`;
+    hero.insertBefore(el, overlay);
+    return { el, label };
+  });
 
-      if (!validateEmail(email)) {
-        event.preventDefault();
-        err.style.display = 'block';
-        ok.style.display = 'none';
-        return false;
-      }
+  caption.textContent = slides[0].label;
 
-      err.style.display = 'none';
-
-  
-      event.preventDefault();
-      const form = event.target;
-      const data = new FormData(form);
-
-      fetch(form.action, {
-        method: 'POST',
-        body: data,
-        headers: { 'Accept': 'application/json' }
-      }).then(res => {
-        if (res.ok) {
-          form.style.display = 'none';
-          ok.style.display = 'block';
-        } else {
-          err.textContent = 'Something went wrong. Try again.';
-          err.style.display = 'block';
-        }
-      }).catch(() => {
-        err.textContent = 'Something went wrong. Try again.';
-        err.style.display = 'block';
-      });
-
-      return false;
-    }
-  </script>
+  setInterval(() => {
+    slides[cur].el.classList.remove('active');
+    cur = (cur + 1) % slides.length;
+    slides[cur].el.classList.add('active');
+    caption.textContent = slides[cur].label;
+  }, 3500);
+</script>
 </body>
 </html>
