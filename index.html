@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>bookmaxxing.com — For Sale</title>
+<title>bookmaxxing.com For Sale</title>
+<link rel="icon" type="image/gif" href="images/book3.gif">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
 <style>
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -19,15 +20,12 @@ body {
 #hero {
   width: calc(100% - 2rem);
   max-width: 860px;
-  height: 220px;
+  height: clamp(140px, 28vw, 220px);
   position: relative;
   overflow: hidden;
   border-radius: 10px;
-  margin: 2.5rem auto 0;
+  margin: clamp(1.5rem, 4vw, 2.5rem) auto 0;
   background: #1a1714;
-}
-@media (max-width: 480px) {
-  #hero { height: 160px; margin-top: 1.5rem; }
 }
 .slide {
   position: absolute;
@@ -60,7 +58,7 @@ body {
   flex-direction: column;
   align-items: center;
   text-align: center;
-  padding: 2.5rem 1.5rem 6.5rem;
+  padding: clamp(1.75rem, 5vw, 2.5rem) 1.5rem clamp(3rem, 10vw, 6.5rem);
   max-width: 860px;
   width: 100%;
 }
@@ -85,7 +83,7 @@ h1 {
   margin: 1.25rem 0 1rem;
   letter-spacing: -0.01em;
 }
-.pills { display: flex; gap: 10px; justify-content: center; }
+.pills { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
 .pill {
   position: relative;
   display: inline-flex;
@@ -127,53 +125,41 @@ h1 {
   background: linear-gradient(90deg, transparent, rgba(255,255,255,0.35), transparent);
 }
 
-/* ——— Large Thinker on desktop ——— */
+/* ——— Thinker mark: fully fluid, no breakpoints ——— */
 .thinker-wrap {
   position: absolute;
-  bottom: -6rem;
-  right: -0.1rem;
-  width: 300px;
-  opacity: 0.93;
-  transition: opacity 0.3s ease, transform 0.3s ease;
-}
-.thinker-wrap:hover {
-  opacity: 1;
-  transform: translateY(-4px);
+  bottom: clamp(-5.5rem, -13vw, -2.5rem);
+  right: clamp(0.5rem, 2vw, 1rem);
+  width: clamp(90px, 24vw, 320px);
+  opacity: 0.9;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  pointer-events: none;
 }
 .thinker-wrap img {
   width: 100%;
   height: auto;
   display: block;
   border-radius: 8px;
-  filter: drop-shadow(0 8px 18px rgba(26,23,20,0.22));
+  filter: drop-shadow(0 6px 14px rgba(26,23,20,0.18));
 }
 .thinker-caption {
-  margin-top: 0.4rem;
-  font-size: 10px;
+  margin-top: 0.35rem;
+  font-size: clamp(7px, 1.6vw, 10px);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #8a847a;
   text-align: right;
   line-height: 1.3;
+  white-space: nowrap;
 }
 
-/* Tablet */
-@media (max-width: 900px) {
-  .thinker-wrap { width: 140px; }
-}
-
-/* Mobile */
-@media (max-width: 600px) {
-  .content { padding-bottom: 5rem; }
+@media (max-width: 420px) {
   .thinker-wrap {
-    width: 90px;
-    bottom: 1rem;
-    right: 1rem;
+    bottom: 0.5rem;
+    width: 78px;
+    opacity: 0.85;
   }
-  .thinker-caption { font-size: 8px; }
-}
-@media (max-width: 380px) {
-  .thinker-wrap { width: 72px; }
+  .thinker-caption { display: none; }
 }
 </style>
 </head>
@@ -194,9 +180,7 @@ h1 {
   </div>
 
   <div class="thinker-wrap">
-    <!-- Public-domain Wikimedia image – loads instantly everywhere -->
-    <img src="images/the_thinker.png" 
-         alt="The Thinker by Auguste Rodin">
+    <img src="images/the_thinker.png" alt="The Thinker by Auguste Rodin" width="220" height="260">
     <div class="thinker-caption">The Thinker · Rodin</div>
   </div>
 </div>
