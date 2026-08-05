@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>bookmaxxing.com For Sale</title>
+<title>bookmaxxing.com — For Sale</title>
 <link rel="icon" type="image/gif" href="images/book3.gif">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -125,12 +125,12 @@ h1 {
   background: linear-gradient(90deg, transparent, rgba(255,255,255,0.35), transparent);
 }
 
-/* ——— Thinker mark: fully fluid, no breakpoints ——— */
+/* ——— Thinker mark: fully fluid across all devices, no shrinking breakpoints ——— */
 .thinker-wrap {
   position: absolute;
-  bottom: clamp(-5.5rem, -13vw, -2.5rem);
+  bottom: clamp(-6.5rem, -18vw, -2.5rem);
   right: clamp(0.5rem, 2vw, 1rem);
-  width: clamp(90px, 24vw, 320px);
+  width: clamp(120px, 30vw, 340px);
   opacity: 0.9;
   transition: opacity 0.25s ease, transform 0.25s ease;
   pointer-events: none;
@@ -144,7 +144,7 @@ h1 {
 }
 .thinker-caption {
   margin-top: 0.35rem;
-  font-size: clamp(7px, 1.6vw, 10px);
+  font-size: clamp(8px, 2vw, 10px);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #8a847a;
@@ -153,12 +153,9 @@ h1 {
   white-space: nowrap;
 }
 
-@media (max-width: 420px) {
-  .thinker-wrap {
-    bottom: 0.5rem;
-    width: 78px;
-    opacity: 0.85;
-  }
+/* Hide the caption text on very small phones (it gets too cramped to read),
+   but the image itself keeps scaling fluidly with the clamp() above */
+@media (max-width: 380px) {
   .thinker-caption { display: none; }
 }
 </style>
