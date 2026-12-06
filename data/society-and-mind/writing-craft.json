@@ -1,0 +1,49 @@
+{
+  "title": "Writing and Craft",
+  "see": [
+    "literature",
+    "poetry"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Elements of Style",
+      "creator": "Strunk and White",
+      "year": 1918,
+      "url": "https://www.gutenberg.org/ebooks/37134",
+      "why": "The short guide to clear English prose.",
+      "added": "2026-10-25"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Politics and the English Language",
+      "creator": "George Orwell",
+      "year": 1946,
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/",
+      "why": "Why vague writing makes vague thinking, with rules for fixing it.",
+      "added": "2026-10-25"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Write Simply",
+      "creator": "Paul Graham",
+      "year": 2021,
+      "url": "https://paulgraham.com/simply.html",
+      "why": "Simple words are a courtesy to the reader.",
+      "added": "2026-10-25"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Why I Write",
+      "creator": "George Orwell",
+      "year": 1946,
+      "url": "https://en.wikipedia.org/wiki/Why_I_Write",
+      "why": "Orwell on his four motives for writing.",
+      "added": "2026-10-25"
+    }
+  ]
+}

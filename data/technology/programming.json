@@ -1,0 +1,2252 @@
+{
+  "title": "Programming",
+  "see": [
+    "computer-science",
+    "cryptography"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Crafting Interpreters",
+      "creator": "Robert Nystrom",
+      "year": 2021,
+      "url": "https://craftinginterpreters.com/",
+      "why": "Build two interpreters and discover how programming languages work.",
+      "added": "2026-10-22"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Structure and Interpretation of Computer Programs, Second Edition",
+      "creator": "Harold Abelson, Gerald Jay Sussman, Julie Sussman",
+      "year": 1996,
+      "url": "https://web.mit.edu/6.001/6.037/sicp.pdf",
+      "why": "A free edition of the classic on programming through abstraction.",
+      "added": "2026-10-21"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Operating Systems: Three Easy Pieces",
+      "creator": "Remzi H. Arpaci-Dusseau and Andrea C. Arpaci-Dusseau",
+      "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+      "why": "Understand virtualization, concurrency, and persistent storage through a free textbook.",
+      "added": "2026-10-21"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Beej's Guide to Network Programming",
+      "creator": "Brian Hall",
+      "url": "https://beej.us/guide/bgnet/",
+      "why": "Learn sockets in C through practical explanations and working examples.",
+      "added": "2026-10-21"
+    },
+    {
+      "section": "reading",
+      "type": "letter",
+      "title": "Go To Statement Considered Harmful",
+      "creator": "Edsger W. Dijkstra",
+      "year": 1968,
+      "url": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD02xx/EWD215.html",
+      "why": "A foundational argument for making program execution easier to reason about.",
+      "added": "2026-10-21"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "No Silver Bullet",
+      "creator": "Frederick P. Brooks Jr.",
+      "year": 1987,
+      "url": "https://ieeexplore.ieee.org/document/1663532",
+      "why": "Why software complexity resists simple cures. Publication record; access may be restricted.",
+      "added": "2026-10-21"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "The Law of Leaky Abstractions",
+      "creator": "Joel Spolsky",
+      "year": 2002,
+      "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
+      "why": "Why useful abstractions still require knowledge of what lies underneath.",
+      "added": "2026-10-21"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Reflections on Trusting Trust",
+      "creator": "Ken Thompson",
+      "year": 1984,
+      "url": "https://www.cs.cmu.edu/~rdriley/330/papers/Thompson_1984_ReflectionsonTrustingTrust.pdf",
+      "why": "A compiler can conceal malicious behavior absent from its visible source.",
+      "added": "2026-10-20"
+    },
+    {
+      "section": "reading",
+      "type": "course",
+      "title": "Nand to Tetris",
+      "creator": "Noam Nisan and Shimon Schocken",
+      "url": "https://www.nand2tetris.org/course",
+      "why": "Build a computer through free project instructions and lecture slides.",
+      "added": "2026-10-20"
+    },
+    {
+      "section": "watch",
+      "type": "video",
+      "title": "The Mother of All Demos",
+      "creator": "Douglas Engelbart and the Augmentation Research Center team",
+      "year": 1968,
+      "url": "https://dougengelbart.org/1968Demo",
+      "why": "Watch an ambitious demonstration of interactive computing and collaborative work.",
+      "added": "2026-10-20"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Eloquent JavaScript",
+      "creator": "Marijn Haverbeke",
+      "url": "https://eloquentjavascript.net/",
+      "why": "Learn JavaScript through explanations, exercises, and substantial programming projects.",
+      "added": "2026-10-20"
+    },
+    {
+      "section": "books",
+      "type": "book-series",
+      "title": "You Don't Know JS Yet",
+      "creator": "Kyle Simpson",
+      "url": "https://github.com/getify/You-Dont-Know-JS",
+      "why": "Look beneath familiar syntax to understand JavaScript's underlying mechanisms.",
+      "added": "2026-10-20"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Game Programming Patterns",
+      "creator": "Robert Nystrom",
+      "url": "https://gameprogrammingpatterns.com/contents.html",
+      "why": "Study reusable designs for organizing game code and managing complexity.",
+      "added": "2026-10-20"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "How to Design Programs, Second Edition",
+      "creator": "Matthias Felleisen, Robert Bruce Findler, Matthew Flatt, Shriram Krishnamurthi",
+      "url": "https://htdp.org/2024-11-6/Book/index.html",
+      "why": "Turn problem descriptions into programs using systematic design recipes.",
+      "added": "2026-10-20"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Programming Languages: Application and Interpretation",
+      "creator": "Shriram Krishnamurthi",
+      "url": "https://www.plai.org/",
+      "why": "Explore language design by implementing and examining programming-language features.",
+      "added": "2026-10-19"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Programming and Programming Languages",
+      "creator": "Shriram Krishnamurthi",
+      "url": "https://papl.cs.brown.edu/",
+      "why": "Connect practical program construction with the ideas behind language design.",
+      "added": "2026-10-19"
+    },
+    {
+      "section": "books",
+      "type": "book-series",
+      "title": "Software Foundations",
+      "creator": "Benjamin C. Pierce and collaborators",
+      "url": "https://softwarefoundations.cis.upenn.edu/",
+      "why": "Learn reliable software through machine-checked reasoning and interactive proofs.",
+      "added": "2026-10-19"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Certified Programming with Dependent Types",
+      "creator": "Adam Chlipala",
+      "url": "https://adam.chlipala.net/cpdt/",
+      "why": "Build programs and proofs together using dependent types.",
+      "added": "2026-10-19"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Practical Common Lisp",
+      "creator": "Peter Seibel",
+      "url": "https://gigamonkeys.com/book/",
+      "why": "Learn Lisp through practical applications rather than isolated language features.",
+      "added": "2026-10-19"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Real World Haskell",
+      "creator": "Bryan O'Sullivan, Don Stewart, John Goerzen",
+      "url": "https://book.realworldhaskell.org/",
+      "why": "A historical practical introduction to functional programming with Haskell.",
+      "added": "2026-10-19"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Learn You a Haskell for Great Good!",
+      "creator": "Miran Lipovača",
+      "url": "https://learnyouahaskell.com/chapters",
+      "why": "An illustrated introduction to pure functions, types, and functional composition.",
+      "added": "2026-10-18"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Exploring JavaScript",
+      "creator": "Axel Rauschmayer",
+      "url": "https://exploringjs.com/js/",
+      "why": "Understand JavaScript through precise explanations and carefully chosen examples.",
+      "added": "2026-10-18"
+    },
+    {
+      "section": "books",
+      "type": "handbook",
+      "title": "The TypeScript Handbook",
+      "creator": "TypeScript team",
+      "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+      "why": "Learn how types describe and check JavaScript programs.",
+      "added": "2026-10-18"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Pro Git",
+      "creator": "Scott Chacon and Ben Straub",
+      "url": "https://git-scm.com/book/en/v2",
+      "why": "Understand version control from everyday commands to Git's internal model.",
+      "added": "2026-10-18"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Linux Command Line",
+      "creator": "William Shotts",
+      "url": "https://linuxcommand.org/tlcl.php",
+      "why": "Learn the shell, text processing, and scripting through a free book.",
+      "added": "2026-10-18"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Think Python",
+      "creator": "Allen B. Downey",
+      "url": "https://allendowney.github.io/ThinkPython/",
+      "why": "Develop programming habits through small examples and thoughtful exercises.",
+      "added": "2026-10-18"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Think Java",
+      "creator": "Allen B. Downey and Chris Mayfield",
+      "url": "https://greenteapress.com/wp/think-java-2e/",
+      "why": "Learn Java alongside problem solving and program design.",
+      "added": "2026-10-17"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Think Bayes",
+      "creator": "Allen B. Downey",
+      "url": "https://allendowney.github.io/ThinkBayes2/",
+      "why": "Use executable Python examples to build probabilistic models.",
+      "added": "2026-10-17"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Python Data Science Handbook",
+      "creator": "Jake VanderPlas",
+      "url": "https://jakevdp.github.io/PythonDataScienceHandbook/",
+      "why": "Learn practical numerical programming through notebooks and worked examples.",
+      "added": "2026-10-17"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Automate the Boring Stuff with Python",
+      "creator": "Al Sweigart",
+      "url": "https://automatetheboringstuff.com/",
+      "why": "Write useful scripts for files, spreadsheets, websites, and repetitive work.",
+      "added": "2026-10-17"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Rust Programming Language",
+      "creator": "Steve Klabnik, Carol Nichols, and Rust contributors",
+      "url": "https://doc.rust-lang.org/book/",
+      "why": "Learn ownership, types, error handling, and Rust's approach to safety.",
+      "added": "2026-10-17"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Rustonomicon",
+      "creator": "Rust contributors",
+      "url": "https://doc.rust-lang.org/nomicon/",
+      "why": "Examine unsafe Rust and the responsibilities behind low-level operations.",
+      "added": "2026-10-17"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Embedded Rust Book",
+      "creator": "Rust Embedded Working Group",
+      "url": "https://docs.rust-embedded.org/book/",
+      "why": "Bring Rust's programming model to constrained devices and bare-metal systems.",
+      "added": "2026-10-16"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Dive Into Python 3",
+      "creator": "Mark Pilgrim",
+      "url": "https://diveintopython3.problemsolving.io/",
+      "why": "A historical Python 3 introduction organized around complete examples.",
+      "added": "2026-10-16"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "500 Lines or Less",
+      "creator": "Edited by Michael DiBernardo",
+      "url": "https://aosabook.org/en/index.html",
+      "why": "Study small programs whose authors explain their architectural decisions.",
+      "added": "2026-10-16"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "CS50's Introduction to Computer Science",
+      "creator": "David J. Malan and Harvard University",
+      "url": "https://cs50.harvard.edu/x/",
+      "why": "Learn programming through lectures, problem sets, and a final project.",
+      "added": "2026-10-16"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "CS50's Introduction to Programming with Python",
+      "creator": "David J. Malan and Harvard University",
+      "url": "https://cs50.harvard.edu/python/",
+      "why": "Learn Python through functions, exceptions, testing, files, and objects.",
+      "added": "2026-10-16"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "CS50's Web Programming with Python and JavaScript",
+      "creator": "Harvard University",
+      "url": "https://cs50.harvard.edu/web/",
+      "why": "Build web applications while studying databases, security, and deployment.",
+      "added": "2026-10-16"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "The Missing Semester of Your CS Education",
+      "creator": "Anish Athalye, Jon Gjengset, Jose Javier Gonzalez, and collaborators",
+      "url": "https://missing.csail.mit.edu/",
+      "why": "Learn the developer tools that programming courses often leave unexplained.",
+      "added": "2026-10-15"
+    },
+    {
+      "section": "reading",
+      "type": "course",
+      "title": "Full Stack Open",
+      "creator": "University of Helsinki and collaborators",
+      "url": "https://fullstackopen.com/en/",
+      "why": "Build modern web applications through a substantial exercise-based curriculum.",
+      "added": "2026-10-15"
+    },
+    {
+      "section": "reading",
+      "type": "course",
+      "title": "Python Programming MOOC 2024",
+      "creator": "University of Helsinki",
+      "year": 2024,
+      "url": "https://programming-24.mooc.fi/",
+      "why": "An archived course with extensive introductory and advanced Python exercises.",
+      "added": "2026-10-15"
+    },
+    {
+      "section": "reading",
+      "type": "course",
+      "title": "Java Programming MOOC",
+      "creator": "University of Helsinki",
+      "url": "https://java-programming.mooc.fi/",
+      "why": "An archived Java curriculum built around automatically checked exercises.",
+      "added": "2026-10-15"
+    },
+    {
+      "section": "reading",
+      "type": "course",
+      "title": "The Odin Project: Foundations",
+      "creator": "The Odin Project contributors",
+      "url": "https://www.theodinproject.com/paths/foundations/courses/foundations",
+      "why": "Build web-development foundations through projects and guided independent learning.",
+      "added": "2026-10-15"
+    },
+    {
+      "section": "reading",
+      "type": "course",
+      "title": "The Odin Project: Full Stack JavaScript",
+      "creator": "The Odin Project contributors",
+      "url": "https://www.theodinproject.com/paths/full-stack-javascript",
+      "why": "Follow a project-based path from browser programming to server applications.",
+      "added": "2026-10-15"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Introduction to Computer Science and Programming in Python",
+      "creator": "Ana Bell, Eric Grimson, John Guttag, MIT",
+      "year": 2016,
+      "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/",
+      "why": "Learn computational problem solving through an introductory MIT course.",
+      "added": "2026-10-15"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Introduction to Computational Thinking and Data Science",
+      "creator": "Eric Grimson, John Guttag, Ana Bell, MIT",
+      "year": 2016,
+      "url": "https://ocw.mit.edu/courses/6-0002-introduction-to-computational-thinking-and-data-science-fall-2016/",
+      "why": "Use programs to explore simulation, optimization, and data-driven reasoning.",
+      "added": "2026-10-14"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Performance Engineering of Software Systems",
+      "creator": "Charles Leiserson, Julian Shun, and MIT collaborators",
+      "year": 2018,
+      "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/",
+      "why": "Understand performance through measurement, algorithms, hardware, and parallel execution.",
+      "added": "2026-10-14"
+    },
+    {
+      "section": "reading",
+      "type": "course",
+      "title": "CS 61A: Structure and Interpretation of Computer Programs",
+      "creator": "University of California, Berkeley",
+      "url": "https://cs61a.org/",
+      "why": "Explore abstraction through functions, objects, interpreters, and programming projects.",
+      "added": "2026-10-14"
+    },
+    {
+      "section": "reading",
+      "type": "course",
+      "title": "Composing Programs",
+      "creator": "John DeNero",
+      "url": "https://www.composingprograms.com/",
+      "why": "A free online text connecting Python programming with computational ideas.",
+      "added": "2026-10-14"
+    },
+    {
+      "section": "reading",
+      "type": "course",
+      "title": "Software Carpentry Lessons",
+      "creator": "Software Carpentry and The Carpentries",
+      "url": "https://software-carpentry.org/lessons/",
+      "why": "Learn practical programming, version control, and shell skills for research.",
+      "added": "2026-10-14"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Python: An Informal Introduction",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/tutorial/introduction.html",
+      "why": "Begin with expressions, strings, lists, and simple calculations.",
+      "added": "2026-10-14"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Python: Control Flow and Functions",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html",
+      "why": "Organize decisions, repetition, and reusable behavior.",
+      "added": "2026-10-13"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Python: Data Structures",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "why": "Choose and manipulate lists, tuples, sets, and dictionaries.",
+      "added": "2026-10-13"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Python: Modules",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/tutorial/modules.html",
+      "why": "Split programs into reusable modules and packages.",
+      "added": "2026-10-13"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Python: Input and Output",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/tutorial/inputoutput.html",
+      "why": "Format output and read or write persistent data.",
+      "added": "2026-10-13"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Python: Errors and Exceptions",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/tutorial/errors.html",
+      "why": "Handle failures deliberately instead of hiding them.",
+      "added": "2026-10-13"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Python: Classes",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/tutorial/classes.html",
+      "why": "Understand objects, inheritance, iterators, and generators.",
+      "added": "2026-10-13"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Python: Virtual Environments and Packages",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/tutorial/venv.html",
+      "why": "Separate project dependencies and manage installed packages.",
+      "added": "2026-10-12"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Python: Brief Tour of the Standard Library",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/tutorial/stdlib.html",
+      "why": "Discover useful tools already included with Python.",
+      "added": "2026-10-12"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Python: Standard Library Tour, Part Two",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/tutorial/stdlib2.html",
+      "why": "Explore additional tools for practical application development.",
+      "added": "2026-10-12"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Python pathlib",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/library/pathlib.html",
+      "why": "Work with filesystem paths using dedicated objects.",
+      "added": "2026-10-12"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Python itertools",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/library/itertools.html",
+      "why": "Compose efficient iteration from reusable building blocks.",
+      "added": "2026-10-12"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Python functools",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/library/functools.html",
+      "why": "Explore caching, partial application, and function-oriented utilities.",
+      "added": "2026-10-12"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Python collections",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/library/collections.html",
+      "why": "Find specialized containers beyond ordinary lists and dictionaries.",
+      "added": "2026-10-11"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Python dataclasses",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/library/dataclasses.html",
+      "why": "Define data-oriented classes with less repetitive code.",
+      "added": "2026-10-11"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Python typing",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/library/typing.html",
+      "why": "Describe interfaces and data shapes using type annotations.",
+      "added": "2026-10-11"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Python json",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/library/json.html",
+      "why": "Encode and decode structured data for files and APIs.",
+      "added": "2026-10-11"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Python csv",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/library/csv.html",
+      "why": "Read and write tabular text without hand-parsing delimiters.",
+      "added": "2026-10-11"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Python sqlite3",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/library/sqlite3.html",
+      "why": "Use a relational database directly from Python.",
+      "added": "2026-10-11"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Python logging",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/library/logging.html",
+      "why": "Record application events with configurable levels and destinations.",
+      "added": "2026-10-10"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Python argparse",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/library/argparse.html",
+      "why": "Build command-line interfaces with documented arguments and options.",
+      "added": "2026-10-10"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Python subprocess",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/library/subprocess.html",
+      "why": "Launch external programs and manage their input and output.",
+      "added": "2026-10-10"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Python asyncio",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/library/asyncio.html",
+      "why": "Coordinate asynchronous operations through coroutines and event loops.",
+      "added": "2026-10-10"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Python concurrent.futures",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/library/concurrent.futures.html",
+      "why": "Submit work to thread and process executors.",
+      "added": "2026-10-10"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Python unittest",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/library/unittest.html",
+      "why": "Organize automated tests using Python's built-in framework.",
+      "added": "2026-10-10"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Python unittest.mock",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/library/unittest.mock.html",
+      "why": "Replace collaborators while testing specific program behavior.",
+      "added": "2026-10-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Python pdb",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/library/pdb.html",
+      "why": "Inspect execution with breakpoints, stepping, and interactive evaluation.",
+      "added": "2026-10-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Python Profilers",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/library/profile.html",
+      "why": "Measure where execution time goes before optimizing.",
+      "added": "2026-10-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Python tracemalloc",
+      "creator": "Python documentation contributors",
+      "url": "https://docs.python.org/3/library/tracemalloc.html",
+      "why": "Trace memory allocations and compare usage over time.",
+      "added": "2026-10-09"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Packaging Python Projects",
+      "creator": "Python Packaging Authority",
+      "url": "https://packaging.python.org/en/latest/tutorials/packaging-projects/",
+      "why": "Turn a Python project into an installable distribution.",
+      "added": "2026-10-09"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "JavaScript: Grammar and Types",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types",
+      "why": "Understand declarations, primitive values, and type conversion.",
+      "added": "2026-10-09"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "JavaScript: Control Flow and Error Handling",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Control_flow_and_error_handling",
+      "why": "Express decisions and handle exceptional execution paths.",
+      "added": "2026-10-09"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "JavaScript: Loops and Iteration",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration",
+      "why": "Compare ways to repeat operations and traverse data.",
+      "added": "2026-10-08"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "JavaScript: Functions",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions",
+      "why": "Understand function definitions, scope, arguments, and recursion.",
+      "added": "2026-10-08"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "JavaScript: Expressions and Operators",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_operators",
+      "why": "Learn how operations combine values and produce results.",
+      "added": "2026-10-08"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "JavaScript: Numbers and Strings",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Numbers_and_strings",
+      "why": "Work with numeric values and textual data.",
+      "added": "2026-10-08"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "JavaScript: Representing Dates and Times",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Representing_dates_times",
+      "why": "Explore date handling and the complications of time representation.",
+      "added": "2026-10-08"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "JavaScript: Regular Expressions",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions",
+      "why": "Describe text patterns for searching, matching, and replacement.",
+      "added": "2026-10-08"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "JavaScript: Indexed Collections",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections",
+      "why": "Explore arrays and other position-based collections.",
+      "added": "2026-10-07"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "JavaScript: Keyed Collections",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Keyed_collections",
+      "why": "Choose maps and sets for key-based data organization.",
+      "added": "2026-10-07"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "JavaScript: Working with Objects",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects",
+      "why": "Build and examine objects, properties, and methods.",
+      "added": "2026-10-07"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "JavaScript: Using Classes",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_classes",
+      "why": "Organize object behavior using JavaScript's class syntax.",
+      "added": "2026-10-07"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "JavaScript: Using Promises",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises",
+      "why": "Compose asynchronous operations and propagate failures.",
+      "added": "2026-10-07"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "JavaScript: Iterators and Generators",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_generators",
+      "why": "Create custom iteration and sequences produced on demand.",
+      "added": "2026-10-07"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "JavaScript: Modules",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules",
+      "why": "Organize code through explicit imports and exports.",
+      "added": "2026-10-06"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "JavaScript: Closures",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures",
+      "why": "Understand functions that retain access to surrounding bindings.",
+      "added": "2026-10-06"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "JavaScript: Memory Management",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Memory_management",
+      "why": "Understand allocation, reachability, garbage collection, and memory leaks.",
+      "added": "2026-10-06"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "JavaScript: Inheritance and the Prototype Chain",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain",
+      "why": "Look beneath classes to JavaScript's prototype-based object model.",
+      "added": "2026-10-06"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Using the Fetch API",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch",
+      "why": "Request remote resources and handle responses in browser code.",
+      "added": "2026-10-06"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Introduction to Events",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events",
+      "why": "Make interfaces respond to user actions and browser events.",
+      "added": "2026-10-06"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Introduction to the DOM",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction",
+      "why": "Understand the programmable tree representing a web document.",
+      "added": "2026-10-05"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Using Web Workers",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers",
+      "why": "Run background JavaScript without blocking the main interface thread.",
+      "added": "2026-10-05"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Using IndexedDB",
+      "creator": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB",
+      "why": "Store structured application data in the browser.",
+      "added": "2026-10-05"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "TypeScript: The Basics",
+      "creator": "TypeScript team",
+      "url": "https://www.typescriptlang.org/docs/handbook/2/basic-types.html",
+      "why": "See how type checking fits into JavaScript development.",
+      "added": "2026-10-05"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "TypeScript: Everyday Types",
+      "creator": "TypeScript team",
+      "url": "https://www.typescriptlang.org/docs/handbook/2/everyday-types.html",
+      "why": "Describe common values, arrays, objects, and unions.",
+      "added": "2026-10-05"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "TypeScript: Narrowing",
+      "creator": "TypeScript team",
+      "url": "https://www.typescriptlang.org/docs/handbook/2/narrowing.html",
+      "why": "Use program logic to refine possible value types.",
+      "added": "2026-10-05"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "TypeScript: More on Functions",
+      "creator": "TypeScript team",
+      "url": "https://www.typescriptlang.org/docs/handbook/2/functions.html",
+      "why": "Type callbacks, generics, overloads, and function parameters.",
+      "added": "2026-10-04"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "TypeScript: Object Types",
+      "creator": "TypeScript team",
+      "url": "https://www.typescriptlang.org/docs/handbook/2/objects.html",
+      "why": "Model object shapes and reusable structural contracts.",
+      "added": "2026-10-04"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "React Quick Start",
+      "creator": "React contributors",
+      "url": "https://react.dev/learn",
+      "why": "Learn components, rendering, events, state, and shared data.",
+      "added": "2026-10-04"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Thinking in React",
+      "creator": "React contributors",
+      "url": "https://react.dev/learn/thinking-in-react",
+      "why": "Translate a user interface into components and minimal state.",
+      "added": "2026-10-04"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Hello, Cargo!",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch01-03-hello-cargo.html",
+      "why": "Create, build, and run a Cargo-managed project.",
+      "added": "2026-10-04"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Programming a Guessing Game",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch02-00-guessing-game-tutorial.html",
+      "why": "Learn core Rust ideas through a complete small program.",
+      "added": "2026-10-04"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Variables and Mutability",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html",
+      "why": "Distinguish immutable bindings, mutable values, and shadowing.",
+      "added": "2026-10-04"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Data Types",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch03-02-data-types.html",
+      "why": "Explore scalar and compound types before designing data structures.",
+      "added": "2026-10-03"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Functions",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch03-03-how-functions-work.html",
+      "why": "Understand parameters, expressions, statements, and return values.",
+      "added": "2026-10-03"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Control Flow",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch03-05-control-flow.html",
+      "why": "Use conditional expressions and different forms of looping.",
+      "added": "2026-10-03"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: What Is Ownership?",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html",
+      "why": "Understand the central rules governing values and memory.",
+      "added": "2026-10-03"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: References and Borrowing",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html",
+      "why": "Access values without transferring ownership.",
+      "added": "2026-10-03"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: The Slice Type",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch04-03-slices.html",
+      "why": "Refer to contiguous portions of collections safely.",
+      "added": "2026-10-03"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Defining and Instantiating Structs",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch05-01-defining-structs.html",
+      "why": "Group related data into meaningful custom types.",
+      "added": "2026-10-02"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Method Syntax",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch05-03-method-syntax.html",
+      "why": "Attach behavior and associated functions to types.",
+      "added": "2026-10-02"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Defining an Enum",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch06-01-defining-an-enum.html",
+      "why": "Represent alternatives explicitly instead of relying on conventions.",
+      "added": "2026-10-02"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: The match Control Flow Construct",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch06-02-match.html",
+      "why": "Handle possible values through exhaustive pattern matching.",
+      "added": "2026-10-02"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Concise Control Flow with if let",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch06-03-if-let.html",
+      "why": "Express focused pattern matching without unnecessary branches.",
+      "added": "2026-10-02"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Packages, Crates, and Modules",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch07-00-managing-growing-projects-with-packages-crates-and-modules.html",
+      "why": "Organize growing projects and control access to implementation details.",
+      "added": "2026-10-02"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Storing Lists of Values with Vectors",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch08-01-vectors.html",
+      "why": "Work with growable sequences while respecting borrowing rules.",
+      "added": "2026-10-01"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Storing UTF-8 Encoded Text with Strings",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch08-02-strings.html",
+      "why": "Understand why text cannot always be indexed like bytes.",
+      "added": "2026-10-01"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Storing Keys and Values with Hash Maps",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch08-03-hash-maps.html",
+      "why": "Associate keys with values and manage ownership during lookup.",
+      "added": "2026-10-01"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Unrecoverable Errors with panic!",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch09-01-unrecoverable-errors-with-panic.html",
+      "why": "Understand panics, unwinding, and unrecoverable failures.",
+      "added": "2026-10-01"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Recoverable Errors with Result",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch09-02-recoverable-errors-with-result.html",
+      "why": "Represent failure explicitly and propagate it with less boilerplate.",
+      "added": "2026-10-01"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Generic Data Types",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch10-01-syntax.html",
+      "why": "Write reusable definitions parameterized over types.",
+      "added": "2026-10-01"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Traits",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch10-02-traits.html",
+      "why": "Describe shared behavior and constrain generic programs.",
+      "added": "2026-09-30"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Validating References with Lifetimes",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch10-03-lifetime-syntax.html",
+      "why": "Describe reference relationships that prevent dangling access.",
+      "added": "2026-09-30"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Writing Automated Tests",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch11-00-testing.html",
+      "why": "Write assertions and organize unit and integration tests.",
+      "added": "2026-09-30"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Closures",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch13-01-closures.html",
+      "why": "Use anonymous functions that capture their surrounding environment.",
+      "added": "2026-09-30"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Processing Items with Iterators",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch13-02-iterators.html",
+      "why": "Transform sequences using composable, lazy operations.",
+      "added": "2026-09-30"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Smart Pointers",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch15-00-smart-pointers.html",
+      "why": "Explore heap allocation, shared ownership, and interior mutability.",
+      "added": "2026-09-30"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Using Threads",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch16-01-threads.html",
+      "why": "Run code concurrently while understanding ownership across threads.",
+      "added": "2026-09-29"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Message Passing",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch16-02-message-passing.html",
+      "why": "Coordinate concurrent work by sending values through channels.",
+      "added": "2026-09-29"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Rust: Shared-State Concurrency",
+      "creator": "Rust Book contributors",
+      "url": "https://doc.rust-lang.org/book/ch16-03-shared-state.html",
+      "why": "Protect shared data using synchronization and ownership.",
+      "added": "2026-09-29"
+    },
+    {
+      "section": "reading",
+      "type": "interactive",
+      "title": "A Tour of Go",
+      "creator": "Go team",
+      "url": "https://go.dev/tour/",
+      "why": "Explore Go syntax, interfaces, generics, and concurrency interactively.",
+      "added": "2026-09-29"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Effective Go",
+      "creator": "Go team",
+      "url": "https://go.dev/doc/effective_go",
+      "why": "Learn established idioms for clear Go programs.",
+      "added": "2026-09-29"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Go: Getting Started",
+      "creator": "Go team",
+      "url": "https://go.dev/doc/tutorial/getting-started",
+      "why": "Write and run a first Go program.",
+      "added": "2026-09-29"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Go: Create a Module",
+      "creator": "Go team",
+      "url": "https://go.dev/doc/tutorial/create-module",
+      "why": "Package reusable code inside a Go module.",
+      "added": "2026-09-28"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Go: Return and Handle an Error",
+      "creator": "Go team",
+      "url": "https://go.dev/doc/tutorial/handle-errors",
+      "why": "Add explicit failure reporting to a reusable function.",
+      "added": "2026-09-28"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Go: Add a Test",
+      "creator": "Go team",
+      "url": "https://go.dev/doc/tutorial/add-a-test",
+      "why": "Check function behavior using Go's testing tools.",
+      "added": "2026-09-28"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Go: Getting Started with Generics",
+      "creator": "Go team",
+      "url": "https://go.dev/doc/tutorial/generics",
+      "why": "Write functions that work across multiple compatible types.",
+      "added": "2026-09-28"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Go: Multi-Module Workspaces",
+      "creator": "Go team",
+      "url": "https://go.dev/doc/tutorial/workspaces",
+      "why": "Develop related modules together in one workspace.",
+      "added": "2026-09-28"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Go: Getting Started with Fuzzing",
+      "creator": "Go team",
+      "url": "https://go.dev/doc/tutorial/fuzz",
+      "why": "Discover surprising inputs through automated exploration.",
+      "added": "2026-09-28"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Go: Accessing a Relational Database",
+      "creator": "Go team",
+      "url": "https://go.dev/doc/tutorial/database-access",
+      "why": "Connect application code to SQL queries and results.",
+      "added": "2026-09-28"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Go: Writing Web Applications",
+      "creator": "Go team",
+      "url": "https://go.dev/doc/articles/wiki/",
+      "why": "Build a small web application with handlers and templates.",
+      "added": "2026-09-27"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Go: Managing Dependencies",
+      "creator": "Go team",
+      "url": "https://go.dev/doc/modules/managing-dependencies",
+      "why": "Understand how modules declare and resolve dependencies.",
+      "added": "2026-09-27"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "The Go Memory Model",
+      "creator": "Go team",
+      "url": "https://go.dev/ref/mem",
+      "why": "Understand the guarantees governing shared-memory interactions.",
+      "added": "2026-09-27"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Go: Data Race Detector",
+      "creator": "Go team",
+      "url": "https://go.dev/doc/articles/race_detector",
+      "why": "Find conflicting memory accesses during program execution.",
+      "added": "2026-09-27"
+    },
+    {
+      "section": "reading",
+      "type": "article",
+      "title": "Go Concurrency Patterns: Pipelines and Cancellation",
+      "creator": "Sameer Ajmani",
+      "url": "https://go.dev/blog/pipelines",
+      "why": "Compose concurrent stages while handling cancellation and blocked work.",
+      "added": "2026-09-27"
+    },
+    {
+      "section": "reading",
+      "type": "article",
+      "title": "Go Concurrency Patterns: Context",
+      "creator": "Sameer Ajmani",
+      "url": "https://go.dev/blog/context",
+      "why": "Carry deadlines, cancellation, and request-scoped values across operations.",
+      "added": "2026-09-27"
+    },
+    {
+      "section": "reading",
+      "type": "article",
+      "title": "Error Handling and Go",
+      "creator": "Andrew Gerrand",
+      "url": "https://go.dev/blog/error-handling-and-go",
+      "why": "Understand errors as values rather than exceptional control flow.",
+      "added": "2026-09-26"
+    },
+    {
+      "section": "reading",
+      "type": "article",
+      "title": "Go Slices: Usage and Internals",
+      "creator": "Andrew Gerrand",
+      "url": "https://go.dev/blog/slices-intro",
+      "why": "Understand the relationship between slices and backing arrays.",
+      "added": "2026-09-26"
+    },
+    {
+      "section": "reading",
+      "type": "article",
+      "title": "Go Maps in Action",
+      "creator": "Andrew Gerrand",
+      "url": "https://go.dev/blog/maps",
+      "why": "Use maps while understanding their behavior and limitations.",
+      "added": "2026-09-26"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Go testing Package",
+      "creator": "Go team",
+      "url": "https://pkg.go.dev/testing",
+      "why": "Explore tools for tests, benchmarks, examples, and fuzz targets.",
+      "added": "2026-09-26"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Beej's Guide to C Programming",
+      "creator": "Brian Hall",
+      "url": "https://beej.us/guide/bgc/",
+      "why": "Learn C through approachable explanations and practical examples.",
+      "added": "2026-09-26"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "GNU C Language Manual",
+      "creator": "GNU Project",
+      "url": "https://www.gnu.org/software/c-intro-and-ref/manual/html_node/",
+      "why": "Study C syntax, expressions, types, pointers, and program structure.",
+      "added": "2026-09-26"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "GNU C Library Manual",
+      "creator": "GNU Project",
+      "url": "https://www.gnu.org/software/libc/manual/html_node/",
+      "why": "Explore library facilities used by C programs on GNU systems.",
+      "added": "2026-09-25"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "GCC Command Options",
+      "creator": "GCC contributors",
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Invoking-GCC.html",
+      "why": "Understand compilation, diagnostics, optimization, and linking options.",
+      "added": "2026-09-25"
+    },
+    {
+      "section": "reading",
+      "type": "manual",
+      "title": "Debugging with GDB",
+      "creator": "GNU Project",
+      "url": "https://sourceware.org/gdb/current/onlinedocs/gdb.html/",
+      "why": "Inspect running programs, stack frames, variables, and failures.",
+      "added": "2026-09-25"
+    },
+    {
+      "section": "reading",
+      "type": "manual",
+      "title": "Clang User's Manual",
+      "creator": "LLVM Project",
+      "url": "https://clang.llvm.org/docs/UsersManual.html",
+      "why": "Explore compiler behavior, diagnostics, and language-support options.",
+      "added": "2026-09-25"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "AddressSanitizer",
+      "creator": "LLVM Project",
+      "url": "https://clang.llvm.org/docs/AddressSanitizer.html",
+      "why": "Detect memory-access errors during instrumented program execution.",
+      "added": "2026-09-25"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "UndefinedBehaviorSanitizer",
+      "creator": "LLVM Project",
+      "url": "https://clang.llvm.org/docs/UndefinedBehaviorSanitizer.html",
+      "why": "Find selected forms of undefined behavior at runtime.",
+      "added": "2026-09-25"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "ThreadSanitizer",
+      "creator": "LLVM Project",
+      "url": "https://clang.llvm.org/docs/ThreadSanitizer.html",
+      "why": "Detect data races in instrumented multithreaded programs.",
+      "added": "2026-09-24"
+    },
+    {
+      "section": "reading",
+      "type": "guidelines",
+      "title": "C++ Core Guidelines",
+      "creator": "Bjarne Stroustrup, Herb Sutter, and contributors",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "why": "Study principles for safer and more maintainable C++.",
+      "added": "2026-09-24"
+    },
+    {
+      "section": "reading",
+      "type": "guidelines",
+      "title": "C++ Core Guidelines: Philosophy",
+      "creator": "C++ Core Guidelines contributors",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-philosophy",
+      "why": "Begin with the reasoning behind modern C++ design advice.",
+      "added": "2026-09-24"
+    },
+    {
+      "section": "reading",
+      "type": "guidelines",
+      "title": "C++ Core Guidelines: Interfaces",
+      "creator": "C++ Core Guidelines contributors",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-interfaces",
+      "why": "Design boundaries that communicate requirements and ownership.",
+      "added": "2026-09-24"
+    },
+    {
+      "section": "reading",
+      "type": "guidelines",
+      "title": "C++ Core Guidelines: Functions",
+      "creator": "C++ Core Guidelines contributors",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-functions",
+      "why": "Write functions with clear responsibilities and parameter semantics.",
+      "added": "2026-09-24"
+    },
+    {
+      "section": "reading",
+      "type": "guidelines",
+      "title": "C++ Core Guidelines: Classes and Hierarchies",
+      "creator": "C++ Core Guidelines contributors",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-class",
+      "why": "Organize invariants, object behavior, and inheritance deliberately.",
+      "added": "2026-09-24"
+    },
+    {
+      "section": "reading",
+      "type": "guidelines",
+      "title": "C++ Core Guidelines: Resource Management",
+      "creator": "C++ Core Guidelines contributors",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-resource",
+      "why": "Use ownership and lifetimes to manage resources reliably.",
+      "added": "2026-09-23"
+    },
+    {
+      "section": "reading",
+      "type": "guidelines",
+      "title": "C++ Core Guidelines: Expressions and Statements",
+      "creator": "C++ Core Guidelines contributors",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-expr",
+      "why": "Avoid subtle mistakes in ordinary C++ expressions and control flow.",
+      "added": "2026-09-23"
+    },
+    {
+      "section": "reading",
+      "type": "guidelines",
+      "title": "C++ Core Guidelines: Templates and Generic Programming",
+      "creator": "C++ Core Guidelines contributors",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-templates",
+      "why": "Design generic interfaces with meaningful requirements.",
+      "added": "2026-09-23"
+    },
+    {
+      "section": "reading",
+      "type": "guidelines",
+      "title": "C++ Core Guidelines: Concurrency and Parallelism",
+      "creator": "C++ Core Guidelines contributors",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-concurrency",
+      "why": "Reason about synchronization, shared data, and concurrent design.",
+      "added": "2026-09-23"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "CMake Tutorial",
+      "creator": "Kitware and CMake contributors",
+      "url": "https://cmake.org/cmake/help/latest/guide/tutorial/index.html",
+      "why": "Build a project while learning portable build-system concepts.",
+      "added": "2026-09-23"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "LLVM Kaleidoscope Tutorial",
+      "creator": "LLVM Project",
+      "url": "https://llvm.org/docs/tutorial/",
+      "why": "Build a small language using LLVM's compiler infrastructure.",
+      "added": "2026-09-23"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Java: Your First Program",
+      "creator": "Oracle and Dev.java contributors",
+      "url": "https://dev.java/learn/first-steps/first-java-code/",
+      "why": "Set up Java and run code from an editor or terminal.",
+      "added": "2026-09-23"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Java Language Basics",
+      "creator": "Oracle and Dev.java contributors",
+      "url": "https://dev.java/learn/language/constructs/basics/",
+      "why": "Learn variables, operators, arrays, and control flow.",
+      "added": "2026-09-22"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Java 8 Tutorial: Classes",
+      "creator": "Oracle",
+      "url": "https://docs.oracle.com/javase/tutorial/java/javaOO/classes.html",
+      "why": "An archived introduction to fields, constructors, and methods.",
+      "added": "2026-09-22"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Java 8 Tutorial: Defining an Interface",
+      "creator": "Oracle",
+      "url": "https://docs.oracle.com/javase/tutorial/java/IandI/interfaceDef.html",
+      "why": "An archived explanation of contracts implemented by classes.",
+      "added": "2026-09-22"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Java 8 Tutorial: Inheritance",
+      "creator": "Oracle",
+      "url": "https://docs.oracle.com/javase/tutorial/java/IandI/subclasses.html",
+      "why": "An archived introduction to subclasses and inherited behavior.",
+      "added": "2026-09-22"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Java 8 Tutorial: Generics",
+      "creator": "Oracle",
+      "url": "https://docs.oracle.com/javase/tutorial/java/generics/",
+      "why": "An archived guide to parameterized types and generic methods.",
+      "added": "2026-09-22"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Java 8 Tutorial: Lambda Expressions",
+      "creator": "Oracle",
+      "url": "https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html",
+      "why": "An archived introduction to passing behavior through lambda expressions.",
+      "added": "2026-09-22"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Java 8 Tutorial: Exceptions",
+      "creator": "Oracle",
+      "url": "https://docs.oracle.com/javase/tutorial/essential/exceptions/",
+      "why": "An archived guide to reporting, catching, and propagating failures.",
+      "added": "2026-09-21"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Java 8 Tutorial: Collections",
+      "creator": "Oracle",
+      "url": "https://docs.oracle.com/javase/tutorial/collections/",
+      "why": "An archived overview of collection interfaces and implementations.",
+      "added": "2026-09-21"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Java: Processing Data with Streams",
+      "creator": "Oracle and Dev.java contributors",
+      "url": "https://dev.java/learn/api/collections-and-streams/streams/map-filter-reduce/",
+      "why": "Transform in-memory data through map, filter, and reduction.",
+      "added": "2026-09-21"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Java: Virtual Threads",
+      "creator": "Cay Horstmann and Dev.java",
+      "url": "https://dev.java/learn/api/virtual-threads/",
+      "why": "Understand lightweight threads and their application to concurrent workloads.",
+      "added": "2026-09-21"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Java: Parallel Streams",
+      "creator": "Oracle and Dev.java contributors",
+      "url": "https://dev.java/learn/api/collections-and-streams/streams/parallel-streams/",
+      "why": "Examine when parallel stream processing helps and when it does not.",
+      "added": "2026-09-21"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Java: Mastering the API",
+      "creator": "Oracle and Dev.java contributors",
+      "url": "https://dev.java/learn/api/",
+      "why": "Explore collections, I/O, dates, reflection, and other core APIs.",
+      "added": "2026-09-21"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Java 8 Tutorial: JDBC Basics",
+      "creator": "Oracle",
+      "url": "https://docs.oracle.com/javase/tutorial/jdbc/basics/",
+      "why": "An archived introduction to database connections and SQL operations.",
+      "added": "2026-09-20"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Java 8 Tutorial: Concurrency",
+      "creator": "Oracle",
+      "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/",
+      "why": "An archived guide to threads, synchronization, and concurrent utilities.",
+      "added": "2026-09-20"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "A Tour of C#",
+      "creator": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/",
+      "why": "Get an overview of C# and its programming model.",
+      "added": "2026-09-20"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "C#: Program Structure",
+      "creator": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure/",
+      "why": "Understand how declarations and executable code fit together.",
+      "added": "2026-09-20"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "C#: Type System",
+      "creator": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/",
+      "why": "Understand value types, reference types, and type relationships.",
+      "added": "2026-09-20"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "C#: Object-Oriented Programming",
+      "creator": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/",
+      "why": "Explore abstraction, encapsulation, inheritance, and polymorphism.",
+      "added": "2026-09-20"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "C#: Exceptions and Exception Handling",
+      "creator": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/",
+      "why": "Handle failures while preserving useful diagnostic information.",
+      "added": "2026-09-19"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "C#: Methods",
+      "creator": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/methods",
+      "why": "Understand signatures, parameters, return values, and method behavior.",
+      "added": "2026-09-19"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "C#: Properties",
+      "creator": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties",
+      "why": "Expose object state through controlled accessors.",
+      "added": "2026-09-19"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "C#: Interfaces",
+      "creator": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/interfaces",
+      "why": "Define behavior contracts without requiring one class hierarchy.",
+      "added": "2026-09-19"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "C#: Generics",
+      "creator": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/generics",
+      "why": "Write reusable types and algorithms with compile-time checking.",
+      "added": "2026-09-19"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "C#: Delegates",
+      "creator": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/",
+      "why": "Represent callable behavior as typed values.",
+      "added": "2026-09-19"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "C#: Events",
+      "creator": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/",
+      "why": "Publish notifications while separating senders from subscribers.",
+      "added": "2026-09-18"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "C#: Language Integrated Query",
+      "creator": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/",
+      "why": "Query and transform data through integrated language features.",
+      "added": "2026-09-18"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "C#: Asynchronous Programming",
+      "creator": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/",
+      "why": "Use tasks and async methods to coordinate nonblocking work.",
+      "added": "2026-09-18"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "C#: Pattern Matching",
+      "creator": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/functional/pattern-matching",
+      "why": "Express decisions using the structure and properties of values.",
+      "added": "2026-09-18"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "C#: Coding Conventions",
+      "creator": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions",
+      "why": "Make code easier to read through consistent conventions.",
+      "added": "2026-09-18"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "The Racket Guide",
+      "creator": "Matthew Flatt, Robert Bruce Findler, and PLT",
+      "url": "https://docs.racket-lang.org/guide/",
+      "why": "Explore a language designed for expressive programming and language creation.",
+      "added": "2026-09-18"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Racket: Lists, Iteration, and Recursion",
+      "creator": "Racket documentation contributors",
+      "url": "https://docs.racket-lang.org/guide/Lists__Iteration__and_Recursion.html",
+      "why": "Process recursive data using loops and recursive functions.",
+      "added": "2026-09-17"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Racket: Pattern Matching",
+      "creator": "Racket documentation contributors",
+      "url": "https://docs.racket-lang.org/guide/match.html",
+      "why": "Destructure values using expressive patterns.",
+      "added": "2026-09-17"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Racket: Contracts",
+      "creator": "Racket documentation contributors",
+      "url": "https://docs.racket-lang.org/guide/contracts.html",
+      "why": "Specify and check expectations at program boundaries.",
+      "added": "2026-09-17"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Racket: Macros",
+      "creator": "Racket documentation contributors",
+      "url": "https://docs.racket-lang.org/guide/macros.html",
+      "why": "Extend language syntax while respecting lexical structure.",
+      "added": "2026-09-17"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Learn Clojure",
+      "creator": "Clojure contributors",
+      "url": "https://clojure.org/guides/learn",
+      "why": "Learn expression-oriented programming with immutable data.",
+      "added": "2026-09-17"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Clojure: Syntax",
+      "creator": "Clojure contributors",
+      "url": "https://clojure.org/guides/learn/syntax",
+      "why": "Understand forms, evaluation, symbols, and readable notation.",
+      "added": "2026-09-17"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Clojure: Functions",
+      "creator": "Clojure contributors",
+      "url": "https://clojure.org/guides/learn/functions",
+      "why": "Define and compose behavior using first-class functions.",
+      "added": "2026-09-17"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Clojure: Sequential Collections",
+      "creator": "Clojure contributors",
+      "url": "https://clojure.org/guides/learn/sequential_colls",
+      "why": "Compare vectors, lists, and sequence-oriented operations.",
+      "added": "2026-09-16"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Clojure: Hashed Collections",
+      "creator": "Clojure contributors",
+      "url": "https://clojure.org/guides/learn/hashed_colls",
+      "why": "Work with immutable maps and sets.",
+      "added": "2026-09-16"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "A Tour of OCaml",
+      "creator": "OCaml documentation contributors",
+      "url": "https://ocaml.org/docs/tour-of-ocaml",
+      "why": "Explore functions, types, pattern matching, and modules.",
+      "added": "2026-09-16"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Your First OCaml Program",
+      "creator": "OCaml documentation contributors",
+      "url": "https://ocaml.org/docs/your-first-program",
+      "why": "Create a small compiled program and understand its project layout.",
+      "added": "2026-09-16"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Elixir: Getting Started",
+      "creator": "Elixir contributors",
+      "url": "https://hexdocs.pm/elixir/introduction.html",
+      "why": "Explore functional programming on the Erlang virtual machine.",
+      "added": "2026-09-16"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Elixir: Pattern Matching",
+      "creator": "Elixir contributors",
+      "url": "https://hexdocs.pm/elixir/pattern-matching.html",
+      "why": "Use matching to bind values and unpack data.",
+      "added": "2026-09-16"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Elixir: Processes",
+      "creator": "Elixir contributors",
+      "url": "https://hexdocs.pm/elixir/processes.html",
+      "why": "Coordinate isolated processes through message passing.",
+      "added": "2026-09-15"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Pro Git: Recording Changes to the Repository",
+      "creator": "Scott Chacon and Ben Straub",
+      "url": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository",
+      "why": "Understand the working tree, staging area, and committed snapshots.",
+      "added": "2026-09-15"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Pro Git: Viewing the Commit History",
+      "creator": "Scott Chacon and Ben Straub",
+      "url": "https://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History",
+      "why": "Inspect a project's history using logs, filters, and readable output.",
+      "added": "2026-09-15"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Pro Git: Undoing Things",
+      "creator": "Scott Chacon and Ben Straub",
+      "url": "https://git-scm.com/book/en/v2/Git-Basics-Undoing-Things",
+      "why": "Learn how different undo operations affect recorded and unrecorded work.",
+      "added": "2026-09-15"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Pro Git: Working with Remotes",
+      "creator": "Scott Chacon and Ben Straub",
+      "url": "https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes",
+      "why": "Exchange changes with other repositories through fetching, pulling, and pushing.",
+      "added": "2026-09-15"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Pro Git: Branches in a Nutshell",
+      "creator": "Scott Chacon and Ben Straub",
+      "url": "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell",
+      "why": "Understand branches as movable references rather than copied project folders.",
+      "added": "2026-09-15"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Pro Git: Basic Branching and Merging",
+      "creator": "Scott Chacon and Ben Straub",
+      "url": "https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging",
+      "why": "Follow a practical workflow for feature development, hotfixes, and merges.",
+      "added": "2026-09-14"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Pro Git: Branching Workflows",
+      "creator": "Scott Chacon and Ben Straub",
+      "url": "https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows",
+      "why": "Compare ways to organize long-running and short-lived development branches.",
+      "added": "2026-09-14"
+    },
+    {
+      "section": "reading",
+      "type": "chapter",
+      "title": "Pro Git: Debugging with Git",
+      "creator": "Scott Chacon and Ben Straub",
+      "url": "https://git-scm.com/book/en/v2/Git-Tools-Debugging-with-Git",
+      "why": "Use repository history to investigate when and where a defect appeared.",
+      "added": "2026-09-14"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "pytest: Get Started",
+      "creator": "pytest contributors",
+      "url": "https://docs.pytest.org/en/stable/getting-started.html",
+      "why": "Write and run a first test, then examine useful failure reports.",
+      "added": "2026-09-14"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "pytest: How to Use Fixtures",
+      "creator": "pytest contributors",
+      "url": "https://docs.pytest.org/en/stable/how-to/fixtures.html",
+      "why": "Provide reusable test dependencies with explicit setup and cleanup.",
+      "added": "2026-09-14"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "pytest: Parametrizing Fixtures and Tests",
+      "creator": "pytest contributors",
+      "url": "https://docs.pytest.org/en/stable/how-to/parametrize.html",
+      "why": "Run the same test logic against multiple sets of inputs.",
+      "added": "2026-09-14"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "pytest: Writing and Reporting Assertions",
+      "creator": "pytest contributors",
+      "url": "https://docs.pytest.org/en/stable/how-to/assert.html",
+      "why": "Express expected behavior and get informative explanations when assertions fail.",
+      "added": "2026-09-13"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "pytest: Temporary Directories and Files",
+      "creator": "pytest contributors",
+      "url": "https://docs.pytest.org/en/stable/how-to/tmp_path.html",
+      "why": "Test filesystem behavior using isolated temporary paths.",
+      "added": "2026-09-13"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "pytest: Monkeypatching and Mocking",
+      "creator": "pytest contributors",
+      "url": "https://docs.pytest.org/en/stable/how-to/monkeypatch.html",
+      "why": "Temporarily replace attributes, environment variables, and other dependencies.",
+      "added": "2026-09-13"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "pytest: Capturing Standard Output and Error",
+      "creator": "pytest contributors",
+      "url": "https://docs.pytest.org/en/stable/how-to/capture-stdout-stderr.html",
+      "why": "Check printed output and diagnose what tests write to the terminal.",
+      "added": "2026-09-13"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "pytest: Logging",
+      "creator": "pytest contributors",
+      "url": "https://docs.pytest.org/en/stable/how-to/logging.html",
+      "why": "Capture application logs and verify important diagnostic messages.",
+      "added": "2026-09-13"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "pytest: Skipping Tests and Expected Failures",
+      "creator": "pytest contributors",
+      "url": "https://docs.pytest.org/en/stable/how-to/skipping.html",
+      "why": "Represent unavailable test conditions and known failures explicitly.",
+      "added": "2026-09-13"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "pytest: Marking Test Functions",
+      "creator": "pytest contributors",
+      "url": "https://docs.pytest.org/en/stable/how-to/mark.html",
+      "why": "Attach metadata to tests for organization and selective execution.",
+      "added": "2026-09-12"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Hypothesis Quickstart",
+      "creator": "Hypothesis contributors",
+      "url": "https://hypothesis.readthedocs.io/en/latest/quickstart.html",
+      "why": "Describe properties and let a testing library generate varied inputs.",
+      "added": "2026-09-12"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "GoogleTest Primer",
+      "creator": "GoogleTest contributors",
+      "url": "https://google.github.io/googletest/primer.html",
+      "why": "Learn assertions, test fixtures, and independent repeatable tests in C++.",
+      "added": "2026-09-12"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "GoogleTest Advanced Topics",
+      "creator": "GoogleTest contributors",
+      "url": "https://google.github.io/googletest/advanced.html",
+      "why": "Explore richer assertions, parameterized tests, and testing customization.",
+      "added": "2026-09-12"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "gMock for Dummies",
+      "creator": "GoogleTest contributors",
+      "url": "https://google.github.io/googletest/gmock_for_dummies.html",
+      "why": "Introduce mock objects and specify expected interactions in C++ tests.",
+      "added": "2026-09-12"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "gMock Cookbook",
+      "creator": "GoogleTest contributors",
+      "url": "https://google.github.io/googletest/gmock_cook_book.html",
+      "why": "Find practical patterns for matchers, actions, and mock expectations.",
+      "added": "2026-09-12"
+    }
+  ]
+}

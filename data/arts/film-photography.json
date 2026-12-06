@@ -1,0 +1,468 @@
+{
+  "title": "Film and Photography",
+  "see": [
+    "art",
+    "literature"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "On Photography",
+      "creator": "Susan Sontag",
+      "year": 1977,
+      "url": "https://us.macmillan.com/books/9781429957113/onphotography/",
+      "why": "Essays on how photographs shape knowledge, memory, and conscience. Publisher page, not a free full text.",
+      "added": "2026-11-17"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Sculpting in Time",
+      "creator": "Andrei Tarkovsky; translated by Kitty Hunter-Blair",
+      "url": "https://utpress.utexas.edu/9780292776241/",
+      "why": "A director reflects on cinematic time, artistic responsibility, and his own films. Publisher page, not a free full text.",
+      "added": "2026-11-17"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Roger Ebert's Great Movies",
+      "creator": "Roger Ebert",
+      "url": "https://www.rogerebert.com/great-movies",
+      "why": "Thoughtful appreciations that explain why a film deserves another look.",
+      "added": "2026-11-17"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "A Trip to the Moon",
+      "creator": "Georges Méliès",
+      "year": 1902,
+      "url": "https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_(1902).webm",
+      "why": "Watch theatrical scenery, camera tricks, and fantastic storytelling become an imagined lunar voyage.",
+      "added": "2026-11-17"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Pencil of Nature",
+      "creator": "William Henry Fox Talbot",
+      "year": 1844,
+      "url": "https://www.gutenberg.org/ebooks/33447",
+      "why": "An early photographic pioneer explains what the new medium might record, reproduce, and reveal.",
+      "added": "2026-11-17"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Photoplay: A Psychological Study",
+      "creator": "Hugo Münsterberg",
+      "year": 1916,
+      "url": "https://www.gutenberg.org/ebooks/15383",
+      "why": "An early film theorist connects cinematic techniques with attention, memory, imagination, and emotion.",
+      "added": "2026-11-17"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Art of the Moving Picture",
+      "creator": "Vachel Lindsay",
+      "url": "https://www.gutenberg.org/ebooks/13029",
+      "why": "A poet argues that moving pictures deserve their own artistic language rather than borrowing the theater's.",
+      "added": "2026-11-16"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "BFI Resources for Teachers",
+      "creator": "British Film Institute",
+      "url": "https://www.bfi.org.uk/resources-events-teachers/resources-teachers",
+      "why": "Find classroom materials that connect film viewing with discussion, interpretation, and creative work.",
+      "added": "2026-11-16"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "The Film Experience",
+      "creator": "David Thorburn, MIT",
+      "year": 2013,
+      "url": "https://ocw.mit.edu/courses/21l-011-the-film-experience-fall-2013/video_galleries/lecture-videos-notes/",
+      "why": "Free university lectures trace film history through storytelling, comedy, genre, and individual directors.",
+      "added": "2026-11-16"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Criterion Essays",
+      "creator": "The Criterion Collection",
+      "url": "https://www.criterion.com/current/category/2-essays",
+      "why": "Read close interpretations that place individual films within artistic, historical, and cultural contexts.",
+      "added": "2026-11-16"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Great Directors",
+      "creator": "Senses of Cinema",
+      "url": "https://www.sensesofcinema.com/category/great-directors/",
+      "why": "Explore director profiles that connect recurring themes, filmmaking choices, and changing careers.",
+      "added": "2026-11-16"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Reverse Shot",
+      "creator": "Museum of the Moving Image",
+      "url": "https://reverseshot.org/",
+      "why": "Encounter film criticism that treats the moving image as an art worth sustained argument.",
+      "added": "2026-11-16"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Observations on Film Art",
+      "creator": "David Bordwell and Kristin Thompson",
+      "url": "https://www.davidbordwell.net/blog/",
+      "why": "Learn how framing, editing, narration, and film history explain what happens on screen.",
+      "added": "2026-11-15"
+    },
+    {
+      "section": "reading",
+      "type": "toolkit",
+      "title": "BFI Education Essentials",
+      "creator": "British Film Institute",
+      "url": "https://www.bfi.org.uk/resources-events-teachers/resources-teachers/bfi-education-essentials",
+      "why": "Use worksheets and teaching resources to examine film language, representation, and stop-motion animation.",
+      "added": "2026-11-15"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "AFI Catalog of Feature Films",
+      "creator": "American Film Institute",
+      "url": "https://aficatalog.afi.com/",
+      "why": "Research American films through production histories, credits, plot summaries, and documentary sources.",
+      "added": "2026-11-15"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "National Film Registry",
+      "creator": "Library of Congress",
+      "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/complete-national-film-registry-listing/",
+      "why": "Explore films selected for preservation, with historical descriptions and expanded essays for many titles.",
+      "added": "2026-11-15"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Preserved and Restored Films",
+      "creator": "The Film Foundation",
+      "url": "https://www.film-foundation.org/preserved-film",
+      "why": "Discover restoration projects and compare examples of damaged images with their restored versions.",
+      "added": "2026-11-15"
+    },
+    {
+      "section": "watch",
+      "type": "archive",
+      "title": "National Screening Room",
+      "creator": "Library of Congress",
+      "url": "https://www.loc.gov/collections/national-screening-room/",
+      "why": "Explore historical moving images, from everyday scenes and advertisements to documentaries and entertainment.",
+      "added": "2026-11-15"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "George Eastman Museum Collections Online",
+      "creator": "George Eastman Museum",
+      "url": "https://www.eastman.org/collections-online",
+      "why": "Explore photographs, photographic technology, and related objects through searchable museum records.",
+      "added": "2026-11-14"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Photography at the V&A",
+      "creator": "Victoria and Albert Museum",
+      "url": "https://www.vam.ac.uk/collections/photographs",
+      "why": "Discover photographic art through historical processes, varied genres, and museum-led introductions.",
+      "added": "2026-11-14"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Explore the International Center of Photography",
+      "creator": "International Center of Photography",
+      "url": "https://www.icp.org/explore",
+      "why": "Explore collections, interviews, and perspectives on photography's power in public and private life.",
+      "added": "2026-11-14"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "FSA and OWI Black-and-White Photographs",
+      "creator": "Library of Congress",
+      "url": "https://www.loc.gov/collections/fsa-owi-black-and-white-negatives/",
+      "why": "Study documentary photographs of American work, housing, communities, and hardship during depression and war.",
+      "added": "2026-11-14"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "FSA and OWI Color Photographs",
+      "creator": "Library of Congress",
+      "url": "https://www.loc.gov/collections/fsa-owi-color-photographs/",
+      "why": "See American farms, factories, and wartime life through documentary color photography.",
+      "added": "2026-11-14"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Daguerreotypes",
+      "creator": "Library of Congress",
+      "url": "https://www.loc.gov/collections/daguerreotypes/",
+      "why": "Look into early photographic portraits and scenes preserved as images on metal plates.",
+      "added": "2026-11-14"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "National Child Labor Committee Collection",
+      "creator": "Lewis Hine and National Child Labor Committee; Library of Congress",
+      "url": "https://www.loc.gov/collections/national-child-labor-committee/",
+      "why": "Examine how investigative photographs made children's working conditions visible to the public.",
+      "added": "2026-11-13"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Civil War Glass Negatives and Related Prints",
+      "creator": "Library of Congress",
+      "url": "https://www.loc.gov/collections/civil-war-glass-negatives/",
+      "why": "Explore portraits, camps, battlefields, and the photographic record of the American Civil War.",
+      "added": "2026-11-13"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Prokudin-Gorskii Collection",
+      "creator": "Sergei Mikhailovich Prokudin-Gorskii; Library of Congress",
+      "url": "https://www.loc.gov/collections/prokudin-gorskii/",
+      "why": "Explore early color views of the Russian Empire reconstructed from separate photographic exposures.",
+      "added": "2026-11-13"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Photographers' Identities Catalog",
+      "creator": "New York Public Library",
+      "url": "https://pic.nypl.org/",
+      "why": "Identify photographers and studios using biographical records, locations, and dates.",
+      "added": "2026-11-13"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Aperture Online",
+      "creator": "Aperture",
+      "url": "https://aperture.org/editorial/",
+      "why": "Read interviews and essays connecting photographic practice with culture, politics, and photobooks.",
+      "added": "2026-11-13"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Magnum: Theory and Practice",
+      "creator": "Magnum Photos",
+      "url": "https://www.magnumphotos.com/theory-and-practice/",
+      "why": "Photographers discuss the decisions, relationships, and working methods behind their pictures.",
+      "added": "2026-11-13"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "NASA Image and Video Library",
+      "creator": "NASA",
+      "url": "https://images.nasa.gov/",
+      "why": "Explore scientific imaging, mission documentation, and the visual storytelling of space exploration.",
+      "added": "2026-11-12"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Photography at the National Gallery of Art",
+      "creator": "National Gallery of Art",
+      "url": "https://www.nga.gov/artworks/photography",
+      "why": "Explore photography as both an artistic medium and a way of changing visual knowledge.",
+      "added": "2026-11-12"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Getty Photographs Collection",
+      "creator": "J. Paul Getty Museum",
+      "url": "https://www.getty.edu/art/collection/search?department=Photographs",
+      "why": "Compare photographic works through illustrated records of artists, processes, dates, and subjects.",
+      "added": "2026-11-12"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Photography at MoMA",
+      "creator": "Museum of Modern Art",
+      "url": "https://www.moma.org/about/curatorial-departments/photography",
+      "why": "Explore modern and contemporary photography across artistic, documentary, and everyday uses.",
+      "added": "2026-11-12"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Photographs at The Met",
+      "creator": "Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/departments/photographs",
+      "why": "Discover photographic works alongside research, essays, exhibitions, audio, and video.",
+      "added": "2026-11-12"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "The Gordon Parks Foundation Archives",
+      "creator": "The Gordon Parks Foundation",
+      "url": "https://www.gordonparksfoundation.org/archives",
+      "why": "Explore archival highlights connecting Parks's photography with family, artistic networks, and an enduring legacy.",
+      "added": "2026-11-12"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "World Press Photo Collection",
+      "creator": "World Press Photo",
+      "url": "https://www.worldpressphoto.org/collection",
+      "why": "Study award-winning photojournalism through images and the stories that explain their circumstances.",
+      "added": "2026-11-11"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Photographic Processes",
+      "creator": "George Eastman Museum",
+      "url": "https://www.eastman.org/photographic-processes-video-series-glossary",
+      "why": "See how daguerreotypes, cyanotypes, photographic prints, and digital images are made.",
+      "added": "2026-11-11"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Pixar in a Box",
+      "creator": "Pixar Animation Studios and Khan Academy",
+      "url": "https://www.khanacademy.org/computing/pixar",
+      "why": "Learn how storytelling, lighting, virtual cameras, animation, and mathematics come together in animated films.",
+      "added": "2026-11-11"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Blender Manual: Motion Tracking and Masking",
+      "creator": "Blender Documentation Contributors",
+      "url": "https://docs.blender.org/manual/en/latest/movie_clip/index.html",
+      "why": "Learn the tools used to track footage and create masks for visual-effects work.",
+      "added": "2026-11-11"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Big Buck Bunny",
+      "creator": "Blender Institute",
+      "url": "https://studio.blender.org/projects/big-buck-bunny/",
+      "why": "An animated woodland comedy offers a compact study of character movement and visual storytelling.",
+      "added": "2026-11-11"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Sintel",
+      "creator": "Blender Institute",
+      "url": "https://studio.blender.org/projects/sintel/",
+      "why": "A girl searches for a dragon in an animated story of friendship, pursuit, and loss.",
+      "added": "2026-11-11"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Tears of Steel",
+      "creator": "Ian Hubert and Blender Institute",
+      "url": "https://studio.blender.org/projects/tears-of-steel/",
+      "why": "Study how live-action performances and computer-generated imagery share a science-fiction world.",
+      "added": "2026-11-11"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Spring",
+      "creator": "Andy Goralczyk and Blender Animation Studio",
+      "year": 2019,
+      "url": "https://studio.blender.org/projects/spring/",
+      "why": "A shepherd girl and her dog encounter ancient spirits in a story about nature's renewal.",
+      "added": "2026-11-10"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Elephants Dream",
+      "creator": "Blender Open Movie Team",
+      "url": "https://studio.blender.org/projects/elephants-dream/",
+      "why": "Two characters navigate a mechanical dreamscape while disagreeing about the world around them.",
+      "added": "2026-11-10"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Duck and Cover",
+      "creator": "Archer Productions",
+      "year": 1952,
+      "url": "https://www.loc.gov/item/2022604365/",
+      "why": "Study how animation and instruction framed Cold War nuclear danger. A historical artifact, not current safety guidance.",
+      "added": "2026-11-10"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "The Great Train Robbery",
+      "creator": "Edwin S. Porter",
+      "year": 1903,
+      "url": "https://www.loc.gov/item/00694220/",
+      "why": "Watch an early screen robbery unfold through staged action, changing locations, and a startling final image.",
+      "added": "2026-11-10"
+    },
+    {
+      "section": "watch",
+      "type": "archive",
+      "title": "Inventing Entertainment: The Edison Companies",
+      "creator": "Library of Congress",
+      "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/",
+      "why": "Explore early moving pictures and sound recordings as experiments in a new entertainment industry.",
+      "added": "2026-11-10"
+    },
+    {
+      "section": "watch",
+      "type": "archive",
+      "title": "The Life of a City: Early Films of New York",
+      "creator": "Library of Congress",
+      "url": "https://www.loc.gov/collections/early-films-of-new-york-1898-to-1906/",
+      "why": "Watch streets, harbors, buildings, and arriving immigrants in New York between 1898 and 1906.",
+      "added": "2026-11-10"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Begone Dull Care",
+      "creator": "Norman McLaren and Evelyn Lambart",
+      "year": 1949,
+      "url": "https://www.nfb.ca/film/begone_dull_care/",
+      "why": "Colors and shapes painted directly onto film dance to the Oscar Peterson Trio. Check regional streaming availability.",
+      "added": "2026-11-09"
+    }
+  ]
+}

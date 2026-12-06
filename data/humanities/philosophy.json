@@ -1,0 +1,68 @@
+{
+  "title": "Philosophy",
+  "see": [
+    "literature",
+    "living",
+    "ai"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Republic",
+      "creator": "Plato",
+      "year": "375 BCE",
+      "url": "https://www.gutenberg.org/ebooks/1497",
+      "why": "What is justice, and what would a just society look like?",
+      "added": "2026-11-06"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Meditations",
+      "creator": "Marcus Aurelius",
+      "year": "c. 170",
+      "url": "https://www.gutenberg.org/ebooks/2680",
+      "why": "A Roman emperor’s private notes on being decent.",
+      "added": "2026-11-06"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Tractatus Logico-Philosophicus",
+      "creator": "Ludwig Wittgenstein",
+      "year": 1921,
+      "url": "https://www.gutenberg.org/ebooks/5740",
+      "why": "A short, dense book on the limits of language.",
+      "added": "2026-11-06"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/",
+      "why": "Expert-written entries on almost every philosophical topic.",
+      "added": "2026-11-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "What Is It Like to Be a Bat?",
+      "creator": "Thomas Nagel",
+      "year": 1974,
+      "url": "https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F",
+      "why": "Why consciousness resists a purely physical account.",
+      "added": "2026-11-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Famine, Affluence, and Morality",
+      "creator": "Peter Singer",
+      "year": 1972,
+      "url": "https://en.wikipedia.org/wiki/Famine,_Affluence,_and_Morality",
+      "why": "If you can prevent suffering at small cost, must you?",
+      "added": "2026-11-05"
+    }
+  ]
+}

@@ -1,0 +1,973 @@
+{
+  "title": "Cryptography",
+  "see": [
+    "mathematics",
+    "computer-science",
+    "programming"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Code Book",
+      "creator": "Simon Singh",
+      "year": 1999,
+      "url": "https://en.wikipedia.org/wiki/The_Code_Book",
+      "why": "The history of secret writing, from Caesar to quantum."
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Schneier on Security",
+      "creator": "Bruce Schneier",
+      "url": "https://www.schneier.com/",
+      "why": "The best-known writer on security and its trade-offs."
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "La cryptographie militaire",
+      "creator": "Auguste Kerckhoffs",
+      "year": 1883,
+      "url": "https://en.wikipedia.org/wiki/Kerckhoffs%27s_principle",
+      "why": "A system should stay secure even if everything but the key is public."
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "New Directions in Cryptography",
+      "creator": "Diffie and Hellman",
+      "year": 1976,
+      "url": "https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange",
+      "why": "How two strangers can agree on a secret in public."
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Method for Obtaining Digital Signatures and Public-Key Cryptosystems",
+      "creator": "Rivest, Shamir, Adleman",
+      "year": 1978,
+      "url": "https://en.wikipedia.org/wiki/RSA_(cryptosystem)",
+      "why": "The RSA algorithm."
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+      "creator": "Satoshi Nakamoto",
+      "year": 2008,
+      "url": "https://bitcoin.org/bitcoin.pdf",
+      "why": "Nine pages that combine hashing, signatures, and incentives."
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "The Cryptopals Crypto Challenges",
+      "creator": "Matasano Security",
+      "url": "https://cryptopals.com/",
+      "why": "Learn by breaking real systems, one exercise at a time."
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Codebreakers",
+      "creator": "David Kahn",
+      "year": 1967,
+      "url": "https://en.wikipedia.org/wiki/The_Codebreakers",
+      "why": "The definitive history of secret communication.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Crypto 101",
+      "creator": "Laurens Van Houtven",
+      "url": "https://www.crypto101.io/",
+      "why": "A free introduction to modern cryptography for programmers.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Applied Cryptography",
+      "creator": "Bruce Schneier",
+      "year": 1994,
+      "url": "https://en.wikipedia.org/wiki/Applied_Cryptography",
+      "why": "The book that introduced a generation to protocols and algorithms.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Handbook of Applied Cryptography",
+      "creator": "Menezes, van Oorschot, Vanstone",
+      "year": 1996,
+      "url": "https://cacr.uwaterloo.ca/hac/",
+      "why": "A free, thorough reference with every chapter online.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Serious Cryptography",
+      "creator": "Jean-Philippe Aumasson",
+      "year": 2017,
+      "url": "https://nostarch.com/seriouscrypto",
+      "why": "A practical guide to modern encryption.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "A Graduate Course in Applied Cryptography",
+      "creator": "Boneh and Shoup",
+      "url": "https://toc.cryptobook.us/",
+      "why": "A free, rigorous graduate textbook.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Introduction to Modern Cryptography",
+      "creator": "Katz and Lindell",
+      "year": 2007,
+      "url": "https://www.cs.umd.edu/~jkatz/imc.html",
+      "why": "The standard textbook for provable security.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Foundations of Cryptography",
+      "creator": "Oded Goldreich",
+      "year": 2001,
+      "url": "https://www.wisdom.weizmann.ac.il/~oded/foc-book.html",
+      "why": "The theoretical foundations, with drafts free online.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Understanding Cryptography",
+      "creator": "Paar and Pelzl",
+      "year": 2009,
+      "url": "https://www.crypto-textbook.com/",
+      "why": "A textbook with lecture videos and slides free online.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Practical Cryptography for Developers",
+      "creator": "Svetlin Nakov",
+      "url": "https://cryptobook.nakov.com/",
+      "why": "A free, hands-on book with code examples.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "The Joy of Cryptography",
+      "creator": "Mike Rosulek",
+      "url": "https://joyofcryptography.com/",
+      "why": "A free undergraduate text that teaches proofs by example.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Real-World Cryptography",
+      "creator": "David Wong",
+      "year": 2021,
+      "url": "https://www.manning.com/books/real-world-cryptography",
+      "why": "How cryptography is used in real systems.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Crypto",
+      "creator": "Steven Levy",
+      "year": 2001,
+      "url": "https://en.wikipedia.org/wiki/Crypto_(book)",
+      "why": "How the Cypherpunks beat the government over public-key encryption.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Puzzle Palace",
+      "creator": "James Bamford",
+      "year": 1982,
+      "url": "https://en.wikipedia.org/wiki/The_Puzzle_Palace",
+      "why": "The first major book on the NSA.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Between Silk and Cyanide",
+      "creator": "Leo Marks",
+      "year": 1998,
+      "url": "https://en.wikipedia.org/wiki/Between_Silk_and_Cyanide",
+      "why": "A codemaker’s memoir of the Special Operations Executive.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Hut Six Story",
+      "creator": "Gordon Welchman",
+      "year": 1982,
+      "url": "https://en.wikipedia.org/wiki/The_Hut_Six_Story",
+      "why": "A Bletchley Park codebreaker on how Enigma was broken.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Alan Turing: The Enigma",
+      "creator": "Andrew Hodges",
+      "year": 1983,
+      "url": "https://en.wikipedia.org/wiki/Alan_Turing:_The_Enigma",
+      "why": "The standard biography of Turing.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Cryptonomicon",
+      "creator": "Neal Stephenson",
+      "year": 1999,
+      "url": "https://en.wikipedia.org/wiki/Cryptonomicon",
+      "why": "A novel of wartime codebreaking and modern cryptography.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "story",
+      "title": "The Gold-Bug",
+      "creator": "Edgar Allan Poe",
+      "year": 1843,
+      "url": "https://en.wikipedia.org/wiki/The_Gold-Bug",
+      "why": "A short story that popularized cryptograms.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "A Few Thoughts on Cryptographic Engineering",
+      "creator": "Matthew Green",
+      "url": "https://blog.cryptographyengineering.com/",
+      "why": "A cryptographer on what is secure, and what only looks it.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "newsletter",
+      "title": "Crypto-Gram",
+      "creator": "Bruce Schneier",
+      "url": "https://www.schneier.com/crypto-gram/",
+      "why": "Monthly commentary on security and cryptography.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Filippo Valsorda",
+      "creator": "Filippo Valsorda",
+      "url": "https://words.filippo.io/",
+      "why": "Careful writing on Go cryptography and applied security.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Trail of Bits Blog",
+      "creator": "Trail of Bits",
+      "url": "https://blog.trailofbits.com/",
+      "why": "Security research and cryptographic audits.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Cloudflare Blog: Cryptography",
+      "creator": "Cloudflare",
+      "url": "https://blog.cloudflare.com/tag/cryptography/",
+      "why": "Engineers on deploying cryptography at internet scale.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Cryptographic Right Answers",
+      "creator": "Latacora",
+      "year": 2018,
+      "url": "https://www.latacora.com/blog/2018/04/03/cryptographic-right-answers/",
+      "why": "Which primitives to pick when you just need something safe.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "The Cryptographic Doom Principle",
+      "creator": "Moxie Marlinspike",
+      "year": 2011,
+      "url": "https://moxie.org/2011/12/13/the-cryptographic-doom-principle.html",
+      "why": "Why you should authenticate before you decrypt.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Why Cryptography Is Harder Than It Looks",
+      "creator": "Bruce Schneier",
+      "year": 1997,
+      "url": "https://www.schneier.com/essays/archives/1997/01/why_cryptography_is_ha.html",
+      "why": "Why good algorithms still produce insecure systems.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "A Cypherpunk’s Manifesto",
+      "creator": "Eric Hughes",
+      "year": 1993,
+      "url": "https://www.activism.net/cypherpunk/manifesto.html",
+      "why": "The founding statement of the cypherpunk movement.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "The Crypto Anarchist Manifesto",
+      "creator": "Timothy May",
+      "year": 1988,
+      "url": "https://www.activism.net/cypherpunk/crypto-anarchy.html",
+      "why": "An early vision of strong cryptography reshaping society.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Cryptography Stack Exchange",
+      "creator": "Stack Exchange",
+      "url": "https://crypto.stackexchange.com/",
+      "why": "Questions and answers from working cryptographers.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "IACR Cryptology ePrint Archive",
+      "creator": "IACR",
+      "url": "https://eprint.iacr.org/",
+      "why": "The preprint server where new cryptography appears first.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "International Association for Cryptologic Research",
+      "creator": "IACR",
+      "url": "https://www.iacr.org/",
+      "why": "The professional society, with conferences and publications.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "NIST Cryptographic Standards and Guidelines",
+      "creator": "NIST",
+      "url": "https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines",
+      "why": "The official U.S. standards for algorithms and key sizes.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "NIST Post-Quantum Cryptography",
+      "creator": "NIST",
+      "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
+      "why": "The standardization process for quantum-resistant algorithms.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Practical Cryptography",
+      "creator": "Svetlin Nakov",
+      "url": "http://practicalcryptography.com/",
+      "why": "Tutorials and tools for classical and modern cryptography.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "American Cryptogram Association",
+      "creator": "ACA",
+      "url": "https://www.cryptogram.org/",
+      "why": "A century-old community of puzzle and cipher solvers.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Bletchley Park",
+      "creator": "Bletchley Park Trust",
+      "url": "https://bletchleypark.org.uk/",
+      "why": "The story and history of Britain’s wartime codebreakers.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Crypto Museum",
+      "creator": "Crypto Museum",
+      "url": "https://www.cryptomuseum.com/",
+      "why": "Detailed pages on historic cipher machines.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Timeline of cryptography",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Timeline_of_cryptography",
+      "why": "A chronological map of the field.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Outline of cryptography",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Outline_of_cryptography",
+      "why": "A structured guide to the subfields.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Cryptography I",
+      "creator": "Dan Boneh, Stanford",
+      "url": "https://www.coursera.org/learn/crypto",
+      "why": "The best-known online introduction to modern cryptography.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "exercise",
+      "title": "CryptoHack",
+      "creator": "CryptoHack",
+      "url": "https://cryptohack.org/",
+      "why": "Learn cryptography by solving challenges.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Computerphile",
+      "creator": "University of Nottingham",
+      "url": "https://www.youtube.com/@Computerphile",
+      "why": "Short talks on computing, including cryptography and security.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Journey into Cryptography",
+      "creator": "Khan Academy",
+      "url": "https://www.khanacademy.org/computing/computer-science/cryptography",
+      "why": "A gentle, visual introduction from ancient ciphers onward.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "6.857: Network and Computer Security",
+      "creator": "MIT",
+      "url": "https://courses.csail.mit.edu/6.857/",
+      "why": "MIT’s security course, with lecture notes.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "The Imitation Game",
+      "creator": "Morten Tyldum",
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/The_Imitation_Game",
+      "why": "A dramatized account of Turing and the Enigma effort.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Enigma",
+      "creator": "Michael Apted",
+      "year": 2001,
+      "url": "https://en.wikipedia.org/wiki/Enigma_(2001_film)",
+      "why": "A thriller set among the Bletchley codebreakers.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Breaking the Code",
+      "creator": "Herbert Wise",
+      "year": 1996,
+      "url": "https://en.wikipedia.org/wiki/Breaking_the_Code",
+      "why": "A television drama about Alan Turing.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Zero Knowledge",
+      "creator": "ZK Podcast",
+      "url": "https://zeroknowledge.fm/",
+      "why": "Interviews on zero-knowledge proofs and cryptography research.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Security Cryptography Whatever",
+      "creator": "Thomas, Deirdre, David",
+      "url": "https://securitycryptographywhatever.com/",
+      "why": "Informal, expert talk about security and crypto.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Cryptography FM",
+      "creator": "Cryptography FM",
+      "url": "https://cryptography.fm/",
+      "why": "Interviews with leading cryptographers.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Communication Theory of Secrecy Systems",
+      "creator": "Claude Shannon",
+      "year": 1949,
+      "url": "https://en.wikipedia.org/wiki/Communication_Theory_of_Secrecy_Systems",
+      "why": "Put cryptography on a mathematical footing.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "On the Security of Public Key Protocols",
+      "creator": "Dolev and Yao",
+      "year": 1983,
+      "url": "https://en.wikipedia.org/wiki/Dolev%E2%80%93Yao_model",
+      "why": "Defined the standard attacker model for protocol analysis.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Secure Communications over Insecure Channels",
+      "creator": "Ralph Merkle",
+      "year": 1978,
+      "url": "https://en.wikipedia.org/wiki/Merkle%27s_Puzzles",
+      "why": "An early public-key idea that predates Diffie and Hellman.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Public Key Cryptosystem and a Signature Scheme Based on Discrete Logarithms",
+      "creator": "Taher ElGamal",
+      "year": 1985,
+      "url": "https://en.wikipedia.org/wiki/ElGamal_encryption",
+      "why": "The ElGamal cryptosystem.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Probabilistic Encryption",
+      "creator": "Goldwasser and Micali",
+      "year": 1984,
+      "url": "https://en.wikipedia.org/wiki/Probabilistic_encryption",
+      "why": "Introduced semantic security.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Knowledge Complexity of Interactive Proof Systems",
+      "creator": "Goldwasser, Micali, Rackoff",
+      "year": 1985,
+      "url": "https://en.wikipedia.org/wiki/Zero-knowledge_proof",
+      "why": "Introduced zero-knowledge proofs.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The MD5 Message-Digest Algorithm",
+      "creator": "Ronald Rivest",
+      "year": 1992,
+      "url": "https://www.rfc-editor.org/rfc/rfc1321",
+      "why": "The specification of the once-ubiquitous hash.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Transport Layer Security (TLS) Protocol Version 1.3",
+      "creator": "Eric Rescorla",
+      "year": 2018,
+      "url": "https://www.rfc-editor.org/rfc/rfc8446",
+      "why": "The protocol that secures most of the web.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "ChaCha20 and Poly1305 for IETF Protocols",
+      "creator": "Nir and Langley",
+      "year": 2018,
+      "url": "https://www.rfc-editor.org/rfc/rfc8439",
+      "why": "A fast, modern authenticated cipher.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "HMAC: Keyed-Hashing for Message Authentication",
+      "creator": "Krawczyk, Bellare, Canetti",
+      "year": 1997,
+      "url": "https://www.rfc-editor.org/rfc/rfc2104",
+      "why": "The standard way to authenticate messages with a hash.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Edwards-Curve Digital Signature Algorithm (EdDSA)",
+      "creator": "Josefsson and Liusvaara",
+      "year": 2017,
+      "url": "https://www.rfc-editor.org/rfc/rfc8032",
+      "why": "The specification of Ed25519 signatures.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Curve25519: New Diffie-Hellman Speed Records",
+      "creator": "Daniel J. Bernstein",
+      "year": 2006,
+      "url": "https://cr.yp.to/ecdh.html",
+      "why": "A fast elliptic curve designed for safe use.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Advanced Encryption Standard",
+      "creator": "Daemen and Rijmen",
+      "year": 2001,
+      "url": "https://en.wikipedia.org/wiki/Advanced_Encryption_Standard",
+      "why": "The cipher that secures most encrypted data.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Use of Elliptic Curves in Cryptography",
+      "creator": "Victor Miller",
+      "year": 1985,
+      "url": "https://en.wikipedia.org/wiki/Elliptic-curve_cryptography",
+      "why": "Introduced elliptic curves to public-key cryptography.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer",
+      "creator": "Peter Shor",
+      "year": 1994,
+      "url": "https://arxiv.org/abs/quant-ph/9508027",
+      "why": "Why a large quantum computer would break RSA.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Fast Quantum Mechanical Algorithm for Database Search",
+      "creator": "Lov Grover",
+      "year": 1996,
+      "url": "https://arxiv.org/abs/quant-ph/9605043",
+      "why": "A quadratic quantum speedup for brute-force search.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Fully Homomorphic Encryption Using Ideal Lattices",
+      "creator": "Craig Gentry",
+      "year": 2009,
+      "url": "https://en.wikipedia.org/wiki/Homomorphic_encryption",
+      "why": "The first construction of computing on encrypted data.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "On Lattices, Learning with Errors, Random Linear Codes, and Cryptography",
+      "creator": "Oded Regev",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/Learning_with_errors",
+      "why": "The hardness assumption behind most post-quantum schemes.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "How to Break MD5 and Other Hash Functions",
+      "creator": "Wang and Yu",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/MD5",
+      "why": "The attack that ended MD5’s use for security.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "site",
+      "title": "The first collision for full SHA-1",
+      "creator": "Stevens et al.",
+      "year": 2017,
+      "url": "https://shattered.io/",
+      "why": "A practical attack that finished off SHA-1.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Dual EC DRBG",
+      "creator": "NIST and NSA",
+      "year": 2006,
+      "url": "https://en.wikipedia.org/wiki/Dual_EC_DRBG",
+      "why": "A random number generator with a suspected backdoor.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "site",
+      "title": "Logjam: Imperfect Forward Secrecy",
+      "creator": "Adrian et al.",
+      "year": 2015,
+      "url": "https://weakdh.org/",
+      "why": "Weak Diffie-Hellman parameters in real-world use.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Chosen Ciphertext Attacks Against Protocols Based on RSA Encryption Standard PKCS #1",
+      "creator": "Daniel Bleichenbacher",
+      "year": 1998,
+      "url": "https://en.wikipedia.org/wiki/Adaptive_chosen-ciphertext_attack",
+      "why": "The attack that kept returning against TLS.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Timing Attacks on Implementations of Diffie-Hellman, RSA, DSS",
+      "creator": "Paul Kocher",
+      "year": 1996,
+      "url": "https://en.wikipedia.org/wiki/Timing_attack",
+      "why": "How timing differences leak secret keys.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Security Flaws Induced by CBC Padding",
+      "creator": "Serge Vaudenay",
+      "year": 2002,
+      "url": "https://en.wikipedia.org/wiki/Padding_oracle_attack",
+      "why": "The padding oracle attack.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Random Oracles Are Practical",
+      "creator": "Bellare and Rogaway",
+      "year": 1993,
+      "url": "https://en.wikipedia.org/wiki/Random_oracle",
+      "why": "The random oracle model in protocol design.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Universally Composable Security",
+      "creator": "Ran Canetti",
+      "year": 2001,
+      "url": "https://en.wikipedia.org/wiki/Universal_composability",
+      "why": "A framework for proving protocols secure in any context.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Protocols for Secure Computations",
+      "creator": "Andrew Yao",
+      "year": 1982,
+      "url": "https://en.wikipedia.org/wiki/Secure_multi-party_computation",
+      "why": "The first secure multi-party computation protocol.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "How to Share a Secret",
+      "creator": "Adi Shamir",
+      "year": 1979,
+      "url": "https://en.wikipedia.org/wiki/Shamir%27s_secret_sharing",
+      "why": "Splitting a secret so only a threshold can recover it.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Untraceable Electronic Mail, Return Addresses, and Digital Pseudonyms",
+      "creator": "David Chaum",
+      "year": 1981,
+      "url": "https://en.wikipedia.org/wiki/Mix_network",
+      "why": "The origin of anonymous communication networks.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Blind Signatures for Untraceable Payments",
+      "creator": "David Chaum",
+      "year": 1983,
+      "url": "https://en.wikipedia.org/wiki/Blind_signature",
+      "why": "The idea behind private digital cash.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Using Encryption for Authentication in Large Networks of Computers",
+      "creator": "Needham and Schroeder",
+      "year": 1978,
+      "url": "https://en.wikipedia.org/wiki/Needham%E2%80%93Schroeder_protocol",
+      "why": "A foundation for authentication protocols.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Double Ratchet Algorithm",
+      "creator": "Perrin and Marlinspike",
+      "year": 2016,
+      "url": "https://signal.org/docs/specifications/doubleratchet/",
+      "why": "The key management behind Signal.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The X3DH Key Agreement Protocol",
+      "creator": "Marlinspike and Perrin",
+      "year": 2016,
+      "url": "https://signal.org/docs/specifications/x3dh/",
+      "why": "Asynchronous key agreement for messaging.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Noise Protocol Framework",
+      "creator": "Trevor Perrin",
+      "year": 2018,
+      "url": "https://noiseprotocol.org/",
+      "why": "A framework for building secure channel protocols.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "WireGuard: Next Generation Kernel Network Tunnel",
+      "creator": "Jason Donenfeld",
+      "year": 2017,
+      "url": "https://www.wireguard.com/papers/wireguard.pdf",
+      "why": "A small, modern VPN designed from first principles.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Digital Signature Based on a Conventional Encryption Function",
+      "creator": "Ralph Merkle",
+      "year": 1987,
+      "url": "https://en.wikipedia.org/wiki/Merkle_tree",
+      "why": "Introduced Merkle trees.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Identity-Based Encryption from the Weil Pairing",
+      "creator": "Boneh and Franklin",
+      "year": 2001,
+      "url": "https://en.wikipedia.org/wiki/Identity-based_encryption",
+      "why": "Made identity-based encryption practical.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Cipher Printing Telegraph Systems",
+      "creator": "Gilbert Vernam",
+      "year": 1919,
+      "url": "https://en.wikipedia.org/wiki/One-time_pad",
+      "why": "The origin of the one-time pad.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Moral Character of Cryptographic Work",
+      "creator": "Phillip Rogaway",
+      "year": 2015,
+      "url": "https://web.cs.ucdavis.edu/~rogaway/papers/moral-fn.pdf",
+      "why": "Why cryptographers owe attention to the politics of their work.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Post-Quantum Cryptography",
+      "creator": "Bernstein and Lange",
+      "year": 2017,
+      "url": "https://www.nature.com/articles/nature23461",
+      "why": "A survey of the field written for scientists.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "report",
+      "title": "FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard",
+      "creator": "NIST",
+      "year": 2024,
+      "url": "https://csrc.nist.gov/pubs/fips/203/final",
+      "why": "The first U.S. standard for post-quantum key exchange.",
+      "added": "2026-12-03"
+    }
+  ]
+}

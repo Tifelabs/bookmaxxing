@@ -1,0 +1,37 @@
+{
+  "title": "Religion and Mythology",
+  "see": [
+    "literature",
+    "anthropology"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Hero with a Thousand Faces",
+      "creator": "Joseph Campbell",
+      "year": 1949,
+      "url": "https://en.wikipedia.org/wiki/The_Hero_with_a_Thousand_Faces",
+      "why": "One story pattern found in myths around the world.",
+      "added": "2026-11-04"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "The Epic of Gilgamesh",
+      "creator": "Anonymous",
+      "year": "2100 BCE",
+      "url": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh",
+      "why": "One of the oldest written stories, about a king afraid to die.",
+      "added": "2026-11-04"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Internet Sacred Text Archive",
+      "url": "https://sacred-texts.com/",
+      "why": "Free texts from many religious and mythic traditions.",
+      "added": "2026-11-04"
+    }
+  ]
+}

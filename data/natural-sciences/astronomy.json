@@ -1,0 +1,1270 @@
+{
+  "title": "Astronomy",
+  "see": [
+    "physics",
+    "curiosities"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Pale Blue Dot",
+      "creator": "Carl Sagan",
+      "year": 1994,
+      "url": "https://en.wikipedia.org/wiki/Pale_Blue_Dot",
+      "why": "A reflection on one photograph of Earth from six billion kilometers away.",
+      "added": "2026-11-02"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "The Fermi Paradox",
+      "creator": "Tim Urban",
+      "year": 2014,
+      "url": "https://waitbutwhy.com/2014/05/fermi-paradox.html",
+      "why": "If the universe is so big, where is everybody?",
+      "added": "2026-11-02"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Relation Between Distance and Radial Velocity among Extra-Galactic Nebulae",
+      "creator": "Edwin Hubble",
+      "year": 1929,
+      "url": "https://www.pnas.org/doi/10.1073/pnas.15.3.168",
+      "why": "Evidence that the universe is expanding.",
+      "added": "2026-11-01"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Cosmos: A Personal Voyage",
+      "creator": "Carl Sagan",
+      "year": 1980,
+      "url": "https://en.wikipedia.org/wiki/Cosmos:_A_Personal_Voyage",
+      "why": "Thirteen episodes on the universe and our place in it.",
+      "added": "2026-11-01"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Brief History of Time",
+      "creator": "Stephen Hawking",
+      "year": 1988,
+      "url": "https://en.wikipedia.org/wiki/A_Brief_History_of_Time",
+      "why": "Black holes and the Big Bang for general readers.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Cosmos",
+      "creator": "Carl Sagan",
+      "year": 1980,
+      "url": "https://en.wikipedia.org/wiki/Cosmos_(Sagan_book)",
+      "why": "The book of the series, on science and our place in the universe.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Contact",
+      "creator": "Carl Sagan",
+      "year": 1985,
+      "url": "https://en.wikipedia.org/wiki/Contact_(novel)",
+      "why": "A novel about the first message from another civilization.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Demon-Haunted World",
+      "creator": "Carl Sagan",
+      "year": 1995,
+      "url": "https://en.wikipedia.org/wiki/The_Demon-Haunted_World",
+      "why": "Science as a candle in the dark.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Astrophysics for People in a Hurry",
+      "creator": "Neil deGrasse Tyson",
+      "year": 2017,
+      "url": "https://en.wikipedia.org/wiki/Astrophysics_for_People_in_a_Hurry",
+      "why": "A brisk tour of the universe in short chapters.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Death by Black Hole",
+      "creator": "Neil deGrasse Tyson",
+      "year": 2007,
+      "url": "https://en.wikipedia.org/wiki/Death_by_Black_Hole",
+      "why": "Essays on the strange physics of the cosmos.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Universe in a Nutshell",
+      "creator": "Stephen Hawking",
+      "year": 2001,
+      "url": "https://en.wikipedia.org/wiki/The_Universe_in_a_Nutshell",
+      "why": "A sequel to A Brief History of Time, with illustrations.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Black Holes and Time Warps",
+      "creator": "Kip Thorne",
+      "year": 1994,
+      "url": "https://en.wikipedia.org/wiki/Black_Holes_and_Time_Warps",
+      "why": "A physicist’s history of relativity and black holes.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Science of Interstellar",
+      "creator": "Kip Thorne",
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/The_Science_of_Interstellar",
+      "why": "The real physics behind the film.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The First Three Minutes",
+      "creator": "Steven Weinberg",
+      "year": 1977,
+      "url": "https://en.wikipedia.org/wiki/The_First_Three_Minutes",
+      "why": "The early universe told by a Nobel laureate.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Coming of Age in the Milky Way",
+      "creator": "Timothy Ferris",
+      "year": 1988,
+      "url": "https://en.wikipedia.org/wiki/Coming_of_Age_in_the_Milky_Way",
+      "why": "A history of how humans learned the shape of the cosmos.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Sidereus Nuncius",
+      "creator": "Galileo Galilei",
+      "year": 1610,
+      "url": "https://en.wikipedia.org/wiki/Sidereus_Nuncius",
+      "why": "Galileo’s first telescopic observations of the Moon and Jupiter.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "De revolutionibus orbium coelestium",
+      "creator": "Nicolaus Copernicus",
+      "year": 1543,
+      "url": "https://en.wikipedia.org/wiki/De_revolutionibus_orbium_coelestium",
+      "why": "The book that placed the Sun at the center.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Astronomia nova",
+      "creator": "Johannes Kepler",
+      "year": 1609,
+      "url": "https://en.wikipedia.org/wiki/Astronomia_nova",
+      "why": "Kepler’s first two laws of planetary motion.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Harmonices Mundi",
+      "creator": "Johannes Kepler",
+      "year": 1619,
+      "url": "https://en.wikipedia.org/wiki/Harmonices_Mundi",
+      "why": "Kepler’s third law, inside a vision of cosmic harmony.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Almagest",
+      "creator": "Claudius Ptolemy",
+      "year": 150,
+      "url": "https://en.wikipedia.org/wiki/Almagest",
+      "why": "The ancient astronomy textbook used for 1,400 years.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Sleepwalkers",
+      "creator": "Arthur Koestler",
+      "year": 1959,
+      "url": "https://en.wikipedia.org/wiki/The_Sleepwalkers_(Koestler_book)",
+      "why": "A history of how our view of the universe changed.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Dark Matter and the Dinosaurs",
+      "creator": "Lisa Randall",
+      "year": 2015,
+      "url": "https://en.wikipedia.org/wiki/Dark_Matter_and_the_Dinosaurs",
+      "why": "Could dark matter have shaped life on Earth?",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Big Bang",
+      "creator": "Simon Singh",
+      "year": 2004,
+      "url": "https://en.wikipedia.org/wiki/Big_Bang_(book)",
+      "why": "The history of the idea that the universe had a beginning.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Universe from Nothing",
+      "creator": "Lawrence Krauss",
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/A_Universe_from_Nothing",
+      "why": "Why there is something rather than nothing, from physics.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Planets",
+      "creator": "Dava Sobel",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/The_Planets_(book)",
+      "why": "A literary tour of the solar system.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Longitude",
+      "creator": "Dava Sobel",
+      "year": 1995,
+      "url": "https://en.wikipedia.org/wiki/Longitude_(book)",
+      "why": "How a clockmaker solved the greatest navigation problem.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Glass Universe",
+      "creator": "Dava Sobel",
+      "year": 2016,
+      "url": "https://en.wikipedia.org/wiki/The_Glass_Universe",
+      "why": "The women who catalogued the stars at Harvard.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Welcome to the Universe",
+      "creator": "Tyson, Strauss, Gott",
+      "year": 2016,
+      "url": "https://en.wikipedia.org/wiki/Welcome_to_the_Universe",
+      "why": "A Princeton course in book form.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Letters from an Astrophysicist",
+      "creator": "Neil deGrasse Tyson",
+      "year": 2019,
+      "url": "https://en.wikipedia.org/wiki/Letters_from_an_Astrophysicist",
+      "why": "Replies to people’s questions about the cosmos.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Astronomy 2e",
+      "creator": "OpenStax",
+      "year": 2022,
+      "url": "https://openstax.org/details/books/astronomy-2e",
+      "why": "A free college astronomy textbook.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "topic",
+      "title": "The Rare Earth hypothesis",
+      "creator": "Ward and Brownlee",
+      "year": 2000,
+      "url": "https://en.wikipedia.org/wiki/Rare_Earth_hypothesis",
+      "why": "The case that complex life may be extremely rare.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "topic",
+      "title": "The Drake equation",
+      "creator": "Frank Drake",
+      "year": 1961,
+      "url": "https://en.wikipedia.org/wiki/Drake_equation",
+      "why": "A way of estimating how many civilizations might exist.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Astronomy Picture of the Day",
+      "creator": "NASA",
+      "url": "https://apod.nasa.gov/apod/astropix.html",
+      "why": "One astronomical image a day with an expert caption, since 1995.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "NASA",
+      "creator": "NASA",
+      "url": "https://www.nasa.gov/",
+      "why": "News, missions, and images from the U.S. space agency.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "European Space Agency",
+      "creator": "ESA",
+      "url": "https://www.esa.int/",
+      "why": "Missions and science from Europe’s space agency.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "European Southern Observatory",
+      "creator": "ESO",
+      "url": "https://www.eso.org/public/",
+      "why": "Images and news from the world’s leading ground-based observatories.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Hubble Space Telescope",
+      "creator": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/",
+      "why": "News and images from three decades of Hubble.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "James Webb Space Telescope",
+      "creator": "NASA",
+      "url": "https://webb.nasa.gov/",
+      "why": "The latest images from Webb.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Chandra X-ray Observatory",
+      "creator": "Harvard and NASA",
+      "url": "https://chandra.harvard.edu/",
+      "why": "Images of the hot, violent universe.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Space Telescope Science Institute",
+      "creator": "STScI",
+      "url": "https://www.stsci.edu/",
+      "why": "The home of Hubble and Webb science operations.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Sky & Telescope",
+      "creator": "AAS Sky Publishing",
+      "url": "https://skyandtelescope.org/",
+      "why": "Observing guides and astronomy news for amateurs.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Astronomy Magazine",
+      "creator": "Kalmbach",
+      "url": "https://www.astronomy.com/",
+      "why": "News and sky-watching for hobbyists.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Universe Today",
+      "creator": "Fraser Cain",
+      "url": "https://www.universetoday.com/",
+      "why": "Daily space and astronomy news.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Starts With A Bang",
+      "creator": "Ethan Siegel",
+      "url": "https://bigthink.com/starts-with-a-bang/",
+      "why": "A physicist explains cosmology and astrophysics.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "tool",
+      "title": "Stellarium",
+      "creator": "Stellarium team",
+      "url": "https://stellarium.org/",
+      "why": "A free planetarium for your computer.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Heavens-Above",
+      "creator": "Chris Peat",
+      "url": "https://www.heavens-above.com/",
+      "why": "Satellite passes and sky charts for your location.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "In-The-Sky.org",
+      "creator": "In-The-Sky",
+      "url": "https://in-the-sky.org/",
+      "why": "Guides to what is visible in the sky tonight.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "NASA Astrophysics Data System",
+      "creator": "Harvard and NASA",
+      "url": "https://ui.adsabs.harvard.edu/",
+      "why": "The search engine for astronomy literature.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "arXiv: Astrophysics",
+      "creator": "Cornell University",
+      "url": "https://arxiv.org/archive/astro-ph",
+      "why": "The preprint server where astronomy papers appear first.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "SIMBAD Astronomical Database",
+      "creator": "CDS Strasbourg",
+      "url": "http://simbad.u-strasbg.fr/simbad/",
+      "why": "Data and references for objects beyond the solar system.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "NASA Exoplanet Archive",
+      "creator": "Caltech and NASA",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/",
+      "why": "The catalog of confirmed planets around other stars.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Sloan Digital Sky Survey",
+      "creator": "SDSS",
+      "url": "https://www.sdss.org/",
+      "why": "Open data from the biggest map of the universe.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Zooniverse",
+      "creator": "Zooniverse",
+      "url": "https://www.zooniverse.org/",
+      "why": "Citizen science projects, including many in astronomy.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Galaxy Zoo",
+      "creator": "Zooniverse",
+      "url": "https://www.zooniverse.org/projects/zookeeper/galaxy-zoo/",
+      "why": "Help classify galaxies from real survey images.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Minor Planet Center",
+      "creator": "IAU",
+      "url": "https://minorplanetcenter.net/",
+      "why": "The official clearinghouse for asteroids and comets.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "tool",
+      "title": "NASA’s Eyes",
+      "creator": "NASA JPL",
+      "url": "https://eyes.nasa.gov/",
+      "why": "3D visualizations of the solar system and missions.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Night Sky Network",
+      "creator": "NASA JPL",
+      "url": "https://nightsky.jpl.nasa.gov/",
+      "why": "Astronomy clubs, events, and observing resources.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "DarkSky International",
+      "creator": "DarkSky",
+      "url": "https://darksky.org/",
+      "why": "The campaign against light pollution.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "American Astronomical Society",
+      "creator": "AAS",
+      "url": "https://aas.org/",
+      "why": "The professional society for astronomers in North America.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "International Astronomical Union",
+      "creator": "IAU",
+      "url": "https://www.iau.org/",
+      "why": "The body that names planets and objects.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "NASA Image and Video Library",
+      "creator": "NASA",
+      "url": "https://images.nasa.gov/",
+      "why": "Free public-domain images from NASA.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "ESA/Webb",
+      "creator": "ESA",
+      "url": "https://esawebb.org/",
+      "why": "Webb images and explainers from the European side.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Space.com",
+      "creator": "Future",
+      "url": "https://www.space.com/",
+      "why": "Space news and skywatching.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Astrobites",
+      "creator": "Astrobites",
+      "url": "https://astrobites.org/",
+      "why": "Graduate students summarize new astronomy papers.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Planetary Society",
+      "creator": "Planetary Society",
+      "url": "https://www.planetary.org/",
+      "why": "Advocacy and news about space exploration.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "SETI Institute",
+      "creator": "SETI Institute",
+      "url": "https://www.seti.org/",
+      "why": "Research on the search for life beyond Earth.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Timeline of astronomy",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Timeline_of_astronomy",
+      "why": "A chronological map of the field.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Messier object",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Messier_object",
+      "why": "The classic catalog of deep-sky objects.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Particle Creation by Black Holes",
+      "creator": "Stephen Hawking",
+      "year": 1975,
+      "url": "https://en.wikipedia.org/wiki/Hawking_radiation",
+      "why": "Black holes are not entirely black.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Galaxy rotation curves",
+      "creator": "Vera Rubin",
+      "year": 1970,
+      "url": "https://en.wikipedia.org/wiki/Galaxy_rotation_curve",
+      "why": "Evidence that galaxies are mostly dark matter.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Coma Cluster and dark matter",
+      "creator": "Fritz Zwicky",
+      "year": 1933,
+      "url": "https://en.wikipedia.org/wiki/Dark_matter",
+      "why": "The first hint of unseen mass in the universe.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The period-luminosity relation",
+      "creator": "Henrietta Swan Leavitt",
+      "year": 1912,
+      "url": "https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt",
+      "why": "The ruler that measured the universe.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Hertzsprung–Russell diagram",
+      "creator": "Hertzsprung and Russell",
+      "year": 1910,
+      "url": "https://en.wikipedia.org/wiki/Hertzsprung%E2%80%93Russell_diagram",
+      "why": "The map of stellar life cycles.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Stellar Atmospheres",
+      "creator": "Cecilia Payne",
+      "year": 1925,
+      "url": "https://en.wikipedia.org/wiki/Cecilia_Payne-Gaposchkin",
+      "why": "Showed that stars are mostly hydrogen and helium.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Synthesis of the Elements in Stars",
+      "creator": "Burbidge, Burbidge, Fowler, Hoyle",
+      "year": 1957,
+      "url": "https://en.wikipedia.org/wiki/B%C2%B2FH_paper",
+      "why": "How stars forged the elements.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Origin of Chemical Elements",
+      "creator": "Alpher, Bethe, Gamow",
+      "year": 1948,
+      "url": "https://en.wikipedia.org/wiki/Alpher%E2%80%93Bethe%E2%80%93Gamow_paper",
+      "why": "Big Bang nucleosynthesis.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Discovery of the cosmic microwave background",
+      "creator": "Penzias and Wilson",
+      "year": 1965,
+      "url": "https://en.wikipedia.org/wiki/Discovery_of_cosmic_microwave_background_radiation",
+      "why": "Static in an antenna that turned out to be the Big Bang’s afterglow.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "COBE",
+      "creator": "NASA",
+      "year": 1989,
+      "url": "https://en.wikipedia.org/wiki/Cosmic_Background_Explorer",
+      "why": "Mapped the temperature of the early universe.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "WMAP",
+      "creator": "NASA",
+      "year": 2001,
+      "url": "https://en.wikipedia.org/wiki/Wilkinson_Microwave_Anisotropy_Probe",
+      "why": "Measured the age and composition of the universe.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Planck 2018 Results. VI. Cosmological Parameters",
+      "creator": "Planck Collaboration",
+      "year": 2018,
+      "url": "https://arxiv.org/abs/1807.06209",
+      "why": "The most precise measurements of the cosmic microwave background.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Observational Evidence from Supernovae for an Accelerating Universe",
+      "creator": "Riess et al.",
+      "year": 1998,
+      "url": "https://arxiv.org/abs/astro-ph/9805201",
+      "why": "Cosmic expansion is speeding up.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Measurements of Omega and Lambda from 42 High-Redshift Supernovae",
+      "creator": "Perlmutter et al.",
+      "year": 1998,
+      "url": "https://arxiv.org/abs/astro-ph/9812133",
+      "why": "The second team to find the accelerating universe.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Cosmic inflation",
+      "creator": "Alan Guth",
+      "year": 1981,
+      "url": "https://en.wikipedia.org/wiki/Inflation_(cosmology)",
+      "why": "A burst of expansion in the first instants.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Chandrasekhar limit",
+      "creator": "Subrahmanyan Chandrasekhar",
+      "year": 1930,
+      "url": "https://en.wikipedia.org/wiki/Chandrasekhar_limit",
+      "why": "The maximum mass of a white dwarf.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The discovery of pulsars",
+      "creator": "Jocelyn Bell Burnell",
+      "year": 1967,
+      "url": "https://en.wikipedia.org/wiki/Jocelyn_Bell_Burnell",
+      "why": "Regular radio pulses from rotating neutron stars.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Hulse–Taylor binary pulsar",
+      "creator": "Hulse and Taylor",
+      "year": 1974,
+      "url": "https://en.wikipedia.org/wiki/PSR_B1913%2B16",
+      "why": "Indirect evidence of gravitational waves.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+      "creator": "LIGO and Virgo",
+      "year": 2016,
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.116.061102",
+      "why": "The first direct detection of gravitational waves.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "GW170817",
+      "creator": "LIGO, Virgo and partners",
+      "year": 2017,
+      "url": "https://en.wikipedia.org/wiki/GW170817",
+      "why": "A neutron-star merger seen in gravitational waves and light.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "First M87 Event Horizon Telescope Results. I",
+      "creator": "EHT Collaboration",
+      "year": 2019,
+      "url": "https://arxiv.org/abs/1906.11238",
+      "why": "The first image of a black hole.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Sagittarius A*",
+      "creator": "Genzel and Ghez",
+      "year": 2002,
+      "url": "https://en.wikipedia.org/wiki/Sagittarius_A*",
+      "why": "The black hole at the center of our galaxy.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "51 Pegasi b",
+      "creator": "Mayor and Queloz",
+      "year": 1995,
+      "url": "https://en.wikipedia.org/wiki/51_Pegasi_b",
+      "why": "The first planet found around a Sun-like star.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Kepler space telescope",
+      "creator": "NASA",
+      "year": 2009,
+      "url": "https://en.wikipedia.org/wiki/Kepler_space_telescope",
+      "why": "Showed that planets are common.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "TRAPPIST-1",
+      "creator": "Gillon et al.",
+      "year": 2017,
+      "url": "https://en.wikipedia.org/wiki/TRAPPIST-1",
+      "why": "Seven Earth-sized planets around a small star.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Searching for Interstellar Communications",
+      "creator": "Cocconi and Morrison",
+      "year": 1959,
+      "url": "https://en.wikipedia.org/wiki/Search_for_extraterrestrial_intelligence",
+      "why": "The paper that started modern SETI.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "ʻOumuamua",
+      "creator": "Pan-STARRS",
+      "year": 2017,
+      "url": "https://en.wikipedia.org/wiki/%CA%BBOumuamua",
+      "why": "The first known interstellar object seen passing through.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Great Debate",
+      "creator": "Shapley and Curtis",
+      "year": 1920,
+      "url": "https://en.wikipedia.org/wiki/Shapley%E2%80%93Curtis_debate",
+      "why": "Is the Milky Way the whole universe?",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Olbers’ paradox",
+      "creator": "Heinrich Olbers",
+      "year": 1823,
+      "url": "https://en.wikipedia.org/wiki/Olbers%27_paradox",
+      "why": "Why is the night sky dark?",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Kepler’s laws of planetary motion",
+      "creator": "Johannes Kepler",
+      "year": 1619,
+      "url": "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion",
+      "why": "The three rules for how planets orbit.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The steady-state model",
+      "creator": "Hoyle, Bondi, Gold",
+      "year": 1948,
+      "url": "https://en.wikipedia.org/wiki/Steady-state_model",
+      "why": "The rival to the Big Bang that lost to the evidence.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Lemaître and the expanding universe",
+      "creator": "Georges Lemaître",
+      "year": 1927,
+      "url": "https://en.wikipedia.org/wiki/Georges_Lema%C3%AEtre",
+      "why": "The priest who proposed the Big Bang.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Friedmann equations",
+      "creator": "Alexander Friedmann",
+      "year": 1922,
+      "url": "https://en.wikipedia.org/wiki/Friedmann_equations",
+      "why": "How the universe expands according to general relativity.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Great Attractor",
+      "creator": "Lynden-Bell et al.",
+      "year": 1987,
+      "url": "https://en.wikipedia.org/wiki/Great_Attractor",
+      "why": "A pull on our galaxy from a distant mass concentration.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Gamma-ray bursts",
+      "creator": "Klebesadel et al.",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/Gamma-ray_burst",
+      "why": "The most energetic explosions known.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Fast radio bursts",
+      "creator": "Lorimer et al.",
+      "year": 2007,
+      "url": "https://en.wikipedia.org/wiki/Fast_radio_burst",
+      "why": "Millisecond flashes from distant galaxies.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Gaia",
+      "creator": "ESA",
+      "year": 2013,
+      "url": "https://en.wikipedia.org/wiki/Gaia_(spacecraft)",
+      "why": "A map of a billion stars.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Hubble tension",
+      "year": 2019,
+      "url": "https://en.wikipedia.org/wiki/Hubble_tension",
+      "why": "Two measurements of expansion that disagree.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Stellar nucleosynthesis",
+      "creator": "Eddington, Bethe",
+      "year": 1938,
+      "url": "https://en.wikipedia.org/wiki/Stellar_nucleosynthesis",
+      "why": "How stars make the elements.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Lagrange points",
+      "creator": "Joseph-Louis Lagrange",
+      "year": 1772,
+      "url": "https://en.wikipedia.org/wiki/Lagrange_point",
+      "why": "Stable spots in orbital mechanics, now used by telescopes.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Planet Nine",
+      "creator": "Batygin and Brown",
+      "year": 2016,
+      "url": "https://en.wikipedia.org/wiki/Planet_Nine",
+      "why": "Evidence for an unseen planet in the outer solar system.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Giant-impact hypothesis",
+      "creator": "Hartmann and Davis",
+      "year": 1975,
+      "url": "https://en.wikipedia.org/wiki/Giant-impact_hypothesis",
+      "why": "How the Moon likely formed.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Nice model",
+      "creator": "Tsiganis et al.",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/Nice_model",
+      "why": "How the giant planets moved after forming.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Cosmos: A Spacetime Odyssey",
+      "creator": "Neil deGrasse Tyson",
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/Cosmos:_A_Spacetime_Odyssey",
+      "why": "The sequel series, with modern visuals.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The Planets",
+      "creator": "BBC",
+      "year": 2019,
+      "url": "https://en.wikipedia.org/wiki/The_Planets_(2019_TV_series)",
+      "why": "A tour of the solar system with Brian Cox.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "In the Shadow of the Moon",
+      "creator": "David Sington",
+      "year": 2007,
+      "url": "https://en.wikipedia.org/wiki/In_the_Shadow_of_the_Moon",
+      "why": "Apollo astronauts tell their own story.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "For All Mankind",
+      "creator": "Al Reinert",
+      "year": 1989,
+      "url": "https://en.wikipedia.org/wiki/For_All_Mankind_(1989_film)",
+      "why": "The Apollo missions told entirely in footage and voices.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The Farthest",
+      "creator": "Emer Reynolds",
+      "year": 2017,
+      "url": "https://en.wikipedia.org/wiki/The_Farthest",
+      "why": "The story of the Voyager probes.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Contact",
+      "creator": "Robert Zemeckis",
+      "year": 1997,
+      "url": "https://en.wikipedia.org/wiki/Contact_(1997_American_film)",
+      "why": "The film of Sagan’s novel.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Interstellar",
+      "creator": "Christopher Nolan",
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/Interstellar_(film)",
+      "why": "A film built on real physics, with Kip Thorne as advisor.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "2001: A Space Odyssey",
+      "creator": "Stanley Kubrick",
+      "year": 1968,
+      "url": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey_(film)",
+      "why": "The film that made space look real.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "PBS Space Time",
+      "creator": "Matt O’Dowd",
+      "url": "https://www.youtube.com/@pbsspacetime",
+      "why": "Weekly deep dives on cosmology and relativity.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Scott Manley",
+      "creator": "Scott Manley",
+      "url": "https://www.youtube.com/@scottmanley",
+      "why": "Spaceflight news and explainers.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Dr. Becky",
+      "creator": "Rebecca Smethurst",
+      "url": "https://www.youtube.com/@DrBecky",
+      "why": "An Oxford astrophysicist on how we know what we know.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Fraser Cain",
+      "creator": "Fraser Cain",
+      "url": "https://www.youtube.com/@frasercain",
+      "why": "Answers to space questions.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Kurzgesagt",
+      "creator": "Kurzgesagt",
+      "url": "https://www.youtube.com/@kurzgesagt",
+      "why": "Animated explainers on space and science.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Introduction to Astronomy (8.282J)",
+      "creator": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/",
+      "why": "An introductory MIT course, free.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Frontiers and Controversies in Astrophysics",
+      "creator": "Charles Bailyn, Yale",
+      "url": "https://oyc.yale.edu/astronomy/astr-160",
+      "why": "A Yale course on the field’s open questions.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Astronomy: Exploring Time and Space",
+      "creator": "University of Arizona",
+      "url": "https://www.coursera.org/learn/astro",
+      "why": "A free introductory course.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Cosmology and Astronomy",
+      "creator": "Khan Academy",
+      "url": "https://www.khanacademy.org/science/cosmology-and-astronomy",
+      "why": "Free lessons from stars to the Big Bang.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "StarTalk",
+      "creator": "Neil deGrasse Tyson",
+      "url": "https://www.startalkradio.net/",
+      "why": "Science and culture with guests.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Astronomy Cast",
+      "creator": "Fraser Cain and Pamela Gay",
+      "url": "https://astronomycast.com/",
+      "why": "A weekly facts-based tour of astronomy.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Planetary Radio",
+      "creator": "The Planetary Society",
+      "url": "https://www.planetary.org/planetary-radio",
+      "why": "Space exploration news and interviews.",
+      "added": "2026-12-04"
+    }
+  ]
+}

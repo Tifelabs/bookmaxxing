@@ -1,0 +1,468 @@
+{
+  "title": "Architecture and Design",
+  "see": [
+    "art",
+    "engineering"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Pattern Language",
+      "creator": "Christopher Alexander, Sara Ishikawa, Murray Silverstein and collaborators",
+      "year": 1977,
+      "url": "https://www.patternlanguage.com/bookstore/pattern-language.html",
+      "why": "253 patterns for shaping towns, buildings, and rooms. Book overview, not a free full text.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Design of Everyday Things",
+      "creator": "Don Norman",
+      "year": 1988,
+      "url": "https://jnd.org/books/the-design-of-everyday-things-1st-ed/",
+      "why": "Why everyday objects confuse us, and how design can help. Author's overview, not the full book.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Ten Principles for Good Design",
+      "creator": "Dieter Rams",
+      "url": "https://www.vitsoe.com/us/about/good-design",
+      "why": "Ten tests for making objects useful, understandable, durable, and restrained.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Ten Books on Architecture",
+      "creator": "Vitruvius; translated by Morris Hicky Morgan",
+      "url": "https://www.gutenberg.org/ebooks/20239",
+      "why": "Read an ancient architect on materials, proportion, buildings, water, and machines.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Seven Lamps of Architecture",
+      "creator": "John Ruskin",
+      "year": 1849,
+      "url": "https://www.gutenberg.org/ebooks/35898",
+      "why": "A passionate argument about craftsmanship, architectural memory, and the ethics of building.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Grammar of Ornament",
+      "creator": "Owen Jones",
+      "year": 1856,
+      "url": "https://library.si.edu/digital-library/book/grammarornament00jone",
+      "why": "Explore a richly illustrated historical survey of ornament across cultures and periods.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Design Topics",
+      "creator": "Cooper Hewitt, Smithsonian Design Museum",
+      "url": "https://www.cooperhewitt.org/design-topics/",
+      "why": "Follow museum-led introductions to the ways design shapes objects, experiences, and society.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Preface: The Design of Everyday Things, Revised Edition",
+      "creator": "Don Norman",
+      "year": 2013,
+      "url": "https://jnd.org/preface-design-of-everyday-things-revised-edition/",
+      "why": "A free introduction to Norman's updated thinking about understandable, human-centered design.",
+      "added": "2026-12-02"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "The Double Diamond",
+      "creator": "Design Council",
+      "url": "https://www.designcouncil.org.uk/resources/the-double-diamond/",
+      "why": "Understand why good design expands possibilities before narrowing them into solutions.",
+      "added": "2026-12-02"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "The Principles of Universal Design",
+      "creator": "Center for Universal Design, North Carolina State University",
+      "year": 1997,
+      "url": "https://design.ncsu.edu/wp-content/uploads/2022/11/principles-of-universal-design.pdf",
+      "why": "Seven principles for making products and environments usable by people with diverse abilities.",
+      "added": "2026-12-02"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Microsoft Inclusive Design",
+      "creator": "Microsoft",
+      "url": "https://inclusive.microsoft.design/",
+      "why": "Learn to recognize exclusion and design with people whose needs are often overlooked.",
+      "added": "2026-12-02"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Introduction to Web Accessibility",
+      "creator": "W3C Web Accessibility Initiative",
+      "url": "https://www.w3.org/WAI/fundamentals/accessibility-intro/",
+      "why": "Understand how digital design can remove barriers instead of creating them.",
+      "added": "2026-12-02"
+    },
+    {
+      "section": "books",
+      "type": "collection",
+      "title": "Historical Publications Online",
+      "creator": "Cooper Hewitt, Smithsonian Design Museum",
+      "url": "https://www.cooperhewitt.org/publication-category/historical-publications-online/",
+      "why": "Explore digitized museum publications on decorative arts, objects, and design history.",
+      "added": "2026-12-02"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Architecture at the V&A",
+      "creator": "Victoria and Albert Museum",
+      "url": "https://www.vam.ac.uk/collections/architecture",
+      "why": "Study architecture through drawings, models, fragments, and the rooms buildings contain.",
+      "added": "2026-12-01"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Architecture and Design at MoMA",
+      "creator": "Museum of Modern Art",
+      "url": "https://www.moma.org/about/curatorial-departments/architecture-design",
+      "why": "Explore the museum's approach to architecture, industrial design, and graphic communication.",
+      "added": "2026-12-01"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Bauhaus-Archiv: Collection Online",
+      "creator": "Bauhaus-Archiv / Museum für Gestaltung",
+      "url": "https://open-archive.bauhaus.de/",
+      "why": "Examine digitized archival material from the school that connected art, craft, and industry.",
+      "added": "2026-12-01"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Canadian Centre for Architecture Collection",
+      "creator": "Canadian Centre for Architecture",
+      "url": "https://www.cca.qc.ca/en/about-collection",
+      "why": "Discover architectural archives as records of ideas, experiments, decisions, and mistakes.",
+      "added": "2026-12-01"
+    },
+    {
+      "section": "reading",
+      "type": "library",
+      "title": "Getty Research Portal",
+      "creator": "Getty Research Institute",
+      "url": "https://www.getty.edu/research-conservation/tools-databases/research-portal/",
+      "why": "Find freely digitized historical books for researching architecture, ornament, and visual culture.",
+      "added": "2026-12-01"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Historic American Buildings, Engineering, and Landscapes Surveys",
+      "creator": "Library of Congress and National Park Service",
+      "url": "https://www.loc.gov/pictures/collection/hh/",
+      "why": "Compare measured drawings, photographs, and historical reports documenting American places.",
+      "added": "2026-12-01"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "RIBA Pix",
+      "creator": "Royal Institute of British Architects",
+      "url": "https://www.ribapix.com/",
+      "why": "Browse architectural photographs and drawings; image licensing is separate from viewing.",
+      "added": "2026-11-30"
+    },
+    {
+      "section": "reading",
+      "type": "library",
+      "title": "Archnet",
+      "creator": "Aga Khan Documentation Center at MIT and Aga Khan Trust for Culture",
+      "url": "https://www.archnet.org/",
+      "why": "Explore a free multimedia library of architecture and built environments in Muslim societies.",
+      "added": "2026-11-30"
+    },
+    {
+      "section": "reading",
+      "type": "encyclopedia",
+      "title": "SAH Archipedia",
+      "creator": "Society of Architectural Historians and University of Virginia Press",
+      "url": "https://sah-archipedia.org/",
+      "why": "Read architectural histories organized around buildings, landscapes, infrastructure, and places.",
+      "added": "2026-11-30"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Explore Modern",
+      "creator": "Docomomo US",
+      "url": "https://docomomo-us.org/explore-modern/",
+      "why": "Discover modern buildings, their designers, and the challenges of documenting and conserving them.",
+      "added": "2026-11-30"
+    },
+    {
+      "section": "reading",
+      "type": "directory",
+      "title": "Iconic Houses",
+      "creator": "Iconic Houses",
+      "url": "https://www.iconichouses.org/",
+      "why": "Explore notable modern houses and the stories behind their design and preservation.",
+      "added": "2026-11-30"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Vitra Design Museum: Online Collection",
+      "creator": "Vitra Design Museum",
+      "url": "https://collection.design-museum.de/en/",
+      "why": "Study furniture, lighting, textiles, and designer archives through illustrated collection records.",
+      "added": "2026-11-30"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Letterform Archive: The Online Archive",
+      "creator": "Letterform Archive",
+      "url": "https://letterformarchive.org/online-archive/",
+      "why": "An introduction and gateway to digitized lettering, typography, and graphic design collections.",
+      "added": "2026-11-29"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "The Eames Collection",
+      "creator": "Eames Institute of Infinite Curiosity",
+      "url": "https://www.eamesinstitute.org/collection/",
+      "why": "Explore designs, prototypes, and ephemera that reveal Charles and Ray Eames's working methods.",
+      "added": "2026-11-29"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "AIGA Design Archives",
+      "creator": "AIGA",
+      "url": "https://designarchives.aiga.org/",
+      "why": "Browse graphic design recognized through decades of competitions and special collections.",
+      "added": "2026-11-29"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "The 20th-Century Architecture of Frank Lloyd Wright",
+      "creator": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1496",
+      "why": "Explore eight buildings that show Wright's experiments with space, landscape, and everyday life.",
+      "added": "2026-11-29"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "The Architectural Work of Le Corbusier",
+      "creator": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1321/",
+      "why": "Compare seventeen sites across seven countries to understand modernism as an international project.",
+      "added": "2026-11-29"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Bauhaus and Its Sites in Weimar, Dessau and Bernau",
+      "creator": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/729",
+      "why": "See how an experimental design school translated its ideas into buildings and living spaces.",
+      "added": "2026-11-29"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Brasilia",
+      "creator": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/445",
+      "why": "Study a planned capital where urban form and monumental architecture express a national vision.",
+      "added": "2026-11-28"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Historic City of Ahmadabad",
+      "creator": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1551",
+      "why": "Explore an Indian city's dense neighborhoods, timber houses, mosques, and Hindu and Jain temples.",
+      "added": "2026-11-28"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Historic City of Yazd",
+      "creator": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1544",
+      "why": "Discover how earthen construction, windcatchers, and underground water systems support desert living.",
+      "added": "2026-11-28"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Old Walled City of Shibam",
+      "creator": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/192/",
+      "why": "Examine a compact Yemeni city whose mud-brick tower houses demonstrate vertical urban living.",
+      "added": "2026-11-28"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Fujian Tulou",
+      "creator": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1113",
+      "why": "Explore communal earthen buildings that combine housing, defense, and shared social space.",
+      "added": "2026-11-28"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Great Zimbabwe National Monument",
+      "creator": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/364",
+      "why": "Study monumental dry-stone construction and the urban heritage of a major southern African civilization.",
+      "added": "2026-11-28"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Bagan",
+      "creator": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1588",
+      "why": "Explore a Buddhist sacred landscape where temples and stupas connect architecture, devotion, and patronage.",
+      "added": "2026-11-28"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Angkor",
+      "creator": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/668/",
+      "why": "Study Khmer temples and urban landscapes where architecture, water management, and power intersect.",
+      "added": "2026-11-27"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Alhambra, Generalife and Albayzín, Granada",
+      "creator": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/314",
+      "why": "Explore the relationship between palace ornament, gardens, water, and a surrounding historic neighborhood.",
+      "added": "2026-11-27"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "A Global History of Architecture Writing Seminar",
+      "creator": "Mark Jarzombek, MIT",
+      "year": 2008,
+      "url": "https://ocw.mit.edu/courses/4-696-a-global-history-of-architecture-writing-seminar-spring-2008/",
+      "why": "Watch student presentations and examine how architectural history can move beyond national boundaries.",
+      "added": "2026-11-27"
+    },
+    {
+      "section": "reading",
+      "type": "course",
+      "title": "Introduction to Architecture and Environmental Design",
+      "creator": "Lorena Bello Gomez, MIT",
+      "year": 2014,
+      "url": "https://ocw.mit.edu/courses/4-111-introduction-to-architecture-environmental-design-spring-2014/",
+      "why": "Use studio assignments and project examples to practice spatial representation and design thinking.",
+      "added": "2026-11-27"
+    },
+    {
+      "section": "reading",
+      "type": "course",
+      "title": "Design Across Scales, Disciplines and Problem Contexts",
+      "creator": "MIT OpenCourseWare",
+      "year": 2013,
+      "url": "https://ocw.mit.edu/courses/4-110j-design-across-scales-disciplines-and-problem-contexts-spring-2013/pages/syllabus/",
+      "why": "Explore design across different scales through a course inspired by the Eameses' Powers of Ten.",
+      "added": "2026-11-27"
+    },
+    {
+      "section": "watch",
+      "type": "video",
+      "title": "Architecture at the V&A: Curators' Introduction",
+      "creator": "Olivia Horsfall Turner and Rory Hyde, Victoria and Albert Museum",
+      "url": "https://www.vam.ac.uk/articles/architecture-at-the-va",
+      "why": "Let two curators introduce the architectural collection and the museum building that houses it.",
+      "added": "2026-11-27"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Classroom Resource: Films",
+      "creator": "Design Museum",
+      "url": "https://designmuseum.org/discover-design/films-and-other-media/classroom-resource-films",
+      "why": "Watch short introductions to making, materials, and design responses to everyday needs.",
+      "added": "2026-11-26"
+    },
+    {
+      "section": "reading",
+      "type": "design-system",
+      "title": "Material Design 3",
+      "creator": "Google",
+      "url": "https://m3.material.io/",
+      "why": "Explore a coordinated system of interface components, visual styles, and interaction guidance.",
+      "added": "2026-11-26"
+    },
+    {
+      "section": "reading",
+      "type": "design-system",
+      "title": "United States Web Design System",
+      "creator": "U.S. General Services Administration",
+      "url": "https://designsystem.digital.gov/",
+      "why": "Learn how reusable components and design guidance support accessible public-service websites.",
+      "added": "2026-11-26"
+    },
+    {
+      "section": "reading",
+      "type": "toolkit",
+      "title": "Design Kit: Methods",
+      "creator": "IDEO.org",
+      "url": "https://www.designkit.org/methods.html",
+      "why": "Try practical methods for interviewing people, developing ideas, prototyping, and learning from feedback.",
+      "added": "2026-11-26"
+    },
+    {
+      "section": "reading",
+      "type": "toolkit",
+      "title": "Enterprise Design Thinking Toolkit",
+      "creator": "IBM",
+      "url": "https://www.ibm.com/training/enterprise-design-thinking/toolkit",
+      "why": "Use structured activities to clarify user needs, prioritize ideas, and plan better experiences.",
+      "added": "2026-11-26"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Explore Design Across the United States of America",
+      "creator": "Cooper Hewitt and other Smithsonian collections",
+      "url": "https://www.cooperhewitt.org/explore-design-across-the-united-states-of-america/",
+      "why": "Discover objects that connect American communities, local histories, and the decisions designers make.",
+      "added": "2026-11-26"
+    }
+  ]
+}

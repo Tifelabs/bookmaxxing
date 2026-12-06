@@ -1,0 +1,76 @@
+{
+  "title": "Curiosities",
+  "see": [
+    "history",
+    "astronomy",
+    "physics"
+  ],
+  "entries": [
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The Voynich Manuscript",
+      "creator": "Unknown",
+      "year": 1400,
+      "url": "https://collections.library.yale.edu/catalog/2002046",
+      "why": "An illustrated book in an unreadable script. Free scan at Yale.",
+      "added": "2026-11-04"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The Antikythera mechanism",
+      "creator": "Unknown",
+      "year": "100 BCE",
+      "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+      "why": "A 2,000-year-old geared device for predicting eclipses.",
+      "added": "2026-11-04"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The dancing plague of 1518",
+      "year": 1518,
+      "url": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+      "why": "Dozens of people danced in the streets of Strasbourg for days.",
+      "added": "2026-11-03"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The Phaistos Disc",
+      "creator": "Unknown",
+      "year": "1700 BCE",
+      "url": "https://en.wikipedia.org/wiki/Phaistos_Disc",
+      "why": "A Minoan clay disc, still undeciphered.",
+      "added": "2026-11-03"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The Tunguska event",
+      "year": 1908,
+      "url": "https://en.wikipedia.org/wiki/Tunguska_event",
+      "why": "An explosion over Siberia flattened about 80 million trees. No crater was found.",
+      "added": "2026-11-03"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The Mpemba effect",
+      "year": 1963,
+      "url": "https://en.wikipedia.org/wiki/Mpemba_effect",
+      "why": "Under some conditions hot water freezes faster than cold.",
+      "added": "2026-11-03"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The Lindy effect",
+      "year": 1964,
+      "url": "https://en.wikipedia.org/wiki/Lindy_effect",
+      "why": "The longer an idea has survived, the longer you can expect it to last.",
+      "added": "2026-11-03"
+    }
+  ]
+}

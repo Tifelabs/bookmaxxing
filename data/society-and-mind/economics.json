@@ -1,0 +1,50 @@
+{
+  "title": "Economics",
+  "see": [
+    "history",
+    "psychology",
+    "politics-law"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Wealth of Nations",
+      "creator": "Adam Smith",
+      "year": 1776,
+      "url": "https://www.gutenberg.org/ebooks/3300",
+      "why": "The founding book of modern economics.",
+      "added": "2026-10-27"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "I, Pencil",
+      "creator": "Leonard Read",
+      "year": 1958,
+      "url": "https://fee.org/resources/i-pencil/",
+      "why": "No one person knows how to make a pencil, yet pencils get made.",
+      "added": "2026-10-27"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "The Use of Knowledge in Society",
+      "creator": "Friedrich Hayek",
+      "year": 1945,
+      "url": "https://www.econlib.org/library/Essays/hykKnw1.html",
+      "why": "Why prices carry information no planner can gather.",
+      "added": "2026-10-27"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Market for \"Lemons\"",
+      "creator": "George Akerlof",
+      "year": 1970,
+      "url": "https://en.wikipedia.org/wiki/The_Market_for_Lemons",
+      "why": "How hidden information can break a market.",
+      "added": "2026-10-27"
+    }
+  ]
+}

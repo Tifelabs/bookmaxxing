@@ -1,0 +1,39 @@
+{
+  "title": "Anthropology",
+  "see": [
+    "history",
+    "religion-mythology"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Gift",
+      "creator": "Marcel Mauss",
+      "year": 1925,
+      "url": "https://en.wikipedia.org/wiki/The_Gift_(book)",
+      "why": "Why giving creates obligations in every society.",
+      "added": "2026-11-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Argonauts of the Western Pacific",
+      "creator": "Bronisław Malinowski",
+      "year": 1922,
+      "url": "https://en.wikipedia.org/wiki/Argonauts_of_the_Western_Pacific",
+      "why": "The book that defined modern fieldwork.",
+      "added": "2026-11-09"
+    },
+    {
+      "section": "papers",
+      "type": "essay",
+      "title": "Deep Play: Notes on the Balinese Cockfight",
+      "creator": "Clifford Geertz",
+      "year": 1972,
+      "url": "https://en.wikipedia.org/wiki/Clifford_Geertz",
+      "why": "Reading a culture the way you would read a text.",
+      "added": "2026-11-08"
+    }
+  ]
+}

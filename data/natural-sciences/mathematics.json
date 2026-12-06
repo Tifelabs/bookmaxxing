@@ -1,0 +1,971 @@
+{
+  "title": "Mathematics",
+  "see": [
+    "computer-science",
+    "physics",
+    "cryptography"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Elements of Euclid (Byrne edition)",
+      "creator": "Euclid, Oliver Byrne",
+      "year": 1847,
+      "url": "https://www.math.ubc.ca/~cass/euclid/byrne.html",
+      "why": "Geometry taught with colored diagrams instead of letters.",
+      "added": "2026-10-30"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Mathematician's Apology",
+      "creator": "G. H. Hardy",
+      "year": 1940,
+      "url": "https://en.wikipedia.org/wiki/A_Mathematician%27s_Apology",
+      "why": "Why a pure mathematician thinks the work is worth doing.",
+      "added": "2026-10-30"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "A Mathematician's Lament",
+      "creator": "Paul Lockhart",
+      "year": 2002,
+      "url": "https://www.maa.org/external_archive/devlin/LockhartsLament.pdf",
+      "why": "Why school makes a beautiful subject dull.",
+      "added": "2026-10-30"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "What's New",
+      "creator": "Terence Tao",
+      "url": "https://terrytao.wordpress.com/",
+      "why": "A Fields medalist explains his field in plain language.",
+      "added": "2026-10-30"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "On Formally Undecidable Propositions",
+      "creator": "Kurt Gödel",
+      "year": 1931,
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6del%27s_incompleteness_theorems",
+      "why": "No consistent system of arithmetic can prove all truths about itself.",
+      "added": "2026-10-30"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Linear Algebra",
+      "creator": "Gilbert Strang",
+      "year": 2010,
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+      "why": "A full MIT course on the math behind most modern technology.",
+      "added": "2026-10-30"
+    },
+    {
+      "section": "watch",
+      "type": "video",
+      "title": "3Blue1Brown",
+      "creator": "Grant Sanderson",
+      "url": "https://www.3blue1brown.com/",
+      "why": "Visual explanations of calculus, linear algebra, and more.",
+      "added": "2026-10-29"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Gödel, Escher, Bach",
+      "creator": "Douglas Hofstadter",
+      "year": 1979,
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach",
+      "why": "Logic, music, and art as one idea about self-reference.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "How to Solve It",
+      "creator": "George Pólya",
+      "year": 1945,
+      "url": "https://en.wikipedia.org/wiki/How_to_Solve_It",
+      "why": "A short guide to attacking problems that every mathematician learns from.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Proofs and Refutations",
+      "creator": "Imre Lakatos",
+      "year": 1976,
+      "url": "https://en.wikipedia.org/wiki/Proofs_and_Refutations",
+      "why": "A dialogue showing how mathematical ideas really develop.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "What Is Mathematics?",
+      "creator": "Courant and Robbins",
+      "year": 1941,
+      "url": "https://en.wikipedia.org/wiki/What_Is_Mathematics%3F",
+      "why": "A tour of the whole subject for curious non-specialists.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Concrete Mathematics",
+      "creator": "Graham, Knuth, Patashnik",
+      "year": 1989,
+      "url": "https://en.wikipedia.org/wiki/Concrete_Mathematics",
+      "why": "The math behind computer science, written with wit.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Principia Mathematica",
+      "creator": "Whitehead and Russell",
+      "year": 1910,
+      "url": "https://en.wikipedia.org/wiki/Principia_Mathematica",
+      "why": "The attempt to derive mathematics from pure logic.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Introduction to Mathematical Philosophy",
+      "creator": "Bertrand Russell",
+      "year": 1919,
+      "url": "https://en.wikipedia.org/wiki/Introduction_to_Mathematical_Philosophy",
+      "why": "Numbers, infinity, and logic explained without symbols.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Man Who Knew Infinity",
+      "creator": "Robert Kanigel",
+      "year": 1991,
+      "url": "https://en.wikipedia.org/wiki/The_Man_Who_Knew_Infinity",
+      "why": "The life of Ramanujan and his collaboration with Hardy.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Flatland",
+      "creator": "Edwin A. Abbott",
+      "year": 1884,
+      "url": "https://www.gutenberg.org/ebooks/97",
+      "why": "A satire that teaches you to imagine other dimensions.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Calculus Made Easy",
+      "creator": "Silvanus P. Thompson",
+      "year": 1910,
+      "url": "https://www.gutenberg.org/ebooks/33283",
+      "why": "The calculus classic that begins \"what one fool can do, another can.\"",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Naive Set Theory",
+      "creator": "Paul Halmos",
+      "year": 1960,
+      "url": "https://en.wikipedia.org/wiki/Naive_Set_Theory_(book)",
+      "why": "A short, readable introduction to sets.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Principles of Mathematical Analysis",
+      "creator": "Walter Rudin",
+      "year": 1953,
+      "url": "https://en.wikipedia.org/wiki/Principles_of_Mathematical_Analysis",
+      "why": "The famously terse \"Baby Rudin\".",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Linear Algebra Done Right",
+      "creator": "Sheldon Axler",
+      "year": 1996,
+      "url": "https://linear.axler.net/",
+      "why": "Linear algebra without determinants, free to read online.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Princeton Companion to Mathematics",
+      "creator": "Timothy Gowers, ed.",
+      "year": 2008,
+      "url": "https://en.wikipedia.org/wiki/The_Princeton_Companion_to_Mathematics",
+      "why": "A big survey of modern mathematics by its practitioners.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Gödel’s Proof",
+      "creator": "Nagel and Newman",
+      "year": 1958,
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6del%27s_Proof",
+      "why": "The incompleteness theorem explained to general readers.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "An Introduction to the Theory of Numbers",
+      "creator": "Hardy and Wright",
+      "year": 1938,
+      "url": "https://en.wikipedia.org/wiki/An_Introduction_to_the_Theory_of_Numbers",
+      "why": "A classic number theory text still in print.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Éléments de mathématique",
+      "creator": "Nicolas Bourbaki",
+      "year": 1939,
+      "url": "https://en.wikipedia.org/wiki/%C3%89l%C3%A9ments_de_math%C3%A9matique",
+      "why": "The collective attempt to rebuild mathematics on structures.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Euclid’s Elements (Joyce edition)",
+      "creator": "Euclid, David Joyce",
+      "year": -300,
+      "url": "https://mathcs.clarku.edu/~djoyce/elements/elements.html",
+      "why": "The Elements online with interactive diagrams and commentary.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "A First Course in Linear Algebra",
+      "creator": "Robert Beezer",
+      "url": "http://linear.ups.edu/",
+      "why": "A free, open textbook with many exercises.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Book of Proof",
+      "creator": "Richard Hammack",
+      "url": "https://www.people.vcu.edu/~rhammack/BookOfProof/",
+      "why": "A gentle, free introduction to writing proofs.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Zero: The Biography of a Dangerous Idea",
+      "creator": "Charles Seife",
+      "year": 2000,
+      "url": "https://en.wikipedia.org/wiki/Zero:_The_Biography_of_a_Dangerous_Idea",
+      "why": "How the number zero changed science and religion.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Music of the Primes",
+      "creator": "Marcus du Sautoy",
+      "year": 2003,
+      "url": "https://en.wikipedia.org/wiki/The_Music_of_the_Primes",
+      "why": "The story of the Riemann hypothesis.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Prime Obsession",
+      "creator": "John Derbyshire",
+      "year": 2003,
+      "url": "https://en.wikipedia.org/wiki/Prime_Obsession",
+      "why": "Riemann’s hypothesis, with the mathematics included.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "The Napkin Project",
+      "creator": "Evan Chen",
+      "url": "https://web.evanchen.cc/napkin.html",
+      "why": "A friendly tour of advanced undergraduate mathematics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "A Course of Pure Mathematics",
+      "creator": "G. H. Hardy",
+      "year": 1908,
+      "url": "https://en.wikipedia.org/wiki/A_Course_of_Pure_Mathematics",
+      "why": "The book that taught a generation rigorous analysis.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "topic",
+      "title": "Ramanujan’s notebooks",
+      "creator": "Srinivasa Ramanujan",
+      "year": 1914,
+      "url": "https://en.wikipedia.org/wiki/Ramanujan%27s_lost_notebook",
+      "why": "Thousands of formulas, many still being proved.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Gowers’s Weblog",
+      "creator": "Timothy Gowers",
+      "url": "https://gowers.wordpress.com/",
+      "why": "A Fields medalist thinks out loud about proofs and teaching.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Quanta Magazine: Mathematics",
+      "creator": "Simons Foundation",
+      "url": "https://www.quantamagazine.org/mathematics/",
+      "why": "Careful journalism on mathematics for curious non-specialists.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Mathematics Stack Exchange",
+      "creator": "Stack Exchange",
+      "url": "https://math.stackexchange.com/",
+      "why": "Questions and answers on every level of mathematics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "MathOverflow",
+      "creator": "Stack Exchange",
+      "url": "https://mathoverflow.net/",
+      "why": "Research-level questions answered by professional mathematicians.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Wolfram MathWorld",
+      "creator": "Eric Weisstein",
+      "url": "https://mathworld.wolfram.com/",
+      "why": "An encyclopedia of mathematics with precise entries.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "nLab",
+      "creator": "nLab contributors",
+      "url": "https://ncatlab.org/nlab/show/HomePage",
+      "why": "A wiki for category theory and higher mathematics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "On-Line Encyclopedia of Integer Sequences",
+      "creator": "OEIS Foundation",
+      "url": "https://oeis.org/",
+      "why": "Look up a sequence of numbers and find where it appears.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Art of Problem Solving",
+      "creator": "AoPS",
+      "url": "https://artofproblemsolving.com/",
+      "why": "Problems, books, and a community for competition math.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "exercise",
+      "title": "Project Euler",
+      "creator": "Colin Hughes",
+      "url": "https://projecteuler.net/",
+      "why": "Hundreds of math-and-programming problems.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "tool",
+      "title": "Desmos Graphing Calculator",
+      "creator": "Desmos",
+      "url": "https://www.desmos.com/calculator",
+      "why": "A free graphing calculator that runs in the browser.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "tool",
+      "title": "GeoGebra",
+      "creator": "GeoGebra",
+      "url": "https://www.geogebra.org/",
+      "why": "Free dynamic geometry, algebra, and calculus software.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "MacTutor History of Mathematics",
+      "creator": "University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/",
+      "why": "Biographies and histories of mathematicians and ideas.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "interactive",
+      "title": "Mathigon",
+      "creator": "Mathigon",
+      "url": "https://mathigon.org/",
+      "why": "Interactive textbooks and polypads for exploring math.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "BetterExplained",
+      "creator": "Kalid Azad",
+      "url": "https://betterexplained.com/",
+      "why": "Intuitive explanations of math concepts.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "The Endeavour",
+      "creator": "John D. Cook",
+      "url": "https://www.johndcook.com/blog/",
+      "why": "Short, practical posts on applied mathematics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Notices of the American Mathematical Society",
+      "creator": "AMS",
+      "url": "https://www.ams.org/journals/notices/",
+      "why": "Articles on mathematics and the profession.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Plus Magazine",
+      "creator": "University of Cambridge",
+      "url": "https://plus.maths.org/",
+      "why": "Accessible articles on mathematics and its applications.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Cut the Knot",
+      "creator": "Alexander Bogomolny",
+      "url": "https://www.cut-the-knot.org/",
+      "why": "Interactive puzzles and proofs, many with applets.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "List of unsolved problems in mathematics",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics",
+      "why": "A map of what mathematicians still cannot answer.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "The Millennium Prize Problems",
+      "creator": "Clay Mathematics Institute",
+      "url": "https://www.claymath.org/millennium-problems/",
+      "why": "Seven great problems with a million-dollar prize each.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Glossary of areas of mathematics",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_areas_of_mathematics",
+      "why": "A short map of the fields of mathematics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Mathematics Subject Classification",
+      "creator": "AMS and zbMATH",
+      "url": "https://en.wikipedia.org/wiki/Mathematics_Subject_Classification",
+      "why": "The scheme mathematicians use to sort the whole subject.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Unreasonable Effectiveness of Mathematics in the Natural Sciences",
+      "creator": "Eugene Wigner",
+      "year": 1960,
+      "url": "https://en.wikipedia.org/wiki/The_Unreasonable_Effectiveness_of_Mathematics_in_the_Natural_Sciences",
+      "why": "Why abstract math keeps describing the physical world.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Solutio problematis ad geometriam situs pertinentis",
+      "creator": "Leonhard Euler",
+      "year": 1736,
+      "url": "https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg",
+      "why": "The Seven Bridges of Königsberg and the birth of graph theory.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "On the Number of Primes Less Than a Given Magnitude",
+      "creator": "Bernhard Riemann",
+      "year": 1859,
+      "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis",
+      "why": "The paper that posed the Riemann hypothesis.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "On a Property of the Collection of All Real Algebraic Numbers",
+      "creator": "Georg Cantor",
+      "year": 1874,
+      "url": "https://en.wikipedia.org/wiki/Cantor%27s_first_set_theory_article",
+      "why": "Showed that some infinities are bigger than others.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Mathematical Problems",
+      "creator": "David Hilbert",
+      "year": 1900,
+      "url": "https://en.wikipedia.org/wiki/Hilbert%27s_problems",
+      "why": "Twenty-three problems that set a century’s agenda.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Russell’s paradox",
+      "creator": "Bertrand Russell",
+      "year": 1901,
+      "url": "https://en.wikipedia.org/wiki/Russell%27s_paradox",
+      "why": "The set of all sets that do not contain themselves.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Stetigkeit und irrationale Zahlen",
+      "creator": "Richard Dedekind",
+      "year": 1872,
+      "url": "https://en.wikipedia.org/wiki/Dedekind_cut",
+      "why": "A rigorous construction of the real numbers.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Non-Euclidean geometry",
+      "creator": "Lobachevsky and Bolyai",
+      "year": 1830,
+      "url": "https://en.wikipedia.org/wiki/Non-Euclidean_geometry",
+      "why": "Geometry without the parallel postulate.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Independence of the Continuum Hypothesis",
+      "creator": "Paul Cohen",
+      "year": 1963,
+      "url": "https://en.wikipedia.org/wiki/Continuum_hypothesis",
+      "why": "Introduced forcing, and showed the continuum hypothesis is undecidable.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Modular Elliptic Curves and Fermat’s Last Theorem",
+      "creator": "Andrew Wiles",
+      "year": 1995,
+      "url": "https://en.wikipedia.org/wiki/Wiles%27s_proof_of_Fermat%27s_Last_Theorem",
+      "why": "The proof of a 350-year-old problem.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Entropy Formula for the Ricci Flow and Its Geometric Applications",
+      "creator": "Grigori Perelman",
+      "year": 2002,
+      "url": "https://arxiv.org/abs/math/0211159",
+      "why": "The first of three papers that proved the Poincaré conjecture.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Primes Contain Arbitrarily Long Arithmetic Progressions",
+      "creator": "Green and Tao",
+      "year": 2004,
+      "url": "https://arxiv.org/abs/math/0404188",
+      "why": "Structure hidden inside the primes.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Small Gaps Between Primes",
+      "creator": "James Maynard",
+      "year": 2013,
+      "url": "https://arxiv.org/abs/1311.4600",
+      "why": "Shows primes appear in bounded gaps infinitely often.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Every Planar Map Is Four Colorable",
+      "creator": "Appel and Haken",
+      "year": 1976,
+      "url": "https://en.wikipedia.org/wiki/Four_color_theorem",
+      "why": "The first major theorem proved with a computer.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Formal Proof of the Kepler Conjecture",
+      "creator": "Hales et al.",
+      "year": 2015,
+      "url": "https://en.wikipedia.org/wiki/Kepler_conjecture",
+      "why": "How best to stack oranges, proved and checked by machine.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Sphere Packing Problem in Dimension 8",
+      "creator": "Maryna Viazovska",
+      "year": 2016,
+      "url": "https://arxiv.org/abs/1603.04246",
+      "why": "A short proof of an exceptionally hard packing problem.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "How Long Is the Coast of Britain?",
+      "creator": "Benoit Mandelbrot",
+      "year": 1967,
+      "url": "https://en.wikipedia.org/wiki/How_Long_Is_the_Coast_of_Britain%3F_Statistical_Self-Similarity_and_Fractional_Dimension",
+      "why": "Introduced fractal dimension.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "On Random Graphs I",
+      "creator": "Erdős and Rényi",
+      "year": 1959,
+      "url": "https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93R%C3%A9nyi_model",
+      "why": "Founded the theory of random graphs.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Equilibrium Points in N-Person Games",
+      "creator": "John Nash",
+      "year": 1950,
+      "url": "https://en.wikipedia.org/wiki/Nash_equilibrium",
+      "why": "The Nash equilibrium, in a one-page paper.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Zur Theorie der Gesellschaftsspiele",
+      "creator": "John von Neumann",
+      "year": 1928,
+      "url": "https://en.wikipedia.org/wiki/Minimax_theorem",
+      "why": "The minimax theorem, which founded game theory.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Grundbegriffe der Wahrscheinlichkeitsrechnung",
+      "creator": "Andrey Kolmogorov",
+      "year": 1933,
+      "url": "https://en.wikipedia.org/wiki/Probability_axioms",
+      "why": "Put probability on an axiomatic footing.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "An Essay towards Solving a Problem in the Doctrine of Chances",
+      "creator": "Thomas Bayes",
+      "year": 1763,
+      "url": "https://en.wikipedia.org/wiki/Bayes%27_theorem",
+      "why": "The origin of Bayesian inference.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Nova Methodus pro Maximis et Minimis",
+      "creator": "Gottfried Leibniz",
+      "year": 1684,
+      "url": "https://en.wikipedia.org/wiki/Nova_Methodus_pro_Maximis_et_Minimis",
+      "why": "The first published account of differential calculus.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Weil conjectures",
+      "creator": "André Weil",
+      "year": 1949,
+      "url": "https://en.wikipedia.org/wiki/Weil_conjectures",
+      "why": "Ties counting solutions to topology, and drove a revolution in geometry.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "An Algorithm for the Machine Calculation of Complex Fourier Series",
+      "creator": "Cooley and Tukey",
+      "year": 1965,
+      "url": "https://en.wikipedia.org/wiki/Cooley%E2%80%93Tukey_FFT_algorithm",
+      "why": "The fast Fourier transform.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "On a Problem of Formal Logic",
+      "creator": "Frank Ramsey",
+      "year": 1930,
+      "url": "https://en.wikipedia.org/wiki/Ramsey%27s_theorem",
+      "why": "Complete disorder is impossible in large enough structures.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Sur la décomposition des ensembles de points",
+      "creator": "Banach and Tarski",
+      "year": 1924,
+      "url": "https://en.wikipedia.org/wiki/Banach%E2%80%93Tarski_paradox",
+      "why": "A ball cut into pieces that reassemble into two balls.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Über Abbildung von Mannigfaltigkeiten",
+      "creator": "L. E. J. Brouwer",
+      "year": 1911,
+      "url": "https://en.wikipedia.org/wiki/Brouwer_fixed-point_theorem",
+      "why": "The fixed-point theorem.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Poincaré conjecture",
+      "creator": "Henri Poincaré",
+      "year": 1904,
+      "url": "https://en.wikipedia.org/wiki/Poincar%C3%A9_conjecture",
+      "why": "The only Millennium Problem solved so far.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "General Theory of Natural Equivalences",
+      "creator": "Eilenberg and Mac Lane",
+      "year": 1945,
+      "url": "https://en.wikipedia.org/wiki/Category_theory",
+      "why": "The paper that introduced category theory.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Numberphile",
+      "creator": "Brady Haran",
+      "url": "https://www.numberphile.com/",
+      "why": "Mathematicians explain their favorite numbers and puzzles.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Stand-up Maths",
+      "creator": "Matt Parker",
+      "url": "https://www.youtube.com/@standupmaths",
+      "why": "Funny, hands-on mathematics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Mathologer",
+      "creator": "Burkard Polster",
+      "url": "https://www.youtube.com/@Mathologer",
+      "why": "Careful visual explanations of beautiful proofs.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Eddie Woo",
+      "creator": "Eddie Woo",
+      "url": "https://www.youtube.com/@misterwootube",
+      "why": "School-level mathematics taught with real enthusiasm.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Khan Academy: Mathematics",
+      "creator": "Khan Academy",
+      "url": "https://www.khanacademy.org/math",
+      "why": "Free lessons and exercises from arithmetic to calculus.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Single Variable Calculus (18.01SC)",
+      "creator": "David Jerison, MIT",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+      "why": "MIT’s full first calculus course, free.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Multivariable Calculus (18.02SC)",
+      "creator": "Denis Auroux, MIT",
+      "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/",
+      "why": "Calculus in several variables, with lectures and problems.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Differential Equations (18.03SC)",
+      "creator": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/",
+      "why": "A full MIT course on differential equations.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Statistics 110: Probability",
+      "creator": "Joe Blitzstein, Harvard",
+      "url": "https://projects.iq.harvard.edu/stat110",
+      "why": "A beloved probability course with full lectures online.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Essence of Linear Algebra",
+      "creator": "Grant Sanderson",
+      "url": "https://www.3blue1brown.com/topics/linear-algebra",
+      "why": "The geometric picture behind matrices and vectors.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Essence of Calculus",
+      "creator": "Grant Sanderson",
+      "url": "https://www.3blue1brown.com/topics/calculus",
+      "why": "Calculus rebuilt from visual intuition.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Dimensions",
+      "creator": "Leys, Ghys, Alvarez",
+      "url": "https://www.dimensions-math.org/",
+      "why": "A free film that walks you through the fourth dimension.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "N Is a Number: A Portrait of Paul Erdős",
+      "creator": "George Csicsery",
+      "year": 1993,
+      "url": "https://en.wikipedia.org/wiki/N_Is_a_Number",
+      "why": "A film about the most prolific mathematician in history.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The Story of Maths",
+      "creator": "Marcus du Sautoy",
+      "year": 2008,
+      "url": "https://en.wikipedia.org/wiki/The_Story_of_Maths",
+      "why": "A four-part BBC history of mathematics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Hunting the Hidden Dimension",
+      "creator": "NOVA",
+      "year": 2008,
+      "url": "https://en.wikipedia.org/wiki/Hunting_the_Hidden_Dimension",
+      "why": "The story of fractals and their uses.",
+      "added": "2026-12-03"
+    }
+  ]
+}

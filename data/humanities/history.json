@@ -1,0 +1,46 @@
+{
+  "title": "History",
+  "see": [
+    "earth-science",
+    "economics",
+    "curiosities"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Histories",
+      "creator": "Herodotus",
+      "year": "430 BCE",
+      "url": "https://en.wikipedia.org/wiki/Histories_(Herodotus)",
+      "why": "The first great work of history, full of digressions.",
+      "added": "2026-11-08"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Decline and Fall of the Roman Empire",
+      "creator": "Edward Gibbon",
+      "year": 1776,
+      "url": "https://en.wikipedia.org/wiki/The_History_of_the_Decline_and_Fall_of_the_Roman_Empire",
+      "why": "History written as great prose.",
+      "added": "2026-11-08"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Internet Archive",
+      "url": "https://archive.org/",
+      "why": "Millions of free books, documents, and recordings.",
+      "added": "2026-11-08"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Library of Congress Digital Collections",
+      "url": "https://www.loc.gov/collections/",
+      "why": "Photographs, maps, manuscripts, and newspapers.",
+      "added": "2026-11-08"
+    }
+  ]
+}

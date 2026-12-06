@@ -1,0 +1,981 @@
+{
+  "title": "Computer Science",
+  "see": [
+    "mathematics",
+    "programming",
+    "ai"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Gödel, Escher, Bach",
+      "creator": "Douglas Hofstadter",
+      "year": 1979,
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach",
+      "why": "Logic, music, and art as one idea about self-reference.",
+      "added": "2026-10-24"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "The Rise of Worse Is Better",
+      "creator": "Richard Gabriel",
+      "year": 1991,
+      "url": "https://www.dreamsongs.com/RiseOfWorseIsBetter.html",
+      "why": "Why simple software often beats the right design.",
+      "added": "2026-10-24"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "On Computable Numbers",
+      "creator": "Alan Turing",
+      "year": 1936,
+      "url": "https://en.wikipedia.org/wiki/On_Computable_Numbers,_with_an_Application_to_the_Entscheidungsproblem",
+      "why": "Defines the computer and proves what none can compute.",
+      "added": "2026-10-24"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Mathematical Theory of Communication",
+      "creator": "Claude Shannon",
+      "year": 1948,
+      "url": "https://en.wikipedia.org/wiki/A_Mathematical_Theory_of_Communication",
+      "why": "Invented the bit and information theory.",
+      "added": "2026-10-24"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "CS50",
+      "creator": "David Malan, Harvard",
+      "url": "https://cs50.harvard.edu/x/",
+      "why": "A friendly, rigorous introduction to computer science.",
+      "added": "2026-10-23"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Introduction to Algorithms",
+      "creator": "Cormen, Leiserson, Rivest, Stein",
+      "year": 1990,
+      "url": "https://en.wikipedia.org/wiki/Introduction_to_Algorithms",
+      "why": "The standard algorithms textbook, known as CLRS.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "The Algorithm Design Manual",
+      "creator": "Steven Skiena",
+      "year": 1997,
+      "url": "https://en.wikipedia.org/wiki/The_Algorithm_Design_Manual",
+      "why": "Practical advice on choosing and designing algorithms.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Introduction to the Theory of Computation",
+      "creator": "Michael Sipser",
+      "year": 1996,
+      "url": "https://en.wikipedia.org/wiki/Introduction_to_the_Theory_of_Computation",
+      "why": "A clear introduction to automata and complexity.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Computers and Intractability",
+      "creator": "Garey and Johnson",
+      "year": 1979,
+      "url": "https://en.wikipedia.org/wiki/Computers_and_Intractability",
+      "why": "The classic guide to NP-completeness.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Annotated Turing",
+      "creator": "Charles Petzold",
+      "year": 2008,
+      "url": "https://en.wikipedia.org/wiki/The_Annotated_Turing",
+      "why": "A guided reading of Turing’s 1936 paper.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Information",
+      "creator": "James Gleick",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/The_Information:_A_History,_a_Theory,_a_Flood",
+      "why": "A history of information from drums to the internet.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Turing’s Cathedral",
+      "creator": "George Dyson",
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/Turing%27s_Cathedral",
+      "why": "The people who built the first modern computers.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Innovators",
+      "creator": "Walter Isaacson",
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/The_Innovators_(book)",
+      "why": "A history of the digital revolution through its people.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Hackers",
+      "creator": "Steven Levy",
+      "year": 1984,
+      "url": "https://en.wikipedia.org/wiki/Hackers:_Heroes_of_the_Computer_Revolution",
+      "why": "The culture of the early computing pioneers.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "What the Dormouse Said",
+      "creator": "John Markoff",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/What_the_Dormouse_Said",
+      "why": "How the 1960s counterculture shaped personal computing.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Cuckoo’s Egg",
+      "creator": "Clifford Stoll",
+      "year": 1989,
+      "url": "https://en.wikipedia.org/wiki/The_Cuckoo%27s_Egg_(book)",
+      "why": "A true story of tracking a hacker through the early internet.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Computer Networking: A Top-Down Approach",
+      "creator": "Kurose and Ross",
+      "year": 2000,
+      "url": "https://en.wikipedia.org/wiki/Computer_Networking:_A_Top-Down_Approach",
+      "why": "A well-known networking textbook.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Computer Architecture: A Quantitative Approach",
+      "creator": "Hennessy and Patterson",
+      "year": 1990,
+      "url": "https://en.wikipedia.org/wiki/Computer_Architecture:_A_Quantitative_Approach",
+      "why": "The standard text on processor design.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Designing Data-Intensive Applications",
+      "creator": "Martin Kleppmann",
+      "year": 2017,
+      "url": "https://en.wikipedia.org/wiki/Designing_Data-Intensive_Applications",
+      "why": "The principles behind modern data systems.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Types and Programming Languages",
+      "creator": "Benjamin Pierce",
+      "year": 2002,
+      "url": "https://en.wikipedia.org/wiki/Types_and_Programming_Languages",
+      "why": "The standard introduction to type systems.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Software Foundations",
+      "creator": "Pierce et al.",
+      "url": "https://softwarefoundations.cis.upenn.edu/",
+      "why": "A free, machine-checked course on proving programs correct.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Little Schemer",
+      "creator": "Friedman and Felleisen",
+      "year": 1974,
+      "url": "https://en.wikipedia.org/wiki/The_Little_Schemer",
+      "why": "Learning recursion through a series of questions.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Compilers: Principles, Techniques, and Tools",
+      "creator": "Aho, Lam, Sethi, Ullman",
+      "year": 1986,
+      "url": "https://en.wikipedia.org/wiki/Compilers:_Principles,_Techniques,_and_Tools",
+      "why": "The Dragon Book on compiler construction.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Hacker’s Delight",
+      "creator": "Henry S. Warren",
+      "year": 2002,
+      "url": "https://en.wikipedia.org/wiki/Hacker%27s_Delight",
+      "why": "A collection of clever bit tricks and low-level algorithms.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Society of Mind",
+      "creator": "Marvin Minsky",
+      "year": 1986,
+      "url": "https://en.wikipedia.org/wiki/Society_of_Mind",
+      "why": "A theory of intelligence as many simple agents.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Open Data Structures",
+      "creator": "Pat Morin",
+      "url": "https://opendatastructures.org/",
+      "why": "A free textbook on data structures.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Algorithms",
+      "creator": "Jeff Erickson",
+      "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/",
+      "why": "A free, rigorous textbook with exercises.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Art of Computer Programming",
+      "creator": "Donald Knuth",
+      "year": 1968,
+      "url": "https://en.wikipedia.org/wiki/The_Art_of_Computer_Programming",
+      "why": "The deepest survey of algorithms ever written.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Edsger W. Dijkstra Archive",
+      "creator": "University of Texas",
+      "url": "https://www.cs.utexas.edu/~EWD/",
+      "why": "The handwritten notes of a computing pioneer.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Computer Science Unplugged",
+      "creator": "CS Unplugged",
+      "url": "https://www.csunplugged.org/",
+      "why": "Activities that teach CS without computers.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Lobsters",
+      "creator": "Lobsters community",
+      "url": "https://lobste.rs/",
+      "why": "A link community for computing topics.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Communications of the ACM",
+      "creator": "ACM",
+      "url": "https://cacm.acm.org/",
+      "why": "News and articles from the field’s main society.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "ACM Digital Library",
+      "creator": "ACM",
+      "url": "https://dl.acm.org/",
+      "why": "The library of computing research.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "dblp",
+      "creator": "Schloss Dagstuhl",
+      "url": "https://dblp.org/",
+      "why": "A bibliography of computer science publications.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "arXiv: Computer Science",
+      "creator": "Cornell University",
+      "url": "https://arxiv.org/archive/cs",
+      "why": "Where new CS research appears first.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Computational Complexity",
+      "creator": "Fortnow and Gasarch",
+      "url": "https://blog.computationalcomplexity.org/",
+      "why": "Two theorists on complexity and the profession.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Gödel’s Lost Letter and P=NP",
+      "creator": "Richard Lipton and Ken Regan",
+      "url": "https://rjlipton.com/",
+      "why": "Essays on theory, with history and puzzles.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Shtetl-Optimized",
+      "creator": "Scott Aaronson",
+      "url": "https://scottaaronson.blog/",
+      "why": "A theorist on quantum computing, complexity, and much else.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "The Morning Paper",
+      "creator": "Adrian Colyer",
+      "url": "https://blog.acolyer.org/",
+      "why": "Daily summaries of important computing papers.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Quanta Magazine: Computer Science",
+      "creator": "Simons Foundation",
+      "url": "https://www.quantamagazine.org/computer-science/",
+      "why": "Careful journalism on theory and algorithms.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Papers We Love",
+      "creator": "Papers We Love",
+      "url": "https://paperswelove.org/",
+      "why": "A community that reads and discusses classic papers.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Computer History Museum",
+      "creator": "CHM",
+      "url": "https://computerhistory.org/",
+      "why": "Collections and stories from the history of computing.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "The Turing Digital Archive",
+      "creator": "King’s College Cambridge",
+      "url": "https://turingarchive.kings.cam.ac.uk/",
+      "why": "Turing’s papers, scanned and free.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "ACM A.M. Turing Award Lectures",
+      "creator": "ACM",
+      "url": "https://amturing.acm.org/",
+      "why": "The lectures and biographies of the field’s top honorees.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "tool",
+      "title": "VisuAlgo",
+      "creator": "Steven Halim",
+      "url": "https://visualgo.net/",
+      "why": "Animations of data structures and algorithms.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Big-O Cheat Sheet",
+      "creator": "Eric Rowell",
+      "url": "https://www.bigocheatsheet.com/",
+      "why": "Complexity of common algorithms at a glance.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "tool",
+      "title": "Data Structure Visualizations",
+      "creator": "David Galles",
+      "url": "https://www.cs.usfca.edu/~galles/visualization/Algorithms.html",
+      "why": "Step through classic algorithms interactively.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Computer Science Stack Exchange",
+      "creator": "Stack Exchange",
+      "url": "https://cs.stackexchange.com/",
+      "why": "Questions and answers on CS fundamentals.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Theoretical Computer Science Stack Exchange",
+      "creator": "Stack Exchange",
+      "url": "https://cstheory.stackexchange.com/",
+      "why": "Research-level theory questions.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Complexity Zoo",
+      "creator": "Scott Aaronson",
+      "url": "https://complexityzoo.net/",
+      "why": "A guide to complexity classes.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Rosetta Code",
+      "creator": "Rosetta Code",
+      "url": "https://rosettacode.org/",
+      "why": "The same tasks solved in hundreds of languages.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Teach Yourself Computer Science",
+      "creator": "Oz Nova and Bill Mei",
+      "url": "https://teachyourselfcs.com/",
+      "why": "A self-study curriculum with the best resources.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Outline of computer science",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Outline_of_computer_science",
+      "why": "A map of the subfields.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Timeline of computing",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Timeline_of_computing",
+      "why": "A chronological map of the field.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "History of computing hardware",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_computing_hardware",
+      "why": "From the abacus to modern chips.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Time, Clocks, and the Ordering of Events in a Distributed System",
+      "creator": "Leslie Lamport",
+      "year": 1978,
+      "url": "https://en.wikipedia.org/wiki/Lamport_timestamp",
+      "why": "How to reason about time when no clock can be trusted.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Relational Model of Data for Large Shared Data Banks",
+      "creator": "E. F. Codd",
+      "year": 1970,
+      "url": "https://en.wikipedia.org/wiki/Relational_model",
+      "why": "The paper behind every SQL database.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "First Draft of a Report on the EDVAC",
+      "creator": "John von Neumann",
+      "year": 1945,
+      "url": "https://en.wikipedia.org/wiki/First_Draft_of_a_Report_on_the_EDVAC",
+      "why": "The stored-program computer architecture.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The lambda calculus",
+      "creator": "Alonzo Church",
+      "year": 1936,
+      "url": "https://en.wikipedia.org/wiki/Lambda_calculus",
+      "why": "A formal system for computation based on functions.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Complexity of Theorem-Proving Procedures",
+      "creator": "Stephen Cook",
+      "year": 1971,
+      "url": "https://en.wikipedia.org/wiki/Cook%E2%80%93Levin_theorem",
+      "why": "Introduced NP-completeness.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Reducibility Among Combinatorial Problems",
+      "creator": "Richard Karp",
+      "year": 1972,
+      "url": "https://en.wikipedia.org/wiki/Karp%27s_21_NP-complete_problems",
+      "why": "Twenty-one problems that are all as hard as each other.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Note on Two Problems in Connexion with Graphs",
+      "creator": "Edsger Dijkstra",
+      "year": 1959,
+      "url": "https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm",
+      "why": "The shortest-path algorithm.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Quicksort",
+      "creator": "C. A. R. Hoare",
+      "year": 1961,
+      "url": "https://en.wikipedia.org/wiki/Quicksort",
+      "why": "The most famous sorting algorithm.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Method for the Construction of Minimum-Redundancy Codes",
+      "creator": "David Huffman",
+      "year": 1952,
+      "url": "https://en.wikipedia.org/wiki/Huffman_coding",
+      "why": "Optimal prefix codes for compression.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The PageRank Citation Ranking",
+      "creator": "Page, Brin, Motwani, Winograd",
+      "year": 1999,
+      "url": "http://ilpubs.stanford.edu:8090/422/",
+      "why": "The idea behind Google’s early ranking.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "MapReduce: Simplified Data Processing on Large Clusters",
+      "creator": "Dean and Ghemawat",
+      "year": 2004,
+      "url": "https://research.google/pubs/mapreduce-simplified-data-processing-on-large-clusters/",
+      "why": "A simple model for large-scale data processing.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Google File System",
+      "creator": "Ghemawat, Gobioff, Leung",
+      "year": 2003,
+      "url": "https://research.google/pubs/the-google-file-system/",
+      "why": "A distributed file system built for failure.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Bigtable",
+      "creator": "Chang et al.",
+      "year": 2006,
+      "url": "https://research.google/pubs/bigtable-a-distributed-storage-system-for-structured-data/",
+      "why": "A distributed storage system for structured data.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Dynamo: Amazon’s Highly Available Key-Value Store",
+      "creator": "DeCandia et al.",
+      "year": 2007,
+      "url": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
+      "why": "Designing for availability over consistency.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Part-Time Parliament",
+      "creator": "Leslie Lamport",
+      "year": 1998,
+      "url": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+      "why": "The Paxos consensus protocol.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "In Search of an Understandable Consensus Algorithm",
+      "creator": "Ongaro and Ousterhout",
+      "year": 2014,
+      "url": "https://raft.github.io/",
+      "why": "Raft, a consensus algorithm designed to be understood.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The CAP theorem",
+      "creator": "Eric Brewer",
+      "year": 2000,
+      "url": "https://en.wikipedia.org/wiki/CAP_theorem",
+      "why": "A distributed system cannot have all of consistency, availability, and partition tolerance.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Byzantine Generals Problem",
+      "creator": "Lamport, Shostak, Pease",
+      "year": 1982,
+      "url": "https://en.wikipedia.org/wiki/Byzantine_fault",
+      "why": "How to agree when some participants may lie.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "End-to-End Arguments in System Design",
+      "creator": "Saltzer, Reed, Clark",
+      "year": 1984,
+      "url": "https://en.wikipedia.org/wiki/End-to-end_principle",
+      "why": "Why the internet puts intelligence at the edges.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Protocol for Packet Network Intercommunication",
+      "creator": "Cerf and Kahn",
+      "year": 1974,
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol",
+      "why": "The design of TCP/IP.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The UNIX Time-Sharing System",
+      "creator": "Ritchie and Thompson",
+      "year": 1974,
+      "url": "https://en.wikipedia.org/wiki/Unix",
+      "why": "A small, elegant operating system and its ideas.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Can Programming Be Liberated from the von Neumann Style?",
+      "creator": "John Backus",
+      "year": 1977,
+      "url": "https://en.wikipedia.org/wiki/John_Backus",
+      "why": "A Turing Award lecture arguing for functional programming.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Next 700 Programming Languages",
+      "creator": "Peter Landin",
+      "year": 1966,
+      "url": "https://en.wikipedia.org/wiki/Peter_Landin",
+      "why": "Languages as families built on a few principles.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Recursive Functions of Symbolic Expressions",
+      "creator": "John McCarthy",
+      "year": 1960,
+      "url": "https://en.wikipedia.org/wiki/Lisp_(programming_language)",
+      "why": "The origin of Lisp.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Formal Basis for the Heuristic Determination of Minimum Cost Paths",
+      "creator": "Hart, Nilsson, Raphael",
+      "year": 1968,
+      "url": "https://en.wikipedia.org/wiki/A*_search_algorithm",
+      "why": "The A* search algorithm.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Chomsky hierarchy",
+      "creator": "Noam Chomsky",
+      "year": 1956,
+      "url": "https://en.wikipedia.org/wiki/Chomsky_hierarchy",
+      "why": "A ladder of formal languages and the machines that recognize them.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Strassen’s algorithm",
+      "creator": "Volker Strassen",
+      "year": 1969,
+      "url": "https://en.wikipedia.org/wiki/Strassen_algorithm",
+      "why": "Faster matrix multiplication than the obvious method.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "PRIMES Is in P",
+      "creator": "Agrawal, Kayal, Saxena",
+      "year": 2002,
+      "url": "https://en.wikipedia.org/wiki/AKS_primality_test",
+      "why": "A deterministic polynomial-time primality test.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Polynomial-Time Algorithms for Prime Factorization on a Quantum Computer",
+      "creator": "Peter Shor",
+      "year": 1994,
+      "url": "https://arxiv.org/abs/quant-ph/9508027",
+      "why": "Why a large quantum computer would break RSA.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Fast Quantum Mechanical Algorithm for Database Search",
+      "creator": "Lov Grover",
+      "year": 1996,
+      "url": "https://arxiv.org/abs/quant-ph/9605043",
+      "why": "A quadratic quantum speedup for search.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Simulating Physics with Computers",
+      "creator": "Richard Feynman",
+      "year": 1982,
+      "url": "https://en.wikipedia.org/wiki/Quantum_computing",
+      "why": "The idea of a quantum computer.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Quantum Supremacy Using a Programmable Superconducting Processor",
+      "creator": "Arute et al.",
+      "year": 2019,
+      "url": "https://www.nature.com/articles/s41586-019-1666-5",
+      "why": "A quantum processor beats classical machines on one task.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Backpropagation",
+      "creator": "Rumelhart, Hinton, Williams",
+      "year": 1986,
+      "url": "https://en.wikipedia.org/wiki/Backpropagation",
+      "why": "Training neural networks by gradient descent.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Long short-term memory",
+      "creator": "Hochreiter and Schmidhuber",
+      "year": 1997,
+      "url": "https://en.wikipedia.org/wiki/Long_short-term_memory",
+      "why": "A recurrent network that remembers over long spans.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "AlexNet",
+      "creator": "Krizhevsky, Sutskever, Hinton",
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/AlexNet",
+      "why": "The deep network that launched the modern AI boom.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Introduction to Algorithms (6.006)",
+      "creator": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+      "why": "MIT’s algorithms course, free.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Design and Analysis of Algorithms (6.046J)",
+      "creator": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/",
+      "why": "The follow-up algorithms course from MIT.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Algorithms, Part I",
+      "creator": "Sedgewick and Wayne, Princeton",
+      "url": "https://www.coursera.org/learn/algorithms-part1",
+      "why": "A classic algorithms course with free lectures.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "site",
+      "title": "Algorithms (algs4)",
+      "creator": "Sedgewick and Wayne",
+      "url": "https://algs4.cs.princeton.edu/home/",
+      "why": "The book site with code and lectures.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Computerphile",
+      "creator": "University of Nottingham",
+      "url": "https://www.youtube.com/@Computerphile",
+      "why": "Short talks on computing from researchers.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Crash Course Computer Science",
+      "creator": "Carrie Anne Philbin",
+      "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo",
+      "why": "Forty episodes from logic gates to AI.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Tom Scott",
+      "creator": "Tom Scott",
+      "url": "https://www.youtube.com/@TomScottGo",
+      "why": "Short, clear explainers on how technology works.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Sebastian Lague",
+      "creator": "Sebastian Lague",
+      "url": "https://www.youtube.com/@SebastianLague",
+      "why": "Visual explorations of algorithms and simulation.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Triumph of the Nerds",
+      "creator": "Robert X. Cringely",
+      "year": 1996,
+      "url": "https://en.wikipedia.org/wiki/Triumph_of_the_Nerds",
+      "why": "A three-part history of the personal computer.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Pirates of Silicon Valley",
+      "creator": "Martyn Burke",
+      "year": 1999,
+      "url": "https://en.wikipedia.org/wiki/Pirates_of_Silicon_Valley",
+      "why": "A dramatization of the rise of Apple and Microsoft.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The Machine That Changed the World",
+      "creator": "WGBH",
+      "year": 1991,
+      "url": "https://en.wikipedia.org/wiki/The_Machine_That_Changed_the_World",
+      "why": "A five-part history of computing.",
+      "added": "2026-12-04"
+    }
+  ]
+}

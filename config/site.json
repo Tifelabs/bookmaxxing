@@ -1,0 +1,40 @@
+{
+  "title": "Bookmaxxing",
+  "tagline": "Read more. Discover more. Think deeper.",
+  "description": "A curated collection of books, essays, papers, films, courses, and archives for the endlessly curious.",
+  "url": "https://bookmaxxing.com/",
+  "github": "https://github.com/tifelabs/bookmaxxing",
+  "support": "",
+  "kofi": "https://ko-fi.com/teddyszn",
+  "donate": {
+    "ethAddress": "0x600fcD97C758f47D4b0dEDCD5123c5c062579Cf6",
+    "usdcAddress": "6CcZMQwhc8uZ95r1s3LbfX7odUGaz3TG2h3xGvzHTxjT",
+    "usdcNetwork": "Solana"
+  },
+  "author": {
+    "name": "Tife",
+    "url": "https://tifelabs.com"
+  },
+  "verses": [
+    {
+      "text": "Wisdom is the principal thing; therefore get wisdom: and with all thy getting get understanding.",
+      "reference": "Proverbs 4:7",
+      "version": "KJV"
+    },
+    {
+      "text": "It is the glory of God to conceal a thing: but the honour of kings is to search out a matter.",
+      "reference": "Proverbs 25:2",
+      "version": "KJV"
+    },
+    {
+      "text": "The heart of the prudent getteth knowledge; and the ear of the wise seeketh knowledge.",
+      "reference": "Proverbs 18:15",
+      "version": "KJV"
+    }
+  ],
+  "verseIntervalSeconds": 8
+}
+
+
+
+

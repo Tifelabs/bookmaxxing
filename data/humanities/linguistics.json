@@ -1,0 +1,48 @@
+{
+  "title": "Linguistics",
+  "see": [
+    "psychology",
+    "philosophy"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Language Instinct",
+      "creator": "Steven Pinker",
+      "year": 1994,
+      "url": "https://en.wikipedia.org/wiki/The_Language_Instinct",
+      "why": "The case that language is built into the human brain.",
+      "added": "2026-11-08"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Language Log",
+      "creator": "Mark Liberman and others",
+      "url": "https://languagelog.ldc.upenn.edu/nll/",
+      "why": "Linguists on language in the news and in daily life.",
+      "added": "2026-11-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Colorless green ideas sleep furiously",
+      "creator": "Noam Chomsky",
+      "year": 1957,
+      "url": "https://en.wikipedia.org/wiki/Colorless_green_ideas_sleep_furiously",
+      "why": "A sentence that is grammatical but meaningless.",
+      "added": "2026-11-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Linguistic relativity",
+      "creator": "Edward Sapir and Benjamin Whorf",
+      "year": 1930,
+      "url": "https://en.wikipedia.org/wiki/Linguistic_relativity",
+      "why": "Does the language you speak shape how you think?",
+      "added": "2026-11-07"
+    }
+  ]
+}

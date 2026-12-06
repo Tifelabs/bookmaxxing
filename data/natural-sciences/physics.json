@@ -1,0 +1,981 @@
+{
+  "title": "Physics",
+  "see": [
+    "astronomy",
+    "mathematics",
+    "engineering"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Feynman Lectures on Physics",
+      "creator": "Richard Feynman",
+      "year": 1964,
+      "url": "https://www.feynmanlectures.caltech.edu/",
+      "why": "The best-known introduction to the subject, free online.",
+      "added": "2026-10-28"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "There's Plenty of Room at the Bottom",
+      "creator": "Richard Feynman",
+      "year": 1959,
+      "url": "https://en.wikipedia.org/wiki/There%27s_Plenty_of_Room_at_the_Bottom",
+      "why": "The talk that imagined nanotechnology decades early.",
+      "added": "2026-10-28"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "On the Electrodynamics of Moving Bodies",
+      "creator": "Albert Einstein",
+      "year": 1905,
+      "url": "https://en.wikipedia.org/wiki/On_the_Electrodynamics_of_Moving_Bodies",
+      "why": "The paper that introduced special relativity.",
+      "added": "2026-10-28"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Noether's theorem",
+      "creator": "Emmy Noether",
+      "year": 1918,
+      "url": "https://en.wikipedia.org/wiki/Noether%27s_theorem",
+      "why": "Every symmetry in nature corresponds to a conserved quantity.",
+      "added": "2026-10-28"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Powers of Ten",
+      "creator": "Charles and Ray Eames",
+      "year": 1977,
+      "url": "https://en.wikipedia.org/wiki/Powers_of_Ten_(film)",
+      "why": "A ten-minute zoom from the edge of the universe to a carbon atom.",
+      "added": "2026-10-27"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Six Easy Pieces",
+      "creator": "Richard Feynman",
+      "year": 1994,
+      "url": "https://en.wikipedia.org/wiki/Six_Easy_Pieces",
+      "why": "The most accessible chapters of the Lectures, on atoms, energy, gravity, and quantum behavior.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "QED: The Strange Theory of Light and Matter",
+      "creator": "Richard Feynman",
+      "year": 1985,
+      "url": "https://en.wikipedia.org/wiki/QED:_The_Strange_Theory_of_Light_and_Matter",
+      "why": "Quantum electrodynamics explained in four lectures with no equations.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The First Three Minutes",
+      "creator": "Steven Weinberg",
+      "year": 1977,
+      "url": "https://en.wikipedia.org/wiki/The_First_Three_Minutes",
+      "why": "A Nobel laureate tells the story of the early universe.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Seven Brief Lessons on Physics",
+      "creator": "Carlo Rovelli",
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/Seven_Brief_Lessons_on_Physics",
+      "why": "A short, lyrical tour of modern physics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Relativity: The Special and General Theory",
+      "creator": "Albert Einstein",
+      "year": 1916,
+      "url": "https://www.gutenberg.org/ebooks/5001",
+      "why": "Einstein explains relativity for general readers.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Light and Matter",
+      "creator": "Benjamin Crowell",
+      "url": "https://www.lightandmatter.com/",
+      "why": "A free series of physics textbooks, from mechanics to optics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Preposterous Universe",
+      "creator": "Sean Carroll",
+      "url": "https://www.preposterousuniverse.com/blog/",
+      "why": "A working physicist on cosmology, quantum mechanics, and time.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Azimuth",
+      "creator": "John Baez",
+      "url": "https://johncarlosbaez.wordpress.com/",
+      "why": "Mathematical physics and the planet, explained generously.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "HyperPhysics",
+      "creator": "Georgia State University",
+      "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/index.html",
+      "why": "A concept map of physics where every topic links to the next.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "The Physics Hypertextbook",
+      "creator": "Glenn Elert",
+      "url": "https://physics.info/",
+      "why": "A clear, free reference covering introductory physics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Physics LibreTexts",
+      "creator": "LibreTexts",
+      "url": "https://phys.libretexts.org/",
+      "why": "Free open textbooks across the physics curriculum.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?",
+      "creator": "Einstein, Podolsky, Rosen",
+      "year": 1935,
+      "url": "https://en.wikipedia.org/wiki/EPR_paradox",
+      "why": "The paper that exposed quantum entanglement as strange.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Annus Mirabilis papers",
+      "creator": "Albert Einstein",
+      "year": 1905,
+      "url": "https://en.wikipedia.org/wiki/Annus_mirabilis_papers",
+      "why": "Four papers in one year that changed physics: light quanta, Brownian motion, relativity, and E=mc2.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Dynamical Theory of the Electromagnetic Field",
+      "creator": "James Clerk Maxwell",
+      "year": 1865,
+      "url": "https://en.wikipedia.org/wiki/A_Dynamical_Theory_of_the_Electromagnetic_Field",
+      "why": "Maxwell unifies electricity, magnetism, and light.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "On the Einstein Podolsky Rosen Paradox",
+      "creator": "John Bell",
+      "year": 1964,
+      "url": "https://en.wikipedia.org/wiki/Bell%27s_theorem",
+      "why": "Shows that no local hidden-variable theory can reproduce quantum mechanics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Space-Time Approach to Quantum Electrodynamics",
+      "creator": "Richard Feynman",
+      "year": 1949,
+      "url": "https://en.wikipedia.org/wiki/Feynman_diagram",
+      "why": "The paper that introduced Feynman diagrams.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "More Is Different",
+      "creator": "P. W. Anderson",
+      "year": 1972,
+      "url": "https://www.science.org/doi/10.1126/science.177.4047.393",
+      "why": "Why each level of complexity needs its own laws.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Observation of a New Particle in the Search for the Standard Model Higgs Boson",
+      "creator": "ATLAS Collaboration",
+      "year": 2012,
+      "url": "https://arxiv.org/abs/1207.7214",
+      "why": "The discovery of the Higgs boson at the LHC.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+      "creator": "LIGO and Virgo",
+      "year": 2016,
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.116.061102",
+      "why": "The first direct detection of gravitational waves.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "lecture",
+      "title": "The Character of Physical Law",
+      "creator": "Richard Feynman",
+      "year": 1964,
+      "url": "https://en.wikipedia.org/wiki/The_Character_of_Physical_Law",
+      "why": "Seven public lectures on how physics thinks.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "The Theoretical Minimum",
+      "creator": "Leonard Susskind",
+      "url": "https://theoreticalminimum.com/",
+      "why": "Stanford lectures that teach the actual mathematics of physics to anyone.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "The Mechanical Universe",
+      "creator": "Caltech",
+      "year": 1985,
+      "url": "https://en.wikipedia.org/wiki/The_Mechanical_Universe",
+      "why": "A 52-episode introductory physics series with historical sketches.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Elegant Universe",
+      "creator": "Brian Greene",
+      "year": 1999,
+      "url": "https://en.wikipedia.org/wiki/The_Elegant_Universe",
+      "why": "String theory and the search for a unified theory, for general readers.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Fabric of the Cosmos",
+      "creator": "Brian Greene",
+      "year": 2004,
+      "url": "https://en.wikipedia.org/wiki/The_Fabric_of_the_Cosmos",
+      "why": "What space, time, and reality are made of.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "In Search of Schrödinger's Cat",
+      "creator": "John Gribbin",
+      "year": 1984,
+      "url": "https://en.wikipedia.org/wiki/In_Search_of_Schr%C3%B6dinger%27s_Cat",
+      "why": "A clear popular history of quantum theory.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Making of the Atomic Bomb",
+      "creator": "Richard Rhodes",
+      "year": 1986,
+      "url": "https://en.wikipedia.org/wiki/The_Making_of_the_Atomic_Bomb",
+      "why": "The physics and the people behind the Manhattan Project.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Genius: The Life and Science of Richard Feynman",
+      "creator": "James Gleick",
+      "year": 1992,
+      "url": "https://en.wikipedia.org/wiki/Genius:_The_Life_and_Science_of_Richard_Feynman",
+      "why": "A biography of the physicist as a working scientist.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Einstein: His Life and Universe",
+      "creator": "Walter Isaacson",
+      "year": 2007,
+      "url": "https://en.wikipedia.org/wiki/Einstein:_His_Life_and_Universe",
+      "why": "The man and the science, from the 1905 papers to unified field theory.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Large Scale Structure of Space-Time",
+      "creator": "Hawking and Ellis",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/The_Large_Scale_Structure_of_Space-Time",
+      "why": "The rigorous foundation for singularities and black holes.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Gravitation",
+      "creator": "Misner, Thorne, Wheeler",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/Gravitation_(book)",
+      "why": "The huge, famous textbook on general relativity.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Introduction to Electrodynamics",
+      "creator": "David Griffiths",
+      "year": 1981,
+      "url": "https://en.wikipedia.org/wiki/Introduction_to_Electrodynamics",
+      "why": "The standard clear undergraduate text on electromagnetism.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Principles of Quantum Mechanics",
+      "creator": "Paul Dirac",
+      "year": 1930,
+      "url": "https://en.wikipedia.org/wiki/The_Principles_of_Quantum_Mechanics",
+      "why": "The classic mathematical formulation of quantum theory.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Mathematical Foundations of Quantum Mechanics",
+      "creator": "John von Neumann",
+      "year": 1932,
+      "url": "https://en.wikipedia.org/wiki/Mathematical_Foundations_of_Quantum_Mechanics",
+      "why": "Put quantum mechanics on a rigorous Hilbert-space footing.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Philosophiae Naturalis Principia Mathematica",
+      "creator": "Isaac Newton",
+      "year": 1687,
+      "url": "https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica",
+      "why": "The laws of motion and universal gravitation.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Dialogue Concerning the Two Chief World Systems",
+      "creator": "Galileo Galilei",
+      "year": 1632,
+      "url": "https://en.wikipedia.org/wiki/Dialogue_Concerning_the_Two_Chief_World_Systems",
+      "why": "Galileo argues for a moving Earth in the form of a conversation.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Opticks",
+      "creator": "Isaac Newton",
+      "year": 1704,
+      "url": "https://en.wikipedia.org/wiki/Opticks",
+      "why": "Experiments on light and color, written in plain prose.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Evolution of Physics",
+      "creator": "Einstein and Infeld",
+      "year": 1938,
+      "url": "https://en.wikipedia.org/wiki/The_Evolution_of_Physics",
+      "why": "A short history of physics’ big ideas, told for general readers.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Trouble with Physics",
+      "creator": "Lee Smolin",
+      "year": 2006,
+      "url": "https://en.wikipedia.org/wiki/The_Trouble_with_Physics",
+      "why": "An argument that string theory has stalled fundamental physics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Not Even Wrong",
+      "creator": "Peter Woit",
+      "year": 2006,
+      "url": "https://en.wikipedia.org/wiki/Not_Even_Wrong_(book)",
+      "why": "A critique of string theory from a mathematical physicist.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Particle at the End of the Universe",
+      "creator": "Sean Carroll",
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/The_Particle_at_the_End_of_the_Universe",
+      "why": "The hunt for the Higgs boson told as a story.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Something Deeply Hidden",
+      "creator": "Sean Carroll",
+      "year": 2019,
+      "url": "https://en.wikipedia.org/wiki/Something_Deeply_Hidden",
+      "why": "The case for the many-worlds view of quantum mechanics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Reality Is Not What It Seems",
+      "creator": "Carlo Rovelli",
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/Reality_Is_Not_What_It_Seems",
+      "why": "From ancient atomists to loop quantum gravity.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Road to Reality",
+      "creator": "Roger Penrose",
+      "year": 2004,
+      "url": "https://en.wikipedia.org/wiki/The_Road_to_Reality",
+      "why": "A complete guide to the laws of the universe, with the math.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Quanta Magazine: Physics",
+      "creator": "Simons Foundation",
+      "url": "https://www.quantamagazine.org/physics/",
+      "why": "Careful journalism on frontier physics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Physics World",
+      "creator": "Institute of Physics",
+      "url": "https://physicsworld.com/",
+      "why": "News and features from across physics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Physics Today",
+      "creator": "American Institute of Physics",
+      "url": "https://physicstoday.aip.org/",
+      "why": "Long-running magazine for working physicists.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Symmetry Magazine",
+      "creator": "Fermilab and SLAC",
+      "url": "https://www.symmetrymagazine.org/",
+      "why": "Stories from particle physics and astrophysics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "CERN",
+      "creator": "CERN",
+      "url": "https://home.cern/",
+      "why": "News, science, and explainers from the home of the LHC.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Backreaction",
+      "creator": "Sabine Hossenfelder",
+      "url": "http://backreaction.blogspot.com/",
+      "why": "A physicist’s blunt takes on the state of foundations.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Not Even Wrong",
+      "creator": "Peter Woit",
+      "url": "https://www.math.columbia.edu/~woit/wordpress/",
+      "why": "A mathematician on physics, string theory, and hype.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "What If?",
+      "creator": "Randall Munroe",
+      "url": "https://what-if.xkcd.com/",
+      "why": "Serious scientific answers to absurd hypothetical questions.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Do the Math",
+      "creator": "Tom Murphy",
+      "url": "https://dothemath.ucsd.edu/",
+      "why": "A physicist runs the numbers on energy and growth.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Stanford Encyclopedia of Philosophy: Quantum Mechanics",
+      "creator": "Jenann Ismael",
+      "url": "https://plato.stanford.edu/entries/qm/",
+      "why": "A rigorous survey of what quantum mechanics means.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "arXiv: Physics",
+      "creator": "Cornell University",
+      "url": "https://arxiv.org/archive/physics",
+      "why": "The preprint server where new physics appears first.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "INSPIRE HEP",
+      "creator": "CERN, DESY, Fermilab, SLAC",
+      "url": "https://inspirehep.net/",
+      "why": "The literature database for high-energy physics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "interactive",
+      "title": "PhET Interactive Simulations",
+      "creator": "University of Colorado Boulder",
+      "url": "https://phet.colorado.edu/",
+      "why": "Free simulations for building intuition in physics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "The Physics Classroom",
+      "creator": "Tom Henderson",
+      "url": "https://www.physicsclassroom.com/",
+      "why": "Plain tutorials on mechanics, waves, and electricity.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "On the Law of Distribution of Energy in the Normal Spectrum",
+      "creator": "Max Planck",
+      "year": 1901,
+      "url": "https://en.wikipedia.org/wiki/Planck%27s_law",
+      "why": "The origin of the quantum.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Field Equations of Gravitation",
+      "creator": "Albert Einstein",
+      "year": 1915,
+      "url": "https://en.wikipedia.org/wiki/Einstein_field_equations",
+      "why": "The equations of general relativity.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Quantum Theory of the Electron",
+      "creator": "Paul Dirac",
+      "year": 1928,
+      "url": "https://en.wikipedia.org/wiki/Dirac_equation",
+      "why": "Predicted antimatter from a single equation.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik",
+      "creator": "Werner Heisenberg",
+      "year": 1927,
+      "url": "https://en.wikipedia.org/wiki/Uncertainty_principle",
+      "why": "The uncertainty principle.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Quantisierung als Eigenwertproblem",
+      "creator": "Erwin Schrödinger",
+      "year": 1926,
+      "url": "https://en.wikipedia.org/wiki/Schr%C3%B6dinger_equation",
+      "why": "The wave equation at the heart of quantum mechanics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "On the Quantum Mechanics of Collisions",
+      "creator": "Max Born",
+      "year": 1926,
+      "url": "https://en.wikipedia.org/wiki/Born_rule",
+      "why": "Probability as the meaning of the wave function.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "On the Connection Between the Completion of Electron Groups in an Atom",
+      "creator": "Wolfgang Pauli",
+      "year": 1925,
+      "url": "https://en.wikipedia.org/wiki/Pauli_exclusion_principle",
+      "why": "The exclusion principle that gives atoms their structure.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Relative State Formulation of Quantum Mechanics",
+      "creator": "Hugh Everett",
+      "year": 1957,
+      "url": "https://en.wikipedia.org/wiki/Many-worlds_interpretation",
+      "why": "The many-worlds interpretation.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Conservation of Isotopic Spin and Isotopic Gauge Invariance",
+      "creator": "Yang and Mills",
+      "year": 1954,
+      "url": "https://en.wikipedia.org/wiki/Yang%E2%80%93Mills_theory",
+      "why": "The gauge theory behind the Standard Model.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Theory of Superconductivity",
+      "creator": "Bardeen, Cooper, Schrieffer",
+      "year": 1957,
+      "url": "https://en.wikipedia.org/wiki/BCS_theory",
+      "why": "The microscopic explanation of superconductivity.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Broken Symmetries and the Masses of Gauge Bosons",
+      "creator": "Peter Higgs",
+      "year": 1964,
+      "url": "https://en.wikipedia.org/wiki/Higgs_mechanism",
+      "why": "How particles get their mass.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Model of Leptons",
+      "creator": "Steven Weinberg",
+      "year": 1967,
+      "url": "https://en.wikipedia.org/wiki/Electroweak_interaction",
+      "why": "Unified the electromagnetic and weak forces.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Ultraviolet Behavior of Non-Abelian Gauge Theories",
+      "creator": "Gross and Wilczek",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/Asymptotic_freedom",
+      "why": "Quarks interact weakly at short distances.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Black Holes and Entropy",
+      "creator": "Jacob Bekenstein",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/Bekenstein%E2%80%93Hawking_formula",
+      "why": "Black holes have entropy proportional to their area.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Gravitational Collapse and Space-Time Singularities",
+      "creator": "Roger Penrose",
+      "year": 1965,
+      "url": "https://en.wikipedia.org/wiki/Penrose%E2%80%93Hawking_singularity_theorems",
+      "why": "Proved that singularities are generic in gravitational collapse.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Gravitational Field of a Spinning Mass",
+      "creator": "Roy Kerr",
+      "year": 1963,
+      "url": "https://en.wikipedia.org/wiki/Kerr_metric",
+      "why": "The exact solution for a rotating black hole.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "On the Gravitational Field of a Mass Point",
+      "creator": "Karl Schwarzschild",
+      "year": 1916,
+      "url": "https://en.wikipedia.org/wiki/Schwarzschild_metric",
+      "why": "The first exact solution of Einstein’s equations.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Inflationary Universe: A Possible Solution to the Horizon and Flatness Problems",
+      "creator": "Alan Guth",
+      "year": 1981,
+      "url": "https://en.wikipedia.org/wiki/Inflation_(cosmology)",
+      "why": "Proposed cosmic inflation.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Large N Limit of Superconformal Field Theories and Supergravity",
+      "creator": "Juan Maldacena",
+      "year": 1997,
+      "url": "https://arxiv.org/abs/hep-th/9711200",
+      "why": "The AdS/CFT correspondence.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Observational Evidence from Supernovae for an Accelerating Universe",
+      "creator": "Riess et al.",
+      "year": 1998,
+      "url": "https://arxiv.org/abs/astro-ph/9805201",
+      "why": "The discovery that cosmic expansion is speeding up.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Measurements of Omega and Lambda from 42 High-Redshift Supernovae",
+      "creator": "Perlmutter et al.",
+      "year": 1998,
+      "url": "https://arxiv.org/abs/astro-ph/9812133",
+      "why": "The second team to find the accelerating universe.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Planck 2018 Results. VI. Cosmological Parameters",
+      "creator": "Planck Collaboration",
+      "year": 2018,
+      "url": "https://arxiv.org/abs/1807.06209",
+      "why": "The most precise measurements of the cosmic microwave background.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Casimir effect",
+      "creator": "Hendrik Casimir",
+      "year": 1948,
+      "url": "https://en.wikipedia.org/wiki/Casimir_effect",
+      "why": "Empty space exerts a measurable force.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "New Method for High-Accuracy Determination of the Fine-Structure Constant",
+      "creator": "Klaus von Klitzing",
+      "year": 1980,
+      "url": "https://en.wikipedia.org/wiki/Quantum_Hall_effect",
+      "why": "Discovery of the quantum Hall effect.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Experimental Realization of Einstein-Podolsky-Rosen-Bohm Gedankenexperiment",
+      "creator": "Alain Aspect",
+      "year": 1982,
+      "url": "https://en.wikipedia.org/wiki/Bell_test",
+      "why": "Experiments that confirmed quantum nonlocality.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Deterministic Nonperiodic Flow",
+      "creator": "Edward Lorenz",
+      "year": 1963,
+      "url": "https://en.wikipedia.org/wiki/Lorenz_system",
+      "why": "The paper that launched chaos theory.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Relational Quantum Mechanics",
+      "creator": "Carlo Rovelli",
+      "year": 1996,
+      "url": "https://en.wikipedia.org/wiki/Relational_quantum_mechanics",
+      "why": "Quantum states exist only relative to an observer.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "PBS Space Time",
+      "creator": "Matt O’Dowd",
+      "url": "https://www.youtube.com/@pbsspacetime",
+      "why": "Weekly deep dives on relativity, quantum theory, and cosmology.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Veritasium",
+      "creator": "Derek Muller",
+      "url": "https://www.youtube.com/@veritasium",
+      "why": "Science explainers built around surprising experiments.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "minutephysics",
+      "creator": "Henry Reich",
+      "url": "https://www.youtube.com/@minutephysics",
+      "why": "Short, clever animated explanations.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Sixty Symbols",
+      "creator": "University of Nottingham",
+      "url": "https://www.sixtysymbols.com/",
+      "why": "Physicists talk through the symbols of their field.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "archive",
+      "title": "Perimeter Institute Recorded Seminar Archive",
+      "creator": "Perimeter Institute",
+      "url": "https://pirsa.org/",
+      "why": "Thousands of recorded lectures from theoretical physicists.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Classical Mechanics (8.01SC)",
+      "creator": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/",
+      "why": "MIT’s full introductory mechanics course, free.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Quantum Physics I (8.04)",
+      "creator": "Allan Adams, MIT",
+      "url": "https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/",
+      "why": "A rigorous first quantum course.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Fundamentals of Physics (PHYS 200)",
+      "creator": "Ramamurti Shankar, Yale",
+      "url": "https://oyc.yale.edu/physics/phys-200",
+      "why": "A full Yale course taught by a gifted lecturer.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Wonders of the Universe",
+      "creator": "Brian Cox",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Wonders_of_the_Universe",
+      "why": "A physicist explains how the universe works.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Particle Fever",
+      "creator": "Mark Levinson",
+      "year": 2013,
+      "url": "https://en.wikipedia.org/wiki/Particle_Fever",
+      "why": "A documentary following the first run of the LHC.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Einstein’s Big Idea",
+      "creator": "NOVA",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/Einstein%27s_Big_Idea",
+      "why": "The story behind E = mc2.",
+      "added": "2026-12-03"
+    }
+  ]
+}

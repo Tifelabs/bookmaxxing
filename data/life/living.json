@@ -1,0 +1,59 @@
+{
+  "title": "The Art of Living",
+  "see": [
+    "philosophy",
+    "psychology"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "On the Shortness of Life",
+      "creator": "Seneca",
+      "year": "c. 49",
+      "url": "https://en.wikipedia.org/wiki/On_the_Shortness_of_Life",
+      "why": "Life is long enough if you stop wasting it.",
+      "added": "2026-11-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Enchiridion",
+      "creator": "Epictetus",
+      "year": "c. 125",
+      "url": "https://en.wikipedia.org/wiki/Enchiridion_of_Epictetus",
+      "why": "What is in your control and what is not.",
+      "added": "2026-11-02"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "How to Do Great Work",
+      "creator": "Paul Graham",
+      "year": 2023,
+      "url": "https://paulgraham.com/greatwork.html",
+      "why": "How to find work worth doing.",
+      "added": "2026-11-02"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "How to Do What You Love",
+      "creator": "Paul Graham",
+      "year": 2006,
+      "url": "https://paulgraham.com/love.html",
+      "why": "Wanting to do good work and wanting to be seen doing it are different.",
+      "added": "2026-11-02"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Cargo Cult Science",
+      "creator": "Richard Feynman",
+      "year": 1974,
+      "url": "https://calteches.library.caltech.edu/51/2/CargoCult.htm",
+      "why": "You must not fool yourself, and you are the easiest person to fool.",
+      "added": "2026-11-02"
+    }
+  ]
+}

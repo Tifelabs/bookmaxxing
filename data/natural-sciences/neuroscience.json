@@ -1,0 +1,974 @@
+{
+  "title": "Neuroscience",
+  "see": [
+    "biology",
+    "psychology",
+    "ai"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Man Who Mistook His Wife for a Hat",
+      "creator": "Oliver Sacks",
+      "year": 1985,
+      "url": "https://en.wikipedia.org/wiki/The_Man_Who_Mistook_His_Wife_for_a_Hat",
+      "why": "Case histories that show how the brain builds a self.",
+      "added": "2026-10-29"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Advice for a Young Investigator",
+      "creator": "Santiago Ramón y Cajal",
+      "year": 1897,
+      "url": "https://en.wikipedia.org/wiki/Advice_for_a_Young_Investigator",
+      "why": "A founder of neuroscience on how to do research.",
+      "added": "2026-10-29"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "What the Frog's Eye Tells the Frog's Brain",
+      "creator": "Lettvin et al.",
+      "year": 1959,
+      "url": "https://en.wikipedia.org/wiki/What_the_Frog%27s_Eye_Tells_the_Frog%27s_Brain",
+      "why": "Vision begins with processing in the eye itself.",
+      "added": "2026-10-28"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Hodgkin–Huxley model",
+      "creator": "Hodgkin and Huxley",
+      "year": 1952,
+      "url": "https://en.wikipedia.org/wiki/Hodgkin%E2%80%93Huxley_model",
+      "why": "The equations that describe how a nerve fires.",
+      "added": "2026-10-28"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Behave",
+      "creator": "Robert Sapolsky",
+      "year": 2017,
+      "url": "https://en.wikipedia.org/wiki/Behave_(book)",
+      "why": "Why people do what they do, from neurons to culture.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Principles of Neural Science",
+      "creator": "Kandel et al.",
+      "year": 1981,
+      "url": "https://en.wikipedia.org/wiki/Principles_of_Neural_Science",
+      "why": "The standard reference textbook of the field.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "In Search of Memory",
+      "creator": "Eric Kandel",
+      "year": 2006,
+      "url": "https://en.wikipedia.org/wiki/In_Search_of_Memory",
+      "why": "A Nobel laureate on how memory works in the brain.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Brain That Changes Itself",
+      "creator": "Norman Doidge",
+      "year": 2007,
+      "url": "https://en.wikipedia.org/wiki/The_Brain_That_Changes_Itself",
+      "why": "Stories about neuroplasticity.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Phantoms in the Brain",
+      "creator": "V. S. Ramachandran",
+      "year": 1998,
+      "url": "https://en.wikipedia.org/wiki/Phantoms_in_the_Brain",
+      "why": "What strange neurological cases reveal about the mind.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Descartes' Error",
+      "creator": "Antonio Damasio",
+      "year": 1994,
+      "url": "https://en.wikipedia.org/wiki/Descartes%27_Error",
+      "why": "Why reason depends on emotion.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Feeling of What Happens",
+      "creator": "Antonio Damasio",
+      "year": 1999,
+      "url": "https://en.wikipedia.org/wiki/The_Feeling_of_What_Happens",
+      "why": "A neurologist’s account of consciousness.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Consciousness Explained",
+      "creator": "Daniel Dennett",
+      "year": 1991,
+      "url": "https://en.wikipedia.org/wiki/Consciousness_Explained",
+      "why": "A philosopher’s case for a naturalistic theory of mind.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Astonishing Hypothesis",
+      "creator": "Francis Crick",
+      "year": 1994,
+      "url": "https://en.wikipedia.org/wiki/The_Astonishing_Hypothesis",
+      "why": "The case that you are your neurons.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Conscious Mind",
+      "creator": "David Chalmers",
+      "year": 1996,
+      "url": "https://en.wikipedia.org/wiki/The_Conscious_Mind",
+      "why": "The hard problem of consciousness stated carefully.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "On Intelligence",
+      "creator": "Jeff Hawkins",
+      "year": 2004,
+      "url": "https://en.wikipedia.org/wiki/On_Intelligence",
+      "why": "A theory of the neocortex as a prediction machine.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Thousand Brains",
+      "creator": "Jeff Hawkins",
+      "year": 2021,
+      "url": "https://en.wikipedia.org/wiki/A_Thousand_Brains",
+      "why": "A new theory of intelligence from cortical columns.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Incognito",
+      "creator": "David Eagleman",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Incognito:_The_Secret_Lives_of_the_Brain",
+      "why": "How much of the mind runs outside awareness.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Tell-Tale Brain",
+      "creator": "V. S. Ramachandran",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/The_Tell-Tale_Brain",
+      "why": "Neurological cases that explain human uniqueness.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Musicophilia",
+      "creator": "Oliver Sacks",
+      "year": 2007,
+      "url": "https://en.wikipedia.org/wiki/Musicophilia",
+      "why": "Music and the brain, told through case histories.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Awakenings",
+      "creator": "Oliver Sacks",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/Awakenings_(book)",
+      "why": "Patients revived from decades of near-sleep.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "An Anthropologist on Mars",
+      "creator": "Oliver Sacks",
+      "year": 1995,
+      "url": "https://en.wikipedia.org/wiki/An_Anthropologist_on_Mars",
+      "why": "Seven portraits of people living with neurological conditions.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Organization of Behavior",
+      "creator": "Donald Hebb",
+      "year": 1949,
+      "url": "https://en.wikipedia.org/wiki/The_Organization_of_Behavior",
+      "why": "\"Cells that fire together wire together\".",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Idea of the Brain",
+      "creator": "Matthew Cobb",
+      "year": 2020,
+      "url": "https://en.wikipedia.org/wiki/The_Idea_of_the_Brain",
+      "why": "The history of how we have tried to understand the brain.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Emotional Brain",
+      "creator": "Joseph LeDoux",
+      "year": 1996,
+      "url": "https://en.wikipedia.org/wiki/The_Emotional_Brain",
+      "why": "The neural circuits behind fear and emotion.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Quest for Consciousness",
+      "creator": "Christof Koch",
+      "year": 2004,
+      "url": "https://en.wikipedia.org/wiki/The_Quest_for_Consciousness",
+      "why": "A neuroscientist’s approach to explaining consciousness.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Neuronal Dynamics",
+      "creator": "Gerstner et al.",
+      "year": 2014,
+      "url": "https://neuronaldynamics.epfl.ch/",
+      "why": "A free textbook on models of single neurons and networks.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Transmitter",
+      "creator": "Simons Foundation",
+      "url": "https://www.thetransmitter.org/",
+      "why": "News and analysis from neuroscience.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "BrainFacts.org",
+      "creator": "Society for Neuroscience",
+      "url": "https://www.brainfacts.org/",
+      "why": "Plain-language neuroscience for the public.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Allen Brain Atlas",
+      "creator": "Allen Institute",
+      "url": "https://portal.brain-map.org/",
+      "why": "Maps of gene expression and cell types in the brain.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Human Connectome Project",
+      "creator": "HCP",
+      "url": "https://www.humanconnectome.org/",
+      "why": "Open data on the structure of the human brain.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "NeuroMorpho.Org",
+      "creator": "NeuroMorpho",
+      "url": "https://neuromorpho.org/",
+      "why": "A searchable archive of neuron shapes.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Neuroscience Online",
+      "creator": "UTHealth",
+      "url": "https://nba.uth.tmc.edu/neuroscience/",
+      "why": "A free online neuroscience textbook.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Neurotree",
+      "creator": "Neurotree",
+      "url": "https://neurotree.org/",
+      "why": "A family tree of academic neuroscience.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Nature Neuroscience",
+      "creator": "Nature",
+      "url": "https://www.nature.com/neuro/",
+      "why": "A leading research journal.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Neuron",
+      "creator": "Cell Press",
+      "url": "https://www.cell.com/neuron/home",
+      "why": "A leading research journal.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Journal of Neuroscience",
+      "creator": "SfN",
+      "url": "https://www.jneurosci.org/",
+      "why": "Society for Neuroscience’s flagship journal.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "eLife: Neuroscience",
+      "creator": "eLife",
+      "url": "https://elifesciences.org/subjects/neuroscience",
+      "why": "Open-access neuroscience research.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "bioRxiv: Neuroscience",
+      "creator": "Cold Spring Harbor",
+      "url": "https://www.biorxiv.org/collection/neuroscience",
+      "why": "Neuroscience preprints before peer review.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "PubMed",
+      "creator": "National Library of Medicine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "why": "Search the biomedical literature.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Neuroscience News",
+      "creator": "Neuroscience News",
+      "url": "https://neurosciencenews.com/",
+      "why": "Summaries of new research.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "NeuroLogica Blog",
+      "creator": "Steven Novella",
+      "url": "https://theness.com/neurologicablog/",
+      "why": "A neurologist on science and skepticism.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Brain Prize",
+      "creator": "Lundbeck Foundation",
+      "url": "https://brainprize.org/",
+      "why": "The world’s leading neuroscience prize, with profiles of winners.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Oliver Sacks Foundation",
+      "creator": "Oliver Sacks Foundation",
+      "url": "https://www.oliversacks.com/",
+      "why": "The writings and legacy of Oliver Sacks.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Society for Neuroscience",
+      "creator": "SfN",
+      "url": "https://www.sfn.org/",
+      "why": "The field’s professional society.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Cognitive Sciences Stack Exchange",
+      "creator": "Stack Exchange",
+      "url": "https://cogsci.stackexchange.com/",
+      "why": "Questions and answers on cognition and the brain.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "OpenNeuro",
+      "creator": "OpenNeuro",
+      "url": "https://openneuro.org/",
+      "why": "Open neuroimaging datasets.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Outline of neuroscience",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Outline_of_neuroscience",
+      "why": "A map of the field and its subfields.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "List of regions in the human brain",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_regions_in_the_human_brain",
+      "why": "A reference list of brain structures.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Frontiers in Neuroscience",
+      "creator": "Frontiers",
+      "url": "https://www.frontiersin.org/journals/neuroscience",
+      "why": "Open-access research across neuroscience.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Trends in Neurosciences",
+      "creator": "Cell Press",
+      "url": "https://www.cell.com/trends/neurosciences/home",
+      "why": "Review articles on current topics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Annual Review of Neuroscience",
+      "creator": "Annual Reviews",
+      "url": "https://www.annualreviews.org/journal/neuro",
+      "why": "Authoritative reviews of the field.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Janelia Research Campus",
+      "creator": "HHMI",
+      "url": "https://www.janelia.org/",
+      "why": "Research on neural circuits and tools to study them.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The neuron doctrine",
+      "creator": "Santiago Ramón y Cajal",
+      "year": 1888,
+      "url": "https://en.wikipedia.org/wiki/Neuron_doctrine",
+      "why": "The brain is made of separate cells.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Golgi’s method",
+      "creator": "Camillo Golgi",
+      "year": 1873,
+      "url": "https://en.wikipedia.org/wiki/Golgi%27s_method",
+      "why": "The stain that first revealed whole neurons.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "book",
+      "title": "The Integrative Action of the Nervous System",
+      "creator": "Charles Sherrington",
+      "year": 1906,
+      "url": "https://en.wikipedia.org/wiki/Charles_Scott_Sherrington",
+      "why": "Introduced the synapse and reflex coordination.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Logical Calculus of the Ideas Immanent in Nervous Activity",
+      "creator": "McCulloch and Pitts",
+      "year": 1943,
+      "url": "https://en.wikipedia.org/wiki/Warren_Sturgis_McCulloch",
+      "why": "The first mathematical model of a neuron.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Receptive Fields of Single Neurones in the Cat's Striate Cortex",
+      "creator": "Hubel and Wiesel",
+      "year": 1959,
+      "url": "https://physoc.onlinelibrary.wiley.com/doi/10.1113/jphysiol.1959.sp006308",
+      "why": "How visual cortex responds to edges.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Loss of Recent Memory After Bilateral Hippocampal Lesions",
+      "creator": "Scoville and Milner",
+      "year": 1957,
+      "url": "https://en.wikipedia.org/wiki/Henry_Molaison",
+      "why": "The case of patient H.M. and the hippocampus.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Hippocampus as a Spatial Map",
+      "creator": "O’Keefe and Dostrovsky",
+      "year": 1971,
+      "url": "https://en.wikipedia.org/wiki/Place_cell",
+      "why": "The discovery of place cells.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Microstructure of a Spatial Map in the Entorhinal Cortex",
+      "creator": "Hafting et al.",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/Grid_cell",
+      "why": "The discovery of grid cells.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Long-Lasting Potentiation of Synaptic Transmission",
+      "creator": "Bliss and Lømo",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/Long-term_potentiation",
+      "why": "The discovery of long-term potentiation.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Time of Conscious Intention to Act",
+      "creator": "Benjamin Libet",
+      "year": 1983,
+      "url": "https://en.wikipedia.org/wiki/Neuroscience_of_free_will",
+      "why": "The famous and contested free-will experiments.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Broca’s area",
+      "creator": "Paul Broca",
+      "year": 1861,
+      "url": "https://en.wikipedia.org/wiki/Broca%27s_area",
+      "why": "A region tied to speech production.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Wernicke’s area",
+      "creator": "Carl Wernicke",
+      "year": 1874,
+      "url": "https://en.wikipedia.org/wiki/Wernicke%27s_area",
+      "why": "A region tied to language comprehension.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Phineas Gage",
+      "creator": "John Harlow",
+      "year": 1848,
+      "url": "https://en.wikipedia.org/wiki/Phineas_Gage",
+      "why": "The railroad worker whose injury changed neuroscience.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Split-brain research",
+      "creator": "Roger Sperry",
+      "year": 1960,
+      "url": "https://en.wikipedia.org/wiki/Split-brain",
+      "why": "What happens when the hemispheres are separated.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Neural Substrate of Prediction and Reward",
+      "creator": "Schultz, Dayan, Montague",
+      "year": 1997,
+      "url": "https://en.wikipedia.org/wiki/Temporal_difference_learning",
+      "why": "Dopamine neurons signal prediction errors.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Free-Energy Principle: A Unified Brain Theory?",
+      "creator": "Karl Friston",
+      "year": 2010,
+      "url": "https://en.wikipedia.org/wiki/Free_energy_principle",
+      "why": "A theory that brains minimize prediction error.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "book",
+      "title": "Vision",
+      "creator": "David Marr",
+      "year": 1982,
+      "url": "https://en.wikipedia.org/wiki/David_Marr_(neuroscientist)",
+      "why": "Marr’s levels of analysis for studying the brain.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Mirror neurons",
+      "creator": "Giacomo Rizzolatti",
+      "year": 1992,
+      "url": "https://en.wikipedia.org/wiki/Mirror_neuron",
+      "why": "Neurons that fire for both doing and watching.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Default Mode of Brain Function",
+      "creator": "Marcus Raichle",
+      "year": 2001,
+      "url": "https://en.wikipedia.org/wiki/Default_mode_network",
+      "why": "The brain’s resting-state network.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Brain Magnetic Resonance Imaging with Contrast Dependent on Blood Oxygenation",
+      "creator": "Ogawa et al.",
+      "year": 1990,
+      "url": "https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging",
+      "why": "The basis of fMRI.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Memory in Aplysia",
+      "creator": "Eric Kandel",
+      "year": 1970,
+      "url": "https://en.wikipedia.org/wiki/Eric_Kandel",
+      "why": "Studying memory in a sea slug.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Über humorale Übertragbarkeit der Herznervenwirkung",
+      "creator": "Otto Loewi",
+      "year": 1921,
+      "url": "https://en.wikipedia.org/wiki/Otto_Loewi",
+      "why": "The experiment that proved chemical neurotransmission.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Quantal release of neurotransmitter",
+      "creator": "Bernard Katz",
+      "year": 1952,
+      "url": "https://en.wikipedia.org/wiki/Bernard_Katz",
+      "why": "Neurotransmitters are released in packets.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The cortical homunculus",
+      "creator": "Wilder Penfield",
+      "year": 1937,
+      "url": "https://en.wikipedia.org/wiki/Cortical_homunculus",
+      "why": "Maps of the body in the brain.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Brodmann areas",
+      "creator": "Korbinian Brodmann",
+      "year": 1909,
+      "url": "https://en.wikipedia.org/wiki/Brodmann_area",
+      "why": "The cortical map still used today.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The cortical column",
+      "creator": "Vernon Mountcastle",
+      "year": 1957,
+      "url": "https://en.wikipedia.org/wiki/Cortical_column",
+      "why": "The cortex is organized in repeating units.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Integrated information theory",
+      "creator": "Giulio Tononi",
+      "year": 2004,
+      "url": "https://en.wikipedia.org/wiki/Integrated_information_theory",
+      "why": "A theory that links consciousness to information.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Global workspace theory",
+      "creator": "Bernard Baars",
+      "year": 1988,
+      "url": "https://en.wikipedia.org/wiki/Global_workspace_theory",
+      "why": "Consciousness as a broadcast to the whole brain.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Facing Up to the Problem of Consciousness",
+      "creator": "David Chalmers",
+      "year": 1995,
+      "url": "https://en.wikipedia.org/wiki/Hard_problem_of_consciousness",
+      "why": "The hard problem, stated in one paper.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Towards a Neurobiological Theory of Consciousness",
+      "creator": "Crick and Koch",
+      "year": 1990,
+      "url": "https://en.wikipedia.org/wiki/Neural_correlates_of_consciousness",
+      "why": "The search for neural correlates of consciousness.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Fully Integrated Silicon Probes for High-Density Recording of Neural Activity",
+      "creator": "Jun et al.",
+      "year": 2017,
+      "url": "https://www.nature.com/articles/nature24636",
+      "why": "Neuropixels, which record from hundreds of neurons at once.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Millisecond-Timescale, Genetically Targeted Optical Control of Neural Activity",
+      "creator": "Boyden et al.",
+      "year": 2005,
+      "url": "https://www.nature.com/articles/nn1525",
+      "why": "The founding paper of optogenetics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The connectome",
+      "creator": "Sebastian Seung",
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/Connectome",
+      "why": "A complete map of neural wiring.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Synaptic plasticity",
+      "year": 1949,
+      "url": "https://en.wikipedia.org/wiki/Synaptic_plasticity",
+      "why": "How connections strengthen and weaken.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Neuroplasticity",
+      "year": 1890,
+      "url": "https://en.wikipedia.org/wiki/Neuroplasticity",
+      "why": "The brain’s ability to change throughout life.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Human Behavioral Biology",
+      "creator": "Robert Sapolsky, Stanford",
+      "year": 2010,
+      "url": "https://www.youtube.com/playlist?list=PL848F2368C90DDC3D",
+      "why": "A full Stanford course on brain and behavior.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Neuromatch Academy",
+      "creator": "Neuromatch",
+      "url": "https://neuromatch.io/",
+      "why": "Free courses in computational neuroscience.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The Brain with David Eagleman",
+      "creator": "PBS",
+      "year": 2015,
+      "url": "https://en.wikipedia.org/wiki/The_Brain_with_David_Eagleman",
+      "why": "A six-part series on how the brain shapes us.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The Secret Life of the Brain",
+      "creator": "PBS",
+      "year": 2002,
+      "url": "https://en.wikipedia.org/wiki/The_Secret_Life_of_the_Brain",
+      "why": "A five-part series on brain development across life.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Awakenings",
+      "creator": "Penny Marshall",
+      "year": 1990,
+      "url": "https://en.wikipedia.org/wiki/Awakenings",
+      "why": "The film of Oliver Sacks’s clinical story.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Oliver Sacks: His Own Life",
+      "creator": "Ric Burns",
+      "year": 2019,
+      "url": "https://en.wikipedia.org/wiki/Oliver_Sacks:_His_Own_Life",
+      "why": "A documentary on the neurologist and writer.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Allen Institute",
+      "creator": "Allen Institute",
+      "url": "https://www.youtube.com/@AllenInstitute",
+      "why": "Talks and visualizations from brain science.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Artem Kirsanov",
+      "creator": "Artem Kirsanov",
+      "url": "https://www.youtube.com/@ArtemKirsanov",
+      "why": "Visual explainers of computational neuroscience.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "lecture",
+      "title": "TED: Neuroscience",
+      "creator": "TED",
+      "url": "https://www.ted.com/topics/neuroscience",
+      "why": "Talks on the brain by working scientists.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Radiolab",
+      "creator": "WNYC",
+      "url": "https://radiolab.org/",
+      "why": "Curious stories about science, often about the brain.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Brain Science Podcast",
+      "creator": "Ginger Campbell",
+      "url": "https://brainsciencepodcast.com/",
+      "why": "Interviews with neuroscientists and authors.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "All in the Mind",
+      "creator": "ABC Radio National",
+      "url": "https://www.abc.net.au/radionational/programs/allinthemind/",
+      "why": "Weekly program on the brain and behavior.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Introduction to Psychology (PSYC 110)",
+      "creator": "Paul Bloom, Yale",
+      "url": "https://oyc.yale.edu/psychology/psyc-110",
+      "why": "A full Yale course that covers the brain and the mind.",
+      "added": "2026-12-03"
+    }
+  ]
+}

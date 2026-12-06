@@ -1,0 +1,971 @@
+{
+  "title": "Engineering",
+  "see": [
+    "physics",
+    "programming"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Soul of a New Machine",
+      "creator": "Tracy Kidder",
+      "year": 1981,
+      "url": "https://en.wikipedia.org/wiki/The_Soul_of_a_New_Machine",
+      "why": "A team builds a computer under deadline.",
+      "added": "2026-10-22"
+    },
+    {
+      "section": "reading",
+      "type": "report",
+      "title": "Personal Observations on the Reliability of the Shuttle",
+      "creator": "Richard Feynman",
+      "year": 1986,
+      "url": "https://en.wikipedia.org/wiki/Rogers_Commission_Report",
+      "why": "Why the Challenger was lost, in plain language.",
+      "added": "2026-10-22"
+    },
+    {
+      "section": "watch",
+      "type": "video",
+      "title": "Collapse of the Tacoma Narrows Bridge",
+      "year": 1940,
+      "url": "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)",
+      "why": "Footage of a bridge tearing itself apart in the wind.",
+      "added": "2026-10-22"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "To Engineer Is Human",
+      "creator": "Henry Petroski",
+      "year": 1985,
+      "url": "https://en.wikipedia.org/wiki/To_Engineer_Is_Human",
+      "why": "Why engineering progresses through failure.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Structures: Or Why Things Don't Fall Down",
+      "creator": "J. E. Gordon",
+      "year": 1978,
+      "url": "https://en.wikipedia.org/wiki/Structures:_Or_Why_Things_Don%27t_Fall_Down",
+      "why": "Forces and failure explained without equations.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Design of Everyday Things",
+      "creator": "Don Norman",
+      "year": 1988,
+      "url": "https://en.wikipedia.org/wiki/The_Design_of_Everyday_Things",
+      "why": "Why doors confuse us, and how design can fix it.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Mythical Man-Month",
+      "creator": "Fred Brooks",
+      "year": 1975,
+      "url": "https://en.wikipedia.org/wiki/The_Mythical_Man-Month",
+      "why": "Why adding people to a late project makes it later.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Skunk Works",
+      "creator": "Ben Rich",
+      "year": 1994,
+      "url": "https://en.wikipedia.org/wiki/Skunk_Works_(book)",
+      "why": "Lockheed’s secret team on building the U-2 and stealth aircraft.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Existential Pleasures of Engineering",
+      "creator": "Samuel Florman",
+      "year": 1976,
+      "url": "https://en.wikipedia.org/wiki/The_Existential_Pleasures_of_Engineering",
+      "why": "An engineer defends the satisfactions of his craft.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Normal Accidents",
+      "creator": "Charles Perrow",
+      "year": 1984,
+      "url": "https://en.wikipedia.org/wiki/Normal_Accidents",
+      "why": "Why complex systems fail in ways no one planned for.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Systemantics",
+      "creator": "John Gall",
+      "year": 1975,
+      "url": "https://en.wikipedia.org/wiki/Systemantics",
+      "why": "A funny, true guide to why systems fail.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Checklist Manifesto",
+      "creator": "Atul Gawande",
+      "year": 2009,
+      "url": "https://en.wikipedia.org/wiki/The_Checklist_Manifesto",
+      "why": "How simple checklists prevent expert errors.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "The Art of Electronics",
+      "creator": "Horowitz and Hill",
+      "year": 1980,
+      "url": "https://en.wikipedia.org/wiki/The_Art_of_Electronics",
+      "why": "The practical bible of electronic design.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Feedback Systems",
+      "creator": "Aström and Murray",
+      "year": 2008,
+      "url": "https://fbswiki.org/",
+      "why": "A free textbook on feedback and control.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Right Stuff",
+      "creator": "Tom Wolfe",
+      "year": 1979,
+      "url": "https://en.wikipedia.org/wiki/The_Right_Stuff_(book)",
+      "why": "The test pilots and astronauts of the early space age.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Pencil: A History of Design and Circumstance",
+      "creator": "Henry Petroski",
+      "year": 1990,
+      "url": "https://en.wikipedia.org/wiki/The_Pencil:_A_History_of_Design_and_Circumstance",
+      "why": "The history of a simple object as engineering.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Evolution of Useful Things",
+      "creator": "Henry Petroski",
+      "year": 1992,
+      "url": "https://en.wikipedia.org/wiki/The_Evolution_of_Useful_Things",
+      "why": "Why forks, paper clips, and zippers look the way they do.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Where Wizards Stay Up Late",
+      "creator": "Hafner and Lyon",
+      "year": 1996,
+      "url": "https://en.wikipedia.org/wiki/Where_Wizards_Stay_Up_Late",
+      "why": "The engineers who built the early internet.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Idea Factory",
+      "creator": "Jon Gertner",
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/The_Idea_Factory",
+      "why": "Bell Labs and the great age of American innovation.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Ignition!",
+      "creator": "John D. Clark",
+      "year": 1972,
+      "url": "https://en.wikipedia.org/wiki/Ignition!:_An_Informal_History_of_Liquid_Rocket_Propellants",
+      "why": "A witty chemist’s history of rocket fuels.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Thinking in Systems",
+      "creator": "Donella Meadows",
+      "year": 2008,
+      "url": "https://en.wikipedia.org/wiki/Thinking_in_Systems:_A_Primer",
+      "why": "A primer on feedback, stocks, and flows.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Sustainable Energy – Without the Hot Air",
+      "creator": "David MacKay",
+      "year": 2008,
+      "url": "https://www.withouthotair.com/",
+      "why": "An engineer’s numbers-first look at energy, free online.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "The Elements of Computing Systems",
+      "creator": "Nisan and Schocken",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/The_Elements_of_Computing_Systems",
+      "why": "Build a whole computer from logic gates.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Code",
+      "creator": "Charles Petzold",
+      "year": 1999,
+      "url": "https://en.wikipedia.org/wiki/Code:_The_Hidden_Language_of_Computer_Hardware_and_Software",
+      "why": "How computers work, from Morse code to microprocessors.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Machinery's Handbook",
+      "creator": "Industrial Press",
+      "year": 1914,
+      "url": "https://en.wikipedia.org/wiki/Machinery%27s_Handbook",
+      "why": "The classic reference for mechanical engineers and machinists.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Cybernetics",
+      "creator": "Norbert Wiener",
+      "year": 1948,
+      "url": "https://en.wikipedia.org/wiki/Cybernetics:_Or_Control_and_Communication_in_the_Animal_and_the_Machine",
+      "why": "The founding book on control and communication.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Out of the Crisis",
+      "creator": "W. Edwards Deming",
+      "year": 1982,
+      "url": "https://en.wikipedia.org/wiki/Out_of_the_Crisis",
+      "why": "The case for quality as a system.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "IEEE Spectrum",
+      "creator": "IEEE",
+      "url": "https://spectrum.ieee.org/",
+      "why": "Reporting on engineering and technology.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Hackaday",
+      "creator": "Hackaday",
+      "url": "https://hackaday.com/",
+      "why": "Daily projects from hardware hackers.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Practical Engineering",
+      "creator": "Grady Hillhouse",
+      "url": "https://practical.engineering/",
+      "why": "Clear explanations of infrastructure and civil engineering.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "The Engineering Toolbox",
+      "creator": "Engineering ToolBox",
+      "url": "https://www.engineeringtoolbox.com/",
+      "why": "Practical reference data and calculators.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "NASA Technical Reports Server",
+      "creator": "NASA",
+      "url": "https://ntrs.nasa.gov/",
+      "why": "Free NASA reports on aerospace and engineering.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "NASA Lessons Learned",
+      "creator": "NASA",
+      "url": "https://llis.nasa.gov/",
+      "why": "Searchable lessons from decades of NASA projects and failures.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "U.S. Chemical Safety Board",
+      "creator": "CSB",
+      "url": "https://www.csb.gov/",
+      "why": "Investigations and videos of industrial accidents.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Make: Magazine",
+      "creator": "Make Community",
+      "url": "https://makezine.com/",
+      "why": "Projects and ideas for hardware makers.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "All About Circuits",
+      "creator": "AAC",
+      "url": "https://www.allaboutcircuits.com/",
+      "why": "Tutorials and textbooks on electronics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Electronics Tutorials",
+      "creator": "Wayne Storr",
+      "url": "https://www.electronics-tutorials.ws/",
+      "why": "Clear lessons on basic electronic circuits.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "SparkFun Learn",
+      "creator": "SparkFun",
+      "url": "https://learn.sparkfun.com/",
+      "why": "Beginner-friendly electronics and embedded tutorials.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Adafruit Learning System",
+      "creator": "Adafruit",
+      "url": "https://learn.adafruit.com/",
+      "why": "Detailed guides for electronics projects.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Instructables",
+      "creator": "Autodesk",
+      "url": "https://www.instructables.com/",
+      "why": "Step-by-step builds from the maker community.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Open Source Ecology",
+      "creator": "OSE",
+      "url": "https://www.opensourceecology.org/",
+      "why": "Open designs for machines that make civilization.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Low-tech Magazine",
+      "creator": "Kris De Decker",
+      "url": "https://solar.lowtechmagazine.com/",
+      "why": "Forgotten technologies and sustainable engineering.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "newsletter",
+      "title": "Construction Physics",
+      "creator": "Brian Potter",
+      "url": "https://www.construction-physics.com/",
+      "why": "How buildings and infrastructure get made.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Engineering Stack Exchange",
+      "creator": "Stack Exchange",
+      "url": "https://engineering.stackexchange.com/",
+      "why": "Questions and answers across engineering fields.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Electronics Stack Exchange",
+      "creator": "Stack Exchange",
+      "url": "https://electronics.stackexchange.com/",
+      "why": "Questions and answers on circuit design.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "List of structural failures and collapses",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_structural_failures_and_collapses",
+      "why": "A catalog of failures to learn from.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "You and Your Research",
+      "creator": "Richard Hamming",
+      "year": 1986,
+      "url": "https://www.cs.virginia.edu/~robins/YouAndYourResearch.html",
+      "why": "A Bell Labs veteran on doing important work.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "The Humble Programmer",
+      "creator": "Edsger Dijkstra",
+      "year": 1972,
+      "url": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD03xx/EWD340.html",
+      "why": "Dijkstra’s Turing lecture on managing complexity.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A New Approach to Linear Filtering and Prediction Problems",
+      "creator": "Rudolf Kalman",
+      "year": 1960,
+      "url": "https://en.wikipedia.org/wiki/Kalman_filter",
+      "why": "The Kalman filter, used in navigation and control.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Certain Topics in Telegraph Transmission Theory",
+      "creator": "Harry Nyquist",
+      "year": 1928,
+      "url": "https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem",
+      "why": "The basis of the sampling theorem.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Network Analysis and Feedback Amplifier Design",
+      "creator": "Hendrik Bode",
+      "year": 1945,
+      "url": "https://en.wikipedia.org/wiki/Bode_plot",
+      "why": "Bode plots and the theory of feedback amplifiers.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "On Governors",
+      "creator": "James Clerk Maxwell",
+      "year": 1868,
+      "url": "https://en.wikipedia.org/wiki/Governor_(device)",
+      "why": "The first mathematical analysis of control systems.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Stabilized Feedback Amplifiers",
+      "creator": "Harold Black",
+      "year": 1934,
+      "url": "https://en.wikipedia.org/wiki/Negative_feedback_amplifier",
+      "why": "Negative feedback in amplifier design.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Theory of p-n Junctions in Semiconductors",
+      "creator": "William Shockley",
+      "year": 1949,
+      "url": "https://en.wikipedia.org/wiki/Shockley_diode_equation",
+      "why": "The basic theory of the junction diode and transistor.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The invention of the transistor",
+      "creator": "Bardeen, Brattain, Shockley",
+      "year": 1947,
+      "url": "https://en.wikipedia.org/wiki/History_of_the_transistor",
+      "why": "How Bell Labs built the device behind modern electronics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The integrated circuit",
+      "creator": "Jack Kilby and Robert Noyce",
+      "year": 1958,
+      "url": "https://en.wikipedia.org/wiki/Integrated_circuit",
+      "why": "Putting a whole circuit on one piece of silicon.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Cramming More Components onto Integrated Circuits",
+      "creator": "Gordon Moore",
+      "year": 1965,
+      "url": "https://en.wikipedia.org/wiki/Moore%27s_law",
+      "why": "The paper that gave us Moore’s law.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Design of Ion-Implanted MOSFETs with Very Small Physical Dimensions",
+      "creator": "Dennard et al.",
+      "year": 1974,
+      "url": "https://en.wikipedia.org/wiki/Dennard_scaling",
+      "why": "Why chips got faster as they got smaller.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Euler–Bernoulli beam theory",
+      "creator": "Euler and Bernoulli",
+      "year": 1750,
+      "url": "https://en.wikipedia.org/wiki/Euler%E2%80%93Bernoulli_beam_theory",
+      "why": "The equations for how beams bend.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Über Flüssigkeitsbewegung bei sehr kleiner Reibung",
+      "creator": "Ludwig Prandtl",
+      "year": 1904,
+      "url": "https://en.wikipedia.org/wiki/Boundary_layer",
+      "why": "Introduced the boundary layer in fluid flow.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Navier–Stokes equations",
+      "creator": "Navier and Stokes",
+      "year": 1845,
+      "url": "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations",
+      "why": "The equations that govern fluid flow.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "An Experimental Investigation of the Circumstances Which Determine Whether the Motion of Water Shall Be Direct or Sinuous",
+      "creator": "Osborne Reynolds",
+      "year": 1883,
+      "url": "https://en.wikipedia.org/wiki/Reynolds_number",
+      "why": "Laminar and turbulent flow, and the Reynolds number.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "book",
+      "title": "Reflections on the Motive Power of Fire",
+      "creator": "Sadi Carnot",
+      "year": 1824,
+      "url": "https://en.wikipedia.org/wiki/Reflections_on_the_Motive_Power_of_Fire",
+      "why": "The founding work of thermodynamics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Phenomena of Rupture and Flow in Solids",
+      "creator": "A. A. Griffith",
+      "year": 1921,
+      "url": "https://en.wikipedia.org/wiki/Fracture_mechanics",
+      "why": "The beginning of fracture mechanics.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Metal fatigue",
+      "creator": "August Wöhler",
+      "year": 1860,
+      "url": "https://en.wikipedia.org/wiki/Fatigue_(material)",
+      "why": "Why parts break under repeated loads.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Critical Analysis of Crack Propagation Laws",
+      "creator": "Paris and Erdogan",
+      "year": 1963,
+      "url": "https://en.wikipedia.org/wiki/Paris%27_law",
+      "why": "How cracks grow under cyclic loading.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Exploration of Cosmic Space by Means of Reaction Devices",
+      "creator": "Konstantin Tsiolkovsky",
+      "year": 1903,
+      "url": "https://en.wikipedia.org/wiki/Tsiolkovsky_rocket_equation",
+      "why": "The rocket equation.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "book",
+      "title": "Die Erreichbarkeit der Himmelskörper",
+      "creator": "Walter Hohmann",
+      "year": 1925,
+      "url": "https://en.wikipedia.org/wiki/Hohmann_transfer_orbit",
+      "why": "The most efficient transfer between orbits.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Wright Flyer",
+      "creator": "Wilbur and Orville Wright",
+      "year": 1903,
+      "url": "https://en.wikipedia.org/wiki/Wright_Flyer",
+      "why": "The first powered, controlled airplane.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Human Error",
+      "creator": "James Reason",
+      "year": 1990,
+      "url": "https://en.wikipedia.org/wiki/Swiss_cheese_model",
+      "why": "The Swiss cheese model of accidents.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "book",
+      "title": "The Principles of Scientific Management",
+      "creator": "Frederick Taylor",
+      "year": 1911,
+      "url": "https://en.wikipedia.org/wiki/The_Principles_of_Scientific_Management",
+      "why": "The origin of industrial efficiency engineering.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Statistical process control",
+      "creator": "Walter Shewhart",
+      "year": 1924,
+      "url": "https://en.wikipedia.org/wiki/Control_chart",
+      "why": "Control charts and the science of quality.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "report",
+      "title": "Columbia Accident Investigation Board Report",
+      "creator": "CAIB",
+      "year": 2003,
+      "url": "https://en.wikipedia.org/wiki/Columbia_Accident_Investigation_Board",
+      "why": "A model investigation of a technical and cultural failure.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Therac-25",
+      "creator": "Nancy Leveson",
+      "year": 1987,
+      "url": "https://en.wikipedia.org/wiki/Therac-25",
+      "why": "Software faults in a radiation therapy machine, and what they taught.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Hyatt Regency walkway collapse",
+      "year": 1981,
+      "url": "https://en.wikipedia.org/wiki/Hyatt_Regency_walkway_collapse",
+      "why": "A design change that killed 114 people.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Chernobyl disaster",
+      "year": 1986,
+      "url": "https://en.wikipedia.org/wiki/Chernobyl_disaster",
+      "why": "A study in design flaws and organizational failure.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Three Mile Island accident",
+      "year": 1979,
+      "url": "https://en.wikipedia.org/wiki/Three_Mile_Island_accident",
+      "why": "How operators and instrumentation interacted in a nuclear accident.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Apollo Guidance Computer",
+      "creator": "MIT Instrumentation Lab",
+      "year": 1966,
+      "url": "https://en.wikipedia.org/wiki/Apollo_Guidance_Computer",
+      "why": "A tiny computer that flew to the Moon.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Apollo 13",
+      "creator": "NASA",
+      "year": 1970,
+      "url": "https://en.wikipedia.org/wiki/Apollo_13",
+      "why": "An engineering rescue under impossible constraints.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Practical Engineering",
+      "creator": "Grady Hillhouse",
+      "url": "https://www.youtube.com/@PracticalEngineeringChannel",
+      "why": "Clear explainers on how infrastructure works.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Real Engineering",
+      "creator": "Brian McManus",
+      "url": "https://www.youtube.com/@RealEngineering",
+      "why": "Engineering stories from aerospace to energy.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Applied Science",
+      "creator": "Ben Krasnow",
+      "url": "https://www.youtube.com/@AppliedScience",
+      "why": "A hands-on engineer builds lab-grade experiments at home.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Smarter Every Day",
+      "creator": "Destin Sandlin",
+      "url": "https://www.youtube.com/@smartereveryday",
+      "why": "Curiosity-driven experiments in physics and engineering.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Engineering Explained",
+      "creator": "Jason Fenske",
+      "url": "https://www.youtube.com/@EngineeringExplained",
+      "why": "How engines and cars work.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Wendover Productions",
+      "creator": "Sam Denby",
+      "url": "https://www.youtube.com/@Wendoverproductions",
+      "why": "How logistics and infrastructure shape the world.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Asianometry",
+      "creator": "Jon Y",
+      "url": "https://www.youtube.com/@Asianometry",
+      "why": "Histories of semiconductor and industrial engineering.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Ben Eater: Build an 8-bit Computer",
+      "creator": "Ben Eater",
+      "url": "https://eater.net/",
+      "why": "Build a working CPU on breadboards.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "EEVblog",
+      "creator": "Dave Jones",
+      "url": "https://www.youtube.com/@EEVblog",
+      "why": "Electronics teardowns and design tutorials.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Technology Connections",
+      "creator": "Alec Watson",
+      "url": "https://www.youtube.com/@TechnologyConnections",
+      "why": "How everyday machines work, and why.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "This Old Tony",
+      "creator": "Anthony Bresinski",
+      "url": "https://www.youtube.com/@ThisOldTony",
+      "why": "Machining and making, shown in detail.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "How It's Made",
+      "creator": "Discovery",
+      "year": 2001,
+      "url": "https://en.wikipedia.org/wiki/How_It%27s_Made",
+      "why": "Factory processes behind everyday objects.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Modern Marvels",
+      "creator": "History Channel",
+      "year": 1993,
+      "url": "https://en.wikipedia.org/wiki/Modern_Marvels",
+      "why": "Engineering and industry in documentary form.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Mayday (Air Disasters)",
+      "creator": "Cineflix",
+      "year": 2003,
+      "url": "https://en.wikipedia.org/wiki/Mayday_(Canadian_TV_series)",
+      "why": "Air accident investigations explained.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Apollo 13",
+      "creator": "Ron Howard",
+      "year": 1995,
+      "url": "https://en.wikipedia.org/wiki/Apollo_13_(film)",
+      "why": "The engineering rescue as drama.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Hidden Figures",
+      "creator": "Theodore Melfi",
+      "year": 2016,
+      "url": "https://en.wikipedia.org/wiki/Hidden_Figures",
+      "why": "The mathematicians and engineers behind early NASA.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Apollo 11",
+      "creator": "Todd Douglas Miller",
+      "year": 2019,
+      "url": "https://en.wikipedia.org/wiki/Apollo_11_(2019_film)",
+      "why": "Restored footage of the first landing.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Engineering Dynamics (2.003SC)",
+      "creator": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/",
+      "why": "MIT’s course on dynamics and vibrations.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Steve Brunton",
+      "creator": "Steve Brunton",
+      "url": "https://www.youtube.com/@Eigensteve",
+      "why": "Control theory and dynamical systems lectures.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Control Systems Lectures",
+      "creator": "Brian Douglas",
+      "url": "https://www.youtube.com/@ControlSystemsLectures",
+      "why": "Intuitive introductions to control.",
+      "added": "2026-12-03"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Khan Academy: Electrical Engineering",
+      "creator": "Khan Academy",
+      "url": "https://www.khanacademy.org/science/electrical-engineering",
+      "why": "Free lessons in circuits and signals.",
+      "added": "2026-12-03"
+    }
+  ]
+}

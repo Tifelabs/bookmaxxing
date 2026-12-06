@@ -1,0 +1,462 @@
+{
+  "title": "Art",
+  "see": [
+    "architecture-design",
+    "film-photography"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Ways of Seeing",
+      "creator": "John Berger",
+      "year": 1972,
+      "url": "https://www.penguinrandomhouse.com/books/324430/ways-of-seeing-by-john-berger/",
+      "why": "How images carry ideas about power and ownership. Book overview, not a free full text.",
+      "added": "2026-11-25"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "The Met Open Access Collection",
+      "creator": "Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection",
+      "why": "Explore art across cultures and centuries; images marked Open Access are free to reuse.",
+      "added": "2026-11-25"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Concerning the Spiritual in Art",
+      "creator": "Wassily Kandinsky; translated by Michael Sadleir",
+      "url": "https://www.gutenberg.org/ebooks/5321",
+      "why": "An abstract painter explores how color and form can express an inner world.",
+      "added": "2026-11-25"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Practice and Science of Drawing",
+      "creator": "Harold Speed",
+      "year": 1913,
+      "url": "https://www.gutenberg.org/ebooks/14264",
+      "why": "Learn to connect observation, line, mass, and rhythm instead of merely copying outlines.",
+      "added": "2026-11-25"
+    },
+    {
+      "section": "books",
+      "type": "library",
+      "title": "MetPublications",
+      "creator": "Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/research/metpublications",
+      "why": "Find museum catalogues and art scholarship, with many titles available to read or download free.",
+      "added": "2026-11-25"
+    },
+    {
+      "section": "books",
+      "type": "library",
+      "title": "Getty Publications Virtual Library",
+      "creator": "Getty Publications",
+      "url": "https://www.getty.edu/publications/virtuallibrary/",
+      "why": "Read free books on artworks, artists, exhibitions, conservation, and the history of collecting.",
+      "added": "2026-11-25"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Reframing Art History",
+      "creator": "Smarthistory; edited by Lauren Kilroy-Ewbank",
+      "url": "https://smarthistory.org/reframing-art-history/",
+      "why": "A free multimedia textbook that connects art across cultures rather than isolating it into national stories.",
+      "added": "2026-11-24"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Understanding Art, an Introduction",
+      "creator": "Robert Glass",
+      "url": "https://smarthistory.org/introduction-to-art-historical-analysis/",
+      "why": "Start with the questions art historians ask about appearance, makers, meaning, and context.",
+      "added": "2026-11-24"
+    },
+    {
+      "section": "watch",
+      "type": "video",
+      "title": "How to Do Visual (Formal) Analysis",
+      "creator": "Beth Harris and Steven Zucker",
+      "url": "https://smarthistory.org/visual-analysis/",
+      "why": "Practice describing a painting's composition before jumping to what it means.",
+      "added": "2026-11-24"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Introduction: Close Looking and Approaches to Art",
+      "creator": "Lauren Kilroy-Ewbank",
+      "url": "https://smarthistory.org/reframing-art-history/introduction-close-looking-approaches/",
+      "why": "Learn how careful looking works alongside historical evidence and different interpretive approaches.",
+      "added": "2026-11-24"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Tate Art Terms",
+      "creator": "Tate",
+      "url": "https://www.tate.org.uk/art/art-terms",
+      "why": "An illustrated vocabulary of movements, materials, techniques, and ideas.",
+      "added": "2026-11-24"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "MoMA Learning",
+      "creator": "Museum of Modern Art",
+      "url": "https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/",
+      "why": "Explore modern art through themes, individual artworks, discussion questions, and activities.",
+      "added": "2026-11-24"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Heilbrunn Timeline of Art History",
+      "creator": "Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/essays/timeline-of-art-history",
+      "why": "Follow expert essays connecting artworks to their places, periods, materials, and traditions.",
+      "added": "2026-11-23"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "National Gallery of Art Educational Resources",
+      "creator": "National Gallery of Art",
+      "url": "https://www.nga.gov/educational-resources",
+      "why": "Use lessons and activities to turn looking at art into questioning, discussion, and making.",
+      "added": "2026-11-23"
+    },
+    {
+      "section": "reading",
+      "type": "exercise",
+      "title": "See, Think, Wonder",
+      "creator": "Project Zero, Harvard Graduate School of Education",
+      "url": "https://pz.harvard.edu/resources/see-think-wonder",
+      "why": "Three simple prompts help separate what you observe from what you infer.",
+      "added": "2026-11-23"
+    },
+    {
+      "section": "reading",
+      "type": "interactive",
+      "title": "MetKids Time Machine",
+      "creator": "Metropolitan Museum of Art",
+      "url": "https://archived.metmuseum.org/art/online-features/metkids/time-machine",
+      "why": "An archived, child-friendly explorer connecting artworks through time, geography, and big ideas.",
+      "added": "2026-11-23"
+    },
+    {
+      "section": "reading",
+      "type": "interactive",
+      "title": "Tate Kids",
+      "creator": "Tate",
+      "url": "https://www.tate.org.uk/kids",
+      "why": "Discover artists through games, quizzes, videos, and hands-on art activities.",
+      "added": "2026-11-23"
+    },
+    {
+      "section": "reading",
+      "type": "course",
+      "title": "Drawabox",
+      "creator": "Drawabox",
+      "url": "https://drawabox.com/lesson/0",
+      "why": "Free exercise-based lessons build confidence with lines, perspective, and solid forms.",
+      "added": "2026-11-23"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Grade-by-Grade Guide to Visual Arts Lessons",
+      "creator": "J. Paul Getty Museum",
+      "url": "https://www.getty.edu/education/teachers/building_lessons/guide.html",
+      "why": "Match art activities and learning goals to students at different stages of development.",
+      "added": "2026-11-22"
+    },
+    {
+      "section": "reading",
+      "type": "course",
+      "title": "National Gallery of Art Online Courses",
+      "creator": "National Gallery of Art",
+      "url": "https://www.nga.gov/online-courses",
+      "why": "Learn strategies for integrating artworks and careful observation into teaching.",
+      "added": "2026-11-22"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Getty Open Content Collection",
+      "creator": "J. Paul Getty Museum",
+      "url": "https://www.getty.edu/art/collection/search?open_content=true",
+      "why": "Find collection records and artwork images included in Getty's Open Content Program.",
+      "added": "2026-11-22"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Cleveland Museum of Art Collection",
+      "creator": "Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/collection/search",
+      "why": "Explore artworks through searchable records, detailed images, and collection research.",
+      "added": "2026-11-22"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Art Institute of Chicago Collection",
+      "creator": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/collection",
+      "why": "Compare familiar masterpieces with discoveries from a collection spanning many cultures and media.",
+      "added": "2026-11-22"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Smithsonian Open Access",
+      "creator": "Smithsonian Institution",
+      "url": "https://www.si.edu/openaccess",
+      "why": "Discover reusable images and digital objects drawn from Smithsonian museums and research collections.",
+      "added": "2026-11-22"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Rijksmuseum Collection Online",
+      "creator": "Rijksmuseum",
+      "url": "https://www.rijksmuseum.nl/en/collection",
+      "why": "Look closely at artworks, compare details, and assemble your own paths through the collection.",
+      "added": "2026-11-22"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Mauritshuis Collection",
+      "creator": "Mauritshuis",
+      "url": "https://www.mauritshuis.nl/en/our-collection",
+      "why": "Explore paintings by Vermeer, Rembrandt, Rachel Ruysch, Clara Peeters, and their contemporaries.",
+      "added": "2026-11-21"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Van Gogh Museum Collection",
+      "creator": "Van Gogh Museum",
+      "url": "https://www.vangoghmuseum.nl/en/collection",
+      "why": "Compare Van Gogh's paintings, drawings, and letters with works by fellow nineteenth-century artists.",
+      "added": "2026-11-21"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Louvre Collections",
+      "creator": "Musée du Louvre",
+      "url": "https://collections.louvre.fr/en/",
+      "why": "Explore paintings, sculpture, antiquities, and decorative objects through a searchable museum catalogue.",
+      "added": "2026-11-21"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Prado Collection",
+      "creator": "Museo Nacional del Prado",
+      "url": "https://www.museodelprado.es/en/the-collection/",
+      "why": "Study works by Bosch, Titian, El Greco, Velázquez, Goya, and other artists in context.",
+      "added": "2026-11-21"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Harvard Art Museums Collections",
+      "creator": "Harvard Art Museums",
+      "url": "https://harvardartmuseums.org/collections",
+      "why": "Search artworks from three university museums to support close looking and comparative research.",
+      "added": "2026-11-21"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "V&A Explore the Collections",
+      "creator": "Victoria and Albert Museum",
+      "url": "https://collections.vam.ac.uk/",
+      "why": "Explore the meeting points of fine art, craftsmanship, decoration, fashion, and everyday objects.",
+      "added": "2026-11-21"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Art and Photography at Te Papa",
+      "creator": "Museum of New Zealand Te Papa Tongarewa",
+      "url": "https://collections.tepapa.govt.nz/topic/1462",
+      "why": "Discover art collections, artist biographies, and research from Aotearoa New Zealand's national museum.",
+      "added": "2026-11-20"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "National Museum of Asian Art Collections",
+      "creator": "Smithsonian National Museum of Asian Art",
+      "url": "https://asia.si.edu/explore-art-culture/collections/search/",
+      "why": "Explore Asian artistic traditions through searchable records of paintings, ceramics, sculpture, and more.",
+      "added": "2026-11-20"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "National Museum of African Art Collection",
+      "creator": "Smithsonian National Museum of African Art",
+      "url": "https://africa.si.edu/collection",
+      "why": "Discover the breadth of African art through objects from different regions, periods, and artistic practices.",
+      "added": "2026-11-20"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "National Museum of the American Indian Collections Search",
+      "creator": "Smithsonian National Museum of the American Indian",
+      "url": "https://americanindian.si.edu/explore/collections/search",
+      "why": "Explore Indigenous arts and material culture through objects, photographs, and archival records.",
+      "added": "2026-11-20"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Rubin Museum Himalayan Art Collection",
+      "creator": "Rubin Museum of Himalayan Art",
+      "url": "https://rubinmuseum.org/our-collection/explore/",
+      "why": "Explore Himalayan paintings and sculpture by origin, date, collection type, and iconography.",
+      "added": "2026-11-20"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "National Gallery of Victoria Collection",
+      "creator": "National Gallery of Victoria",
+      "url": "https://www.ngv.vic.gov.au/explore/collection/",
+      "why": "Discover Australian and international art through collection records and curatorial research.",
+      "added": "2026-11-20"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Art Gallery of New South Wales Collection",
+      "creator": "Art Gallery of New South Wales",
+      "url": "https://www.artgallery.nsw.gov.au/collection/",
+      "why": "Explore a collection shaped by Australian art, cultural exchange, and international artistic traditions.",
+      "added": "2026-11-19"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Aboriginal and Torres Strait Islander Art",
+      "creator": "Art Gallery of New South Wales",
+      "url": "https://www.artgallery.nsw.gov.au/collection/australian-art/aboriginal-torres-strait-islander-art/",
+      "why": "Discover works and artist profiles within the gallery's Aboriginal and Torres Strait Islander collection.",
+      "added": "2026-11-19"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Art UK",
+      "creator": "Art UK",
+      "url": "https://artuk.org/",
+      "why": "Discover artworks held across the United Kingdom's public collections, including places beyond major museums.",
+      "added": "2026-11-19"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Art21 Film Library",
+      "creator": "Art21",
+      "url": "https://art21.org/watch/library/",
+      "why": "Watch contemporary artists explain their ideas, materials, working processes, and lives.",
+      "added": "2026-11-19"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "82nd and Fifth",
+      "creator": "Metropolitan Museum of Art",
+      "year": 2013,
+      "url": "https://www.metmuseum.org/en/perspectives/series/82nd-and-fifth",
+      "why": "Curators share how individual artworks changed the way they see the world.",
+      "added": "2026-11-19"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "MoMA: Watch",
+      "creator": "Museum of Modern Art",
+      "url": "https://www.moma.org/magazine/tags/124",
+      "why": "Explore art through museum videos, animation, film clips, and conversations.",
+      "added": "2026-11-19"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "TateShots",
+      "creator": "Tate",
+      "url": "https://www.youtube.com/playlist?list=PL5uUen04IQNkFECI0L3r-7zGY9RBgIKw8",
+      "why": "Short films bring you into artists' studios, exhibitions, and ways of thinking.",
+      "added": "2026-11-18"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "National Gallery Videos",
+      "creator": "National Gallery, London",
+      "url": "https://www.youtube.com/@nationalgallery/videos",
+      "why": "Hear experts unpack paintings and go behind the scenes of conservation and museum work.",
+      "added": "2026-11-18"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Artist Dialogues",
+      "creator": "Getty Conservation Institute",
+      "url": "https://www.getty.edu/projects/art-in-la/artist-dialogues-video-series/",
+      "why": "Artists discuss their materials, working methods, and what preserving their work should mean.",
+      "added": "2026-11-18"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Archives of American Art",
+      "creator": "Smithsonian Archives of American Art",
+      "url": "https://www.aaa.si.edu/collections",
+      "why": "Research the lives and networks behind American art through primary-source collections.",
+      "added": "2026-11-18"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Vincent van Gogh: The Letters",
+      "creator": "Vincent van Gogh; Van Gogh Museum and Huygens Institute",
+      "url": "https://www.vangoghletters.org/",
+      "why": "Read an artist thinking aloud about pictures, books, relationships, money, and the work of painting.",
+      "added": "2026-11-18"
+    },
+    {
+      "section": "reading",
+      "type": "collection",
+      "title": "Europeana Art",
+      "creator": "Europeana",
+      "url": "https://www.europeana.eu/en/themes/art",
+      "why": "Connect artworks and art-history stories drawn from many European cultural institutions.",
+      "added": "2026-11-18"
+    },
+    {
+      "section": "reading",
+      "type": "guide",
+      "title": "Understanding Museums",
+      "creator": "Smarthistory",
+      "url": "https://smarthistory.org/curated-guide/understanding-museums/",
+      "why": "Ask how museums shape meaning, build collections, and confront questions of ownership and restitution.",
+      "added": "2026-11-17"
+    }
+  ]
+}

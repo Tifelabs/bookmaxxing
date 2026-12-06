@@ -1,0 +1,1093 @@
+{
+  "title": "Medicine and Health",
+  "see": [
+    "biology",
+    "chemistry"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Emperor of All Maladies",
+      "creator": "Siddhartha Mukherjee",
+      "year": 2010,
+      "url": "https://en.wikipedia.org/wiki/The_Emperor_of_All_Maladies",
+      "why": "A biography of cancer.",
+      "added": "2026-10-29"
+    },
+    {
+      "section": "reading",
+      "type": "article",
+      "title": "The Checklist",
+      "creator": "Atul Gawande",
+      "year": 2007,
+      "url": "https://www.newyorker.com/magazine/2007/12/10/the-checklist",
+      "why": "How a simple list saved lives in intensive care.",
+      "added": "2026-10-29"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Why Most Published Research Findings Are False",
+      "creator": "John Ioannidis",
+      "year": 2005,
+      "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124",
+      "why": "A starting point for the replication crisis.",
+      "added": "2026-10-29"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Immortal Life of Henrietta Lacks",
+      "creator": "Rebecca Skloot",
+      "year": 2010,
+      "url": "https://en.wikipedia.org/wiki/The_Immortal_Life_of_Henrietta_Lacks",
+      "why": "The woman whose cells changed medicine, and the ethics around them.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Being Mortal",
+      "creator": "Atul Gawande",
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/Being_Mortal",
+      "why": "What medicine should do when it cannot cure.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Complications",
+      "creator": "Atul Gawande",
+      "year": 2002,
+      "url": "https://en.wikipedia.org/wiki/Complications:_A_Surgeon%27s_Notes_on_an_Imperfect_Science",
+      "why": "A surgeon on how medicine really works and fails.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Better",
+      "creator": "Atul Gawande",
+      "year": 2007,
+      "url": "https://en.wikipedia.org/wiki/Better:_A_Surgeon%27s_Notes_on_Performance",
+      "why": "How doctors can improve.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "When Breath Becomes Air",
+      "creator": "Paul Kalanithi",
+      "year": 2016,
+      "url": "https://en.wikipedia.org/wiki/When_Breath_Becomes_Air",
+      "why": "A neurosurgeon faces his own terminal illness.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "How Doctors Think",
+      "creator": "Jerome Groopman",
+      "year": 2007,
+      "url": "https://en.wikipedia.org/wiki/How_Doctors_Think",
+      "why": "Why clinicians make diagnostic errors.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Bad Pharma",
+      "creator": "Ben Goldacre",
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/Bad_Pharma",
+      "why": "How drug trials are distorted.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Bad Science",
+      "creator": "Ben Goldacre",
+      "year": 2008,
+      "url": "https://en.wikipedia.org/wiki/Bad_Science_(book)",
+      "why": "How to read health claims critically.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Body",
+      "creator": "Bill Bryson",
+      "year": 2019,
+      "url": "https://en.wikipedia.org/wiki/The_Body:_A_Guide_for_Occupants",
+      "why": "A tour of how the human body works.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Gulp",
+      "creator": "Mary Roach",
+      "year": 2013,
+      "url": "https://en.wikipedia.org/wiki/Gulp:_Adventures_on_the_Alimentary_Canal",
+      "why": "The digestive system, with humor.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Stiff",
+      "creator": "Mary Roach",
+      "year": 2003,
+      "url": "https://en.wikipedia.org/wiki/Stiff:_The_Curious_Lives_of_Human_Cadavers",
+      "why": "What happens to the body after death, and what it teaches medicine.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Spillover",
+      "creator": "David Quammen",
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/Spillover:_Animal_Infections_and_the_Next_Human_Pandemic",
+      "why": "How animal diseases cross into humans.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Great Influenza",
+      "creator": "John M. Barry",
+      "year": 2004,
+      "url": "https://en.wikipedia.org/wiki/The_Great_Influenza:_The_Story_of_the_Deadliest_Pandemic_in_History",
+      "why": "The 1918 pandemic and the birth of modern medicine.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Ghost Map",
+      "creator": "Steven Johnson",
+      "year": 2006,
+      "url": "https://en.wikipedia.org/wiki/The_Ghost_Map",
+      "why": "John Snow and the cholera outbreak that created epidemiology.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Plague",
+      "creator": "Albert Camus",
+      "year": 1947,
+      "url": "https://en.wikipedia.org/wiki/The_Plague",
+      "why": "A novel of a city under quarantine.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Gray’s Anatomy",
+      "creator": "Henry Gray",
+      "year": 1858,
+      "url": "https://en.wikipedia.org/wiki/Gray%27s_Anatomy",
+      "why": "The classic anatomy textbook.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "De humani corporis fabrica",
+      "creator": "Andreas Vesalius",
+      "year": 1543,
+      "url": "https://en.wikipedia.org/wiki/De_humani_corporis_fabrica",
+      "why": "The book that founded modern anatomy.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "De Motu Cordis",
+      "creator": "William Harvey",
+      "year": 1628,
+      "url": "https://en.wikipedia.org/wiki/De_Motu_Cordis",
+      "why": "The circulation of the blood, demonstrated.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Hippocratic Corpus",
+      "creator": "Hippocrates and others",
+      "year": -400,
+      "url": "https://en.wikipedia.org/wiki/Hippocratic_Corpus",
+      "why": "The foundational texts of Western medicine.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Canon of Medicine",
+      "creator": "Avicenna",
+      "year": 1025,
+      "url": "https://en.wikipedia.org/wiki/The_Canon_of_Medicine",
+      "why": "The standard medical text for six centuries.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "An Introduction to the Study of Experimental Medicine",
+      "creator": "Claude Bernard",
+      "year": 1865,
+      "url": "https://en.wikipedia.org/wiki/An_Introduction_to_the_Study_of_Experimental_Medicine",
+      "why": "The case for experiment in medicine.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Notes on Nursing",
+      "creator": "Florence Nightingale",
+      "year": 1859,
+      "url": "https://en.wikipedia.org/wiki/Notes_on_Nursing",
+      "why": "The founding text of modern nursing.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Anatomy and Physiology 2e",
+      "creator": "OpenStax",
+      "year": 2022,
+      "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "why": "A free college anatomy and physiology textbook.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "article",
+      "title": "Overkill",
+      "creator": "Atul Gawande",
+      "year": 2015,
+      "url": "https://www.newyorker.com/magazine/2015/05/04/overkill-atul-gawande",
+      "why": "How too much medical care harms patients.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "article",
+      "title": "The Cost Conundrum",
+      "creator": "Atul Gawande",
+      "year": 2009,
+      "url": "https://www.newyorker.com/magazine/2009/06/01/the-cost-conundrum",
+      "why": "Why medical costs differ so much between places.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "article",
+      "title": "Slow Ideas",
+      "creator": "Atul Gawande",
+      "year": 2013,
+      "url": "https://www.newyorker.com/magazine/2013/07/29/slow-ideas",
+      "why": "Why some medical advances spread slowly.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "article",
+      "title": "Letting Go",
+      "creator": "Atul Gawande",
+      "year": 2010,
+      "url": "https://www.newyorker.com/magazine/2010/08/02/letting-go-2",
+      "why": "What should medicine do when it can’t save you?",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Science-Based Medicine",
+      "creator": "Novella and others",
+      "url": "https://sciencebasedmedicine.org/",
+      "why": "Clinicians examine medical claims against the evidence.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The New England Journal of Medicine",
+      "creator": "NEJM Group",
+      "url": "https://www.nejm.org/",
+      "why": "A leading medical journal.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Lancet",
+      "creator": "Elsevier",
+      "url": "https://www.thelancet.com/",
+      "why": "A leading general medical journal.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "JAMA Network",
+      "creator": "American Medical Association",
+      "url": "https://jamanetwork.com/",
+      "why": "Research from the JAMA family of journals.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The BMJ",
+      "creator": "BMJ Group",
+      "url": "https://www.bmj.com/",
+      "why": "A leading general medical journal.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "PLOS Medicine",
+      "creator": "PLOS",
+      "url": "https://journals.plos.org/plosmedicine/",
+      "why": "An open-access medical journal.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "medRxiv",
+      "creator": "Cold Spring Harbor and Yale",
+      "url": "https://www.medrxiv.org/",
+      "why": "Medical preprints before peer review.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "PubMed",
+      "creator": "National Library of Medicine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "why": "Search the biomedical literature.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Cochrane Library",
+      "creator": "Cochrane",
+      "url": "https://www.cochranelibrary.com/",
+      "why": "Systematic reviews of the evidence for health care.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "World Health Organization",
+      "creator": "WHO",
+      "url": "https://www.who.int/",
+      "why": "Global health data, guidance, and news.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Centers for Disease Control and Prevention",
+      "creator": "CDC",
+      "url": "https://www.cdc.gov/",
+      "why": "Public health guidance and data from the U.S.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "National Institutes of Health",
+      "creator": "NIH",
+      "url": "https://www.nih.gov/",
+      "why": "The U.S. agency for biomedical research.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "MedlinePlus",
+      "creator": "National Library of Medicine",
+      "url": "https://medlineplus.gov/",
+      "why": "Plain-language health information.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Mayo Clinic",
+      "creator": "Mayo Clinic",
+      "url": "https://www.mayoclinic.org/",
+      "why": "Patient-friendly guides to conditions and treatments.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "NHS Health A to Z",
+      "creator": "NHS",
+      "url": "https://www.nhs.uk/",
+      "why": "Clear health information from the UK health service.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Our World in Data: Health",
+      "creator": "Our World in Data",
+      "url": "https://ourworldindata.org/health-meta",
+      "why": "Long-run data on health and disease.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Global Burden of Disease",
+      "creator": "IHME",
+      "url": "https://www.healthdata.org/research-analysis/gbd",
+      "why": "Estimates of the health loss from hundreds of causes.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "StatPearls",
+      "creator": "StatPearls",
+      "url": "https://www.statpearls.com/",
+      "why": "Free peer-reviewed clinical articles.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Radiopaedia",
+      "creator": "Radiopaedia",
+      "url": "https://radiopaedia.org/",
+      "why": "A large free reference of radiology cases.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "ClinicalTrials.gov",
+      "creator": "National Library of Medicine",
+      "url": "https://clinicaltrials.gov/",
+      "why": "The registry of clinical studies worldwide.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Retraction Watch",
+      "creator": "Center for Scientific Integrity",
+      "url": "https://retractionwatch.com/",
+      "why": "Tracking retracted papers and scientific misconduct.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "STAT",
+      "creator": "STAT",
+      "url": "https://www.statnews.com/",
+      "why": "Reporting on health, medicine, and life sciences.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "KFF Health News",
+      "creator": "KFF",
+      "url": "https://kffhealthnews.org/",
+      "why": "Journalism on health policy and the health system.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Examine",
+      "creator": "Examine",
+      "url": "https://examine.com/",
+      "why": "Evidence summaries on supplements and nutrition.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Harvard Health Publishing",
+      "creator": "Harvard Medical School",
+      "url": "https://www.health.harvard.edu/",
+      "why": "Health articles from Harvard Medical School.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "History of Medicine Division",
+      "creator": "National Library of Medicine",
+      "url": "https://www.nlm.nih.gov/hmd/",
+      "why": "Collections on the history of medicine.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Wellcome Collection",
+      "creator": "Wellcome Trust",
+      "url": "https://wellcomecollection.org/",
+      "why": "Medical history, art, and a huge free digital library.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Timeline of medicine and medical technology",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Timeline_of_medicine_and_medical_technology",
+      "why": "A chronological map of the field.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The 1854 Broad Street cholera outbreak",
+      "creator": "John Snow",
+      "year": 1854,
+      "url": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak",
+      "why": "The map that founded epidemiology.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Ignaz Semmelweis and handwashing",
+      "creator": "Ignaz Semmelweis",
+      "year": 1847,
+      "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis",
+      "why": "Hand disinfection cut deaths in maternity wards, and was ignored.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Smallpox vaccination",
+      "creator": "Edward Jenner",
+      "year": 1796,
+      "url": "https://en.wikipedia.org/wiki/Edward_Jenner",
+      "why": "The first vaccine.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Germ theory of disease",
+      "creator": "Pasteur and Koch",
+      "year": 1860,
+      "url": "https://en.wikipedia.org/wiki/Germ_theory_of_disease",
+      "why": "Microbes cause infectious disease.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Antiseptic surgery",
+      "creator": "Joseph Lister",
+      "year": 1867,
+      "url": "https://en.wikipedia.org/wiki/Joseph_Lister",
+      "why": "Disinfection made surgery survivable.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Koch’s postulates",
+      "creator": "Robert Koch",
+      "year": 1884,
+      "url": "https://en.wikipedia.org/wiki/Koch%27s_postulates",
+      "why": "Linking a germ to a disease.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Penicillin",
+      "creator": "Alexander Fleming",
+      "year": 1928,
+      "url": "https://en.wikipedia.org/wiki/Penicillin",
+      "why": "The first widely used antibiotic.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The discovery of insulin",
+      "creator": "Banting and Best",
+      "year": 1921,
+      "url": "https://en.wikipedia.org/wiki/Insulin",
+      "why": "From a fatal diagnosis to a manageable condition.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The polio vaccine",
+      "creator": "Jonas Salk",
+      "year": 1955,
+      "url": "https://en.wikipedia.org/wiki/Polio_vaccine",
+      "why": "A vaccine that nearly ended polio.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Smallpox eradication",
+      "creator": "WHO",
+      "year": 1980,
+      "url": "https://en.wikipedia.org/wiki/Smallpox",
+      "why": "The only human disease eradicated.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Framingham Heart Study",
+      "creator": "Framingham researchers",
+      "year": 1948,
+      "url": "https://en.wikipedia.org/wiki/Framingham_Heart_Study",
+      "why": "The study that identified heart disease risk factors.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Smoking and lung cancer",
+      "creator": "Doll and Hill",
+      "year": 1950,
+      "url": "https://en.wikipedia.org/wiki/Richard_Doll",
+      "why": "The case that smoking causes lung cancer.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Nuremberg Code",
+      "creator": "Nuremberg Tribunal",
+      "year": 1947,
+      "url": "https://en.wikipedia.org/wiki/Nuremberg_Code",
+      "why": "The first principles of research ethics.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "report",
+      "title": "The Belmont Report",
+      "creator": "National Commission",
+      "year": 1979,
+      "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html",
+      "why": "Ethical principles for research on people.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Declaration of Helsinki",
+      "creator": "World Medical Association",
+      "year": 1964,
+      "url": "https://en.wikipedia.org/wiki/Declaration_of_Helsinki",
+      "why": "A statement of ethics for medical research.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Tuskegee Syphilis Study",
+      "creator": "U.S. Public Health Service",
+      "year": 1932,
+      "url": "https://en.wikipedia.org/wiki/Tuskegee_Syphilis_Study",
+      "why": "A landmark case of unethical research.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The randomized controlled trial",
+      "creator": "Austin Bradford Hill",
+      "year": 1948,
+      "url": "https://en.wikipedia.org/wiki/Randomized_controlled_trial",
+      "why": "The gold standard for testing treatments.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Evidence-based medicine",
+      "creator": "David Sackett",
+      "year": 1992,
+      "url": "https://en.wikipedia.org/wiki/Evidence-based_medicine",
+      "why": "Decisions based on the best available research.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Cochrane",
+      "creator": "Archie Cochrane",
+      "year": 1993,
+      "url": "https://en.wikipedia.org/wiki/Cochrane_(organisation)",
+      "why": "Systematic reviews to inform health care.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Thalidomide",
+      "year": 1957,
+      "url": "https://en.wikipedia.org/wiki/Thalidomide",
+      "why": "A drug disaster that reshaped drug regulation.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "HeLa cells",
+      "creator": "George Gey",
+      "year": 1951,
+      "url": "https://en.wikipedia.org/wiki/HeLa",
+      "why": "The first human cell line, taken without consent.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Lancet MMR autism fraud",
+      "creator": "Andrew Wakefield",
+      "year": 1998,
+      "url": "https://en.wikipedia.org/wiki/Lancet_MMR_autism_fraud",
+      "why": "A fraudulent paper that damaged public trust in vaccines.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "HIV/AIDS",
+      "creator": "Barré-Sinoussi and Montagnier",
+      "year": 1983,
+      "url": "https://en.wikipedia.org/wiki/HIV/AIDS",
+      "why": "The discovery of the virus and the fight against it.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Statins",
+      "creator": "Akira Endo",
+      "year": 1976,
+      "url": "https://en.wikipedia.org/wiki/Statin",
+      "why": "Drugs that lower cholesterol and heart disease.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Antimicrobial resistance",
+      "year": 1945,
+      "url": "https://en.wikipedia.org/wiki/Antimicrobial_resistance",
+      "why": "Why antibiotics are losing their power.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "mRNA vaccines",
+      "creator": "Karikó and Weissman",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/MRNA_vaccine",
+      "why": "The technology behind the rapid COVID-19 vaccines.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Katalin Karikó",
+      "creator": "Katalin Karikó",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/Katalin_Karik%C3%B3",
+      "why": "The scientist behind modified mRNA.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The COVID-19 pandemic",
+      "year": 2020,
+      "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+      "why": "A global health event with lessons for medicine and policy.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The 1918 influenza pandemic",
+      "year": 1918,
+      "url": "https://en.wikipedia.org/wiki/Spanish_flu",
+      "why": "The deadliest flu pandemic in history.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Black Death",
+      "year": 1347,
+      "url": "https://en.wikipedia.org/wiki/Black_Death",
+      "why": "The plague that reshaped Europe.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Poliomyelitis eradication",
+      "creator": "WHO",
+      "year": 1988,
+      "url": "https://en.wikipedia.org/wiki/Poliomyelitis_eradication",
+      "why": "The global campaign to end polio.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Malaria",
+      "year": 1897,
+      "url": "https://en.wikipedia.org/wiki/Malaria",
+      "why": "The parasite, the mosquito, and the long fight.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Tuberculosis",
+      "year": 1882,
+      "url": "https://en.wikipedia.org/wiki/Tuberculosis",
+      "why": "An ancient disease that is still a leading killer.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Anesthesia",
+      "creator": "William Morton",
+      "year": 1846,
+      "url": "https://en.wikipedia.org/wiki/Anesthesia",
+      "why": "Painless surgery changed what medicine could do.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "X-rays",
+      "creator": "Wilhelm Röntgen",
+      "year": 1895,
+      "url": "https://en.wikipedia.org/wiki/X-ray",
+      "why": "Seeing inside the living body.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Magnetic resonance imaging",
+      "creator": "Lauterbur and Mansfield",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/Magnetic_resonance_imaging",
+      "why": "Detailed images without radiation.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The CT scan",
+      "creator": "Hounsfield and Cormack",
+      "year": 1971,
+      "url": "https://en.wikipedia.org/wiki/CT_scan",
+      "why": "Cross-sectional imaging of the body.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Clinical trials",
+      "year": 1747,
+      "url": "https://en.wikipedia.org/wiki/Clinical_trial",
+      "why": "How we test whether a treatment works.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The placebo effect",
+      "year": 1955,
+      "url": "https://en.wikipedia.org/wiki/Placebo",
+      "why": "Why belief changes outcomes, and how trials control for it.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Hippocratic Oath",
+      "creator": "Hippocrates",
+      "year": -400,
+      "url": "https://en.wikipedia.org/wiki/Hippocratic_Oath",
+      "why": "The ancestor of medical ethics codes.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Florence Nightingale",
+      "creator": "Florence Nightingale",
+      "year": 1859,
+      "url": "https://en.wikipedia.org/wiki/Florence_Nightingale",
+      "why": "Statistics and sanitation in nursing.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Declaration of Alma-Ata",
+      "creator": "WHO",
+      "year": 1978,
+      "url": "https://en.wikipedia.org/wiki/Declaration_of_Alma-Ata",
+      "why": "A call for primary health care for all.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Social determinants of health",
+      "year": 1980,
+      "url": "https://en.wikipedia.org/wiki/Social_determinants_of_health",
+      "why": "How living conditions shape health.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Whitehall Studies",
+      "creator": "Michael Marmot",
+      "year": 1967,
+      "url": "https://en.wikipedia.org/wiki/Whitehall_Studies",
+      "why": "Social status and health among British civil servants.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Health and Medicine",
+      "creator": "Khan Academy",
+      "url": "https://www.khanacademy.org/science/health-and-medicine",
+      "why": "Free lessons on the body and its diseases.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Osmosis",
+      "creator": "Osmosis",
+      "url": "https://www.youtube.com/@osmosis",
+      "why": "Short visual medical lessons.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Armando Hasudungan",
+      "creator": "Armando Hasudungan",
+      "url": "https://www.youtube.com/@armandohasudungan",
+      "why": "Hand-drawn explanations of physiology and disease.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Medical Neuroscience",
+      "creator": "Duke University",
+      "url": "https://www.coursera.org/learn/medical-neuroscience",
+      "why": "A full medical-school neuroscience course.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Epidemiology: The Basic Science of Public Health",
+      "creator": "UNC",
+      "url": "https://www.coursera.org/learn/epidemiology",
+      "why": "An introduction to how diseases are studied.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Contagion",
+      "creator": "Steven Soderbergh",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Contagion_(2011_film)",
+      "why": "A fictional pandemic with realistic science.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "And the Band Played On",
+      "creator": "Roger Spottiswoode",
+      "year": 1993,
+      "url": "https://en.wikipedia.org/wiki/And_the_Band_Played_On_(film)",
+      "why": "The early years of the AIDS epidemic.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "How to Survive a Plague",
+      "creator": "David France",
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/How_to_Survive_a_Plague",
+      "why": "Activists who changed AIDS research and treatment.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "This Podcast Will Kill You",
+      "creator": "Erin Welsh and Erin Allmann Updyke",
+      "url": "https://thispodcastwillkillyou.com/",
+      "why": "The science and history of diseases.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "The Curbsiders",
+      "creator": "Curbsiders",
+      "url": "https://thecurbsiders.com/",
+      "why": "Internal medicine experts discuss clinical practice.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Sawbones",
+      "creator": "Justin and Sydnee McElroy",
+      "url": "https://www.sawbonespodcast.com/",
+      "why": "A marital tour of misguided medicine.",
+      "added": "2026-12-05"
+    }
+  ]
+}

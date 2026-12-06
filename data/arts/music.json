@@ -1,0 +1,37 @@
+{
+  "title": "Music",
+  "see": [
+    "art",
+    "neuroscience"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "This Is Your Brain on Music",
+      "creator": "Daniel Levitin",
+      "year": 2006,
+      "url": "https://en.wikipedia.org/wiki/This_Is_Your_Brain_on_Music",
+      "why": "What happens in the brain when you listen.",
+      "added": "2026-11-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "IMSLP Petrucci Music Library",
+      "url": "https://imslp.org/",
+      "why": "Free public-domain sheet music.",
+      "added": "2026-11-09"
+    },
+    {
+      "section": "watch",
+      "type": "lecture",
+      "title": "Young People's Concerts",
+      "creator": "Leonard Bernstein",
+      "year": 1958,
+      "url": "https://en.wikipedia.org/wiki/Young_People%27s_Concerts",
+      "why": "A great conductor explains music to children, and adults.",
+      "added": "2026-11-09"
+    }
+  ]
+}

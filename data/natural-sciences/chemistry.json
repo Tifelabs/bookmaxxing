@@ -1,0 +1,1074 @@
+{
+  "title": "Chemistry",
+  "see": [
+    "physics",
+    "biology",
+    "medicine"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Periodic Table",
+      "creator": "Primo Levi",
+      "year": 1975,
+      "url": "https://en.wikipedia.org/wiki/The_Periodic_Table_(short_story_collection)",
+      "why": "A chemist and Holocaust survivor writes one story per element.",
+      "added": "2026-10-31"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Nature of the Chemical Bond",
+      "creator": "Linus Pauling",
+      "year": 1939,
+      "url": "https://en.wikipedia.org/wiki/The_Nature_of_the_Chemical_Bond",
+      "why": "The book that explained why atoms stick together.",
+      "added": "2026-10-31"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "In the Pipeline",
+      "creator": "Derek Lowe",
+      "url": "https://www.science.org/blogs/pipeline",
+      "why": "Drug discovery from the lab bench, with dry humor.",
+      "added": "2026-10-31"
+    },
+    {
+      "section": "watch",
+      "type": "video",
+      "title": "Periodic Videos",
+      "creator": "University of Nottingham",
+      "url": "https://www.periodicvideos.com/",
+      "why": "A short video on every element in the table.",
+      "added": "2026-10-31"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Disappearing Spoon",
+      "creator": "Sam Kean",
+      "year": 2010,
+      "url": "https://en.wikipedia.org/wiki/The_Disappearing_Spoon",
+      "why": "The history and gossip of the periodic table.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Uncle Tungsten",
+      "creator": "Oliver Sacks",
+      "year": 2001,
+      "url": "https://en.wikipedia.org/wiki/Uncle_Tungsten",
+      "why": "A neurologist’s childhood love of chemistry.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Napoleon’s Buttons",
+      "creator": "Le Couteur and Burreson",
+      "year": 2003,
+      "url": "https://en.wikipedia.org/wiki/Napoleon%27s_Buttons",
+      "why": "Seventeen molecules that changed history.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Poisoner’s Handbook",
+      "creator": "Deborah Blum",
+      "year": 2010,
+      "url": "https://en.wikipedia.org/wiki/The_Poisoner%27s_Handbook",
+      "why": "The rise of forensic chemistry in 1920s New York.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Caesar’s Last Breath",
+      "creator": "Sam Kean",
+      "year": 2017,
+      "url": "https://en.wikipedia.org/wiki/Caesar%27s_Last_Breath",
+      "why": "The story of the air we breathe.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Alchemy of Air",
+      "creator": "Thomas Hager",
+      "year": 2008,
+      "url": "https://en.wikipedia.org/wiki/The_Alchemy_of_Air",
+      "why": "Haber, Bosch, and the invention that feeds the world.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Ignition!",
+      "creator": "John D. Clark",
+      "year": 1972,
+      "url": "https://en.wikipedia.org/wiki/Ignition!:_An_Informal_History_of_Liquid_Rocket_Propellants",
+      "why": "A witty chemist’s history of rocket fuels.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Sceptical Chymist",
+      "creator": "Robert Boyle",
+      "year": 1661,
+      "url": "https://en.wikipedia.org/wiki/The_Sceptical_Chymist",
+      "why": "A founding work that separated chemistry from alchemy.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Elements of Chemistry",
+      "creator": "Antoine Lavoisier",
+      "year": 1789,
+      "url": "https://en.wikipedia.org/wiki/Elements_of_Chemistry",
+      "why": "The first modern chemistry textbook.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A New System of Chemical Philosophy",
+      "creator": "John Dalton",
+      "year": 1808,
+      "url": "https://en.wikipedia.org/wiki/A_New_System_of_Chemical_Philosophy",
+      "why": "Dalton’s atomic theory.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Chemical History of a Candle",
+      "creator": "Michael Faraday",
+      "year": 1861,
+      "url": "https://en.wikipedia.org/wiki/The_Chemical_History_of_a_Candle",
+      "why": "Christmas lectures that explain chemistry through a flame.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Molecules at an Exhibition",
+      "creator": "John Emsley",
+      "year": 1998,
+      "url": "https://en.wikipedia.org/wiki/Molecules_at_an_Exhibition",
+      "why": "Portraits of the chemicals in everyday life.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Elements",
+      "creator": "Theodore Gray",
+      "year": 2009,
+      "url": "https://en.wikipedia.org/wiki/The_Elements:_A_Visual_Exploration_of_Every_Known_Atom_in_the_Universe",
+      "why": "A photographic tour of every element.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Stuff Matters",
+      "creator": "Mark Miodownik",
+      "year": 2013,
+      "url": "https://en.wikipedia.org/wiki/Stuff_Matters",
+      "why": "The materials that make up our world.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Mauve",
+      "creator": "Simon Garfield",
+      "year": 2000,
+      "url": "https://en.wikipedia.org/wiki/Mauve:_How_One_Man_Invented_a_Colour_That_Changed_the_World",
+      "why": "The accidental invention of synthetic dyes.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Chemistry 2e",
+      "creator": "OpenStax",
+      "year": 2019,
+      "url": "https://openstax.org/details/books/chemistry-2e",
+      "why": "A free college chemistry textbook.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Chemistry World",
+      "creator": "Royal Society of Chemistry",
+      "url": "https://www.chemistryworld.com/",
+      "why": "News and features from across chemistry.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Chemical & Engineering News",
+      "creator": "American Chemical Society",
+      "url": "https://cen.acs.org/",
+      "why": "The weekly news magazine of the chemical world.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "American Chemical Society",
+      "creator": "ACS",
+      "url": "https://www.acs.org/",
+      "why": "The world’s largest scientific society for chemists.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Royal Society of Chemistry",
+      "creator": "RSC",
+      "url": "https://www.rsc.org/",
+      "why": "The UK’s professional body, with learning resources.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Chemistry Stack Exchange",
+      "creator": "Stack Exchange",
+      "url": "https://chemistry.stackexchange.com/",
+      "why": "Questions and answers from working chemists.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Chemistry LibreTexts",
+      "creator": "LibreTexts",
+      "url": "https://chem.libretexts.org/",
+      "why": "Free open textbooks across chemistry.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "NIST Chemistry WebBook",
+      "creator": "NIST",
+      "url": "https://webbook.nist.gov/chemistry/",
+      "why": "Reference data on thousands of compounds.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "PubChem",
+      "creator": "NIH",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/",
+      "why": "The world’s largest open database of chemical molecules.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "ChemSpider",
+      "creator": "Royal Society of Chemistry",
+      "url": "https://www.chemspider.com/",
+      "why": "A searchable database of chemical structures.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "interactive",
+      "title": "Periodic Table",
+      "creator": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/",
+      "why": "An interactive table with data on each element.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "interactive",
+      "title": "Ptable",
+      "creator": "Michael Dayah",
+      "url": "https://ptable.com/",
+      "why": "A fast, dynamic periodic table.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Chemguide",
+      "creator": "Jim Clark",
+      "url": "https://www.chemguide.co.uk/",
+      "why": "Clear explanations for A-level and undergraduate chemistry.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "tutorial",
+      "title": "Master Organic Chemistry",
+      "creator": "James Ashenhurst",
+      "url": "https://www.masterorganicchemistry.com/",
+      "why": "Organic chemistry explained as a set of reasoned patterns.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "ChemRxiv",
+      "creator": "ACS and partners",
+      "url": "https://chemrxiv.org/",
+      "why": "Chemistry preprints before peer review.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Nature Chemistry",
+      "creator": "Nature",
+      "url": "https://www.nature.com/nchem/",
+      "why": "A leading research journal.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Journal of the American Chemical Society",
+      "creator": "ACS",
+      "url": "https://pubs.acs.org/journal/jacsat",
+      "why": "The flagship chemistry journal.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "ChemistryViews",
+      "creator": "Wiley",
+      "url": "https://www.chemistryviews.org/",
+      "why": "News and features from across chemistry.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Compound Interest",
+      "creator": "Andy Brunning",
+      "url": "https://www.compoundchem.com/",
+      "why": "Graphics that explain the chemistry of everyday life.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "IUPAC Gold Book",
+      "creator": "IUPAC",
+      "url": "https://goldbook.iupac.org/",
+      "why": "The official definitions of chemical terms.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Timeline of chemistry",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Timeline_of_chemistry",
+      "why": "A chronological map of the field.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "The periodic table",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Periodic_table",
+      "why": "A thorough article on the table and its history.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Chemical Basis of Morphogenesis",
+      "creator": "Alan Turing",
+      "year": 1952,
+      "url": "https://en.wikipedia.org/wiki/The_Chemical_Basis_of_Morphogenesis",
+      "why": "How chemicals alone can produce stripes and spots.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "History of the periodic table",
+      "creator": "Mendeleev",
+      "year": 1869,
+      "url": "https://en.wikipedia.org/wiki/History_of_the_periodic_table",
+      "why": "How the elements were put in order.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Lavoisier and the nature of combustion",
+      "creator": "Antoine Lavoisier",
+      "year": 1777,
+      "url": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+      "why": "Oxygen replaces phlogiston.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Atomic theory",
+      "creator": "John Dalton",
+      "year": 1803,
+      "url": "https://en.wikipedia.org/wiki/Atomic_theory",
+      "why": "Matter is made of atoms of definite weights.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Avogadro’s law",
+      "creator": "Amedeo Avogadro",
+      "year": 1811,
+      "url": "https://en.wikipedia.org/wiki/Avogadro%27s_law",
+      "why": "Equal volumes of gases hold equal numbers of molecules.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Wöhler synthesis",
+      "creator": "Friedrich Wöhler",
+      "year": 1828,
+      "url": "https://en.wikipedia.org/wiki/W%C3%B6hler_synthesis",
+      "why": "Urea made from inorganic ingredients.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Kekulé and the structure of benzene",
+      "creator": "August Kekulé",
+      "year": 1865,
+      "url": "https://en.wikipedia.org/wiki/August_Kekul%C3%A9",
+      "why": "The ring structure that organized organic chemistry.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Haber–Bosch process",
+      "creator": "Haber and Bosch",
+      "year": 1909,
+      "url": "https://en.wikipedia.org/wiki/Haber_process",
+      "why": "Making fertilizer from air.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Lewis structures",
+      "creator": "Gilbert N. Lewis",
+      "year": 1916,
+      "url": "https://en.wikipedia.org/wiki/Lewis_structure",
+      "why": "Electron pairs as chemical bonds.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Born–Oppenheimer approximation",
+      "creator": "Born and Oppenheimer",
+      "year": 1927,
+      "url": "https://en.wikipedia.org/wiki/Born%E2%80%93Oppenheimer_approximation",
+      "why": "Separating electron and nuclear motion.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Hückel method",
+      "creator": "Erich Hückel",
+      "year": 1930,
+      "url": "https://en.wikipedia.org/wiki/H%C3%BCckel_method",
+      "why": "A simple quantum model of conjugated molecules.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Woodward–Hoffmann rules",
+      "creator": "Woodward and Hoffmann",
+      "year": 1965,
+      "url": "https://en.wikipedia.org/wiki/Woodward%E2%80%93Hoffmann_rules",
+      "why": "Orbital symmetry predicts reactions.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Marcus theory",
+      "creator": "Rudolph Marcus",
+      "year": 1956,
+      "url": "https://en.wikipedia.org/wiki/Marcus_theory",
+      "why": "How electron transfer reactions work.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Arrhenius equation",
+      "creator": "Svante Arrhenius",
+      "year": 1889,
+      "url": "https://en.wikipedia.org/wiki/Arrhenius_equation",
+      "why": "How reaction rates depend on temperature.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Le Chatelier’s principle",
+      "creator": "Henry Le Chatelier",
+      "year": 1884,
+      "url": "https://en.wikipedia.org/wiki/Le_Chatelier%27s_principle",
+      "why": "How equilibria respond to change.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Gibbs free energy",
+      "creator": "J. Willard Gibbs",
+      "year": 1876,
+      "url": "https://en.wikipedia.org/wiki/Gibbs_free_energy",
+      "why": "Which reactions can proceed on their own.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Fischer–Tropsch process",
+      "creator": "Fischer and Tropsch",
+      "year": 1925,
+      "url": "https://en.wikipedia.org/wiki/Fischer%E2%80%93Tropsch_process",
+      "why": "Making liquid fuels from gas.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Ziegler–Natta catalysis",
+      "creator": "Ziegler and Natta",
+      "year": 1953,
+      "url": "https://en.wikipedia.org/wiki/Ziegler%E2%80%93Natta_catalyst",
+      "why": "The catalyst behind modern plastics.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Olefin metathesis",
+      "creator": "Chauvin, Grubbs, Schrock",
+      "year": 1971,
+      "url": "https://en.wikipedia.org/wiki/Olefin_metathesis",
+      "why": "Swapping the pieces of carbon double bonds.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Suzuki reaction",
+      "creator": "Akira Suzuki",
+      "year": 1979,
+      "url": "https://en.wikipedia.org/wiki/Suzuki_reaction",
+      "why": "A workhorse for building carbon-carbon bonds.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Click chemistry",
+      "creator": "Sharpless, Meldal, Bertozzi",
+      "year": 2001,
+      "url": "https://en.wikipedia.org/wiki/Click_chemistry",
+      "why": "Fast, reliable reactions for building molecules.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Buckminsterfullerene",
+      "creator": "Kroto, Curl, Smalley",
+      "year": 1985,
+      "url": "https://en.wikipedia.org/wiki/Buckminsterfullerene",
+      "why": "The soccer-ball molecule of carbon.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Graphene",
+      "creator": "Geim and Novoselov",
+      "year": 2004,
+      "url": "https://en.wikipedia.org/wiki/Graphene",
+      "why": "A single layer of carbon atoms.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Carbon nanotubes",
+      "creator": "Sumio Iijima",
+      "year": 1991,
+      "url": "https://en.wikipedia.org/wiki/Carbon_nanotube",
+      "why": "Hollow tubes of carbon with remarkable properties.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The lithium-ion battery",
+      "creator": "Goodenough, Whittingham, Yoshino",
+      "year": 1991,
+      "url": "https://en.wikipedia.org/wiki/Lithium-ion_battery",
+      "why": "The chemistry behind portable electronics.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Bakelite",
+      "creator": "Leo Baekeland",
+      "year": 1907,
+      "url": "https://en.wikipedia.org/wiki/Bakelite",
+      "why": "The first fully synthetic plastic.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Nylon",
+      "creator": "Wallace Carothers",
+      "year": 1935,
+      "url": "https://en.wikipedia.org/wiki/Nylon",
+      "why": "The first synthetic fiber.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Dorothy Hodgkin and X-ray structures",
+      "creator": "Dorothy Hodgkin",
+      "year": 1945,
+      "url": "https://en.wikipedia.org/wiki/Dorothy_Hodgkin",
+      "why": "Mapping penicillin, insulin, and vitamin B12.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Ozone depletion",
+      "creator": "Molina and Rowland",
+      "year": 1974,
+      "url": "https://en.wikipedia.org/wiki/Ozone_depletion",
+      "why": "How CFCs were found to destroy the ozone layer.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Femtochemistry",
+      "creator": "Ahmed Zewail",
+      "year": 1987,
+      "url": "https://en.wikipedia.org/wiki/Femtochemistry",
+      "why": "Watching chemical bonds break in real time.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Cryo-electron microscopy",
+      "creator": "Dubochet, Frank, Henderson",
+      "year": 2017,
+      "url": "https://en.wikipedia.org/wiki/Cryogenic_electron_microscopy",
+      "why": "Imaging molecules at near-atomic detail.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Nuclear magnetic resonance",
+      "creator": "Bloch and Purcell",
+      "year": 1946,
+      "url": "https://en.wikipedia.org/wiki/Nuclear_magnetic_resonance",
+      "why": "The technique that reveals molecular structure.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Mass spectrometry",
+      "creator": "J. J. Thomson",
+      "year": 1912,
+      "url": "https://en.wikipedia.org/wiki/Mass_spectrometry",
+      "why": "Weighing molecules to identify them.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "X-ray crystallography",
+      "creator": "Bragg and Bragg",
+      "year": 1913,
+      "url": "https://en.wikipedia.org/wiki/X-ray_crystallography",
+      "why": "Seeing the atoms in a crystal.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Quantum chemistry",
+      "creator": "Heitler and London",
+      "year": 1927,
+      "url": "https://en.wikipedia.org/wiki/Quantum_chemistry",
+      "why": "Applying quantum mechanics to molecules.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Density functional theory",
+      "creator": "Hohenberg and Kohn",
+      "year": 1964,
+      "url": "https://en.wikipedia.org/wiki/Density_functional_theory",
+      "why": "The most widely used method in computational chemistry.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Nobel Prize in Chemistry",
+      "creator": "Nobel Foundation",
+      "year": 1901,
+      "url": "https://en.wikipedia.org/wiki/Nobel_Prize_in_Chemistry",
+      "why": "A century of chemistry’s landmark discoveries.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Chemistry",
+      "creator": "Khan Academy",
+      "url": "https://www.khanacademy.org/science/chemistry",
+      "why": "Free lessons from atoms to thermodynamics.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Principles of Chemical Science (5.111SC)",
+      "creator": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/",
+      "why": "MIT’s introductory chemistry course, free.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Reactions",
+      "creator": "American Chemical Society",
+      "url": "https://www.youtube.com/@ACSReactions",
+      "why": "Short, fun videos on the chemistry of everyday life.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "NileRed",
+      "creator": "Nile",
+      "url": "https://www.youtube.com/@NileRed",
+      "why": "Hands-on chemistry experiments, explained.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Chemistry: A Volatile History",
+      "creator": "BBC",
+      "year": 2010,
+      "url": "https://en.wikipedia.org/wiki/Chemistry:_A_Volatile_History",
+      "why": "A three-part history of the elements.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "lecture",
+      "title": "The Royal Institution Christmas Lectures",
+      "creator": "Royal Institution",
+      "year": 1825,
+      "url": "https://en.wikipedia.org/wiki/Royal_Institution_Christmas_Lectures",
+      "why": "Public science lectures since Faraday.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Chemistry World Podcast",
+      "creator": "Royal Society of Chemistry",
+      "url": "https://www.chemistryworld.com/podcasts",
+      "why": "Weekly news and interviews from chemistry.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Oxygen: The Molecule That Made the World",
+      "creator": "Nick Lane",
+      "year": 2002,
+      "url": "https://en.wikipedia.org/wiki/Oxygen:_The_Molecule_that_Made_the_World",
+      "why": "How oxygen shaped life and death.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Life Ascending",
+      "creator": "Nick Lane",
+      "year": 2009,
+      "url": "https://en.wikipedia.org/wiki/Life_Ascending",
+      "why": "Ten great inventions of evolution, with a chemist’s eye.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Vital Question",
+      "creator": "Nick Lane",
+      "year": 2015,
+      "url": "https://en.wikipedia.org/wiki/The_Vital_Question",
+      "why": "The chemistry behind the origin of complex life.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Periodic Tales",
+      "creator": "Hugh Aldersey-Williams",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Periodic_Tales",
+      "why": "A cultural history of the elements.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Short History of Nearly Everything",
+      "creator": "Bill Bryson",
+      "year": 2003,
+      "url": "https://en.wikipedia.org/wiki/A_Short_History_of_Nearly_Everything",
+      "why": "Chemistry, physics, and geology in one lively story.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "topic",
+      "title": "Marie Curie and radioactivity",
+      "creator": "Marie Curie",
+      "year": 1898,
+      "url": "https://en.wikipedia.org/wiki/Marie_Curie",
+      "why": "Polonium, radium, and a new kind of chemistry.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Molecule of the Week",
+      "creator": "American Chemical Society",
+      "url": "https://www.acs.org/molecule-of-the-week.html",
+      "why": "A short profile of a different molecule every week.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Science History Institute",
+      "creator": "Science History Institute",
+      "url": "https://www.sciencehistory.org/",
+      "why": "The history of chemistry and its industries.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Outline of chemistry",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Outline_of_chemistry",
+      "why": "A guide to the subfields of chemistry.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "List of chemical elements",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_chemical_elements",
+      "why": "Every element with its key properties.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "interactive",
+      "title": "ChemTube3D",
+      "creator": "University of Liverpool",
+      "url": "https://www.chemtube3d.com/",
+      "why": "Interactive 3D animations of molecules and reactions.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Organic Chemistry Portal",
+      "creator": "Organic Chemistry Portal",
+      "url": "https://www.organic-chemistry.org/",
+      "why": "A guide to reactions and syntheses.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Faraday’s laws of electrolysis",
+      "creator": "Michael Faraday",
+      "year": 1834,
+      "url": "https://en.wikipedia.org/wiki/Faraday%27s_laws_of_electrolysis",
+      "why": "How electricity drives chemical change.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Boyle’s law",
+      "creator": "Robert Boyle",
+      "year": 1662,
+      "url": "https://en.wikipedia.org/wiki/Boyle%27s_law",
+      "why": "The relation between gas pressure and volume.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Geiger–Marsden experiment",
+      "creator": "Rutherford, Geiger, Marsden",
+      "year": 1909,
+      "url": "https://en.wikipedia.org/wiki/Geiger%E2%80%93Marsden_experiment",
+      "why": "The gold-foil experiment that revealed the atomic nucleus.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Bohr model",
+      "creator": "Niels Bohr",
+      "year": 1913,
+      "url": "https://en.wikipedia.org/wiki/Bohr_model",
+      "why": "Electrons in quantized orbits.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Michaelis–Menten kinetics",
+      "creator": "Michaelis and Menten",
+      "year": 1913,
+      "url": "https://en.wikipedia.org/wiki/Michaelis%E2%80%93Menten_kinetics",
+      "why": "The basic model of enzyme reactions.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Brønsted–Lowry acid–base theory",
+      "creator": "Brønsted and Lowry",
+      "year": 1923,
+      "url": "https://en.wikipedia.org/wiki/Br%C3%B8nsted%E2%80%93Lowry_acid%E2%80%93base_theory",
+      "why": "Acids as proton donors.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Diels–Alder reaction",
+      "creator": "Diels and Alder",
+      "year": 1928,
+      "url": "https://en.wikipedia.org/wiki/Diels%E2%80%93Alder_reaction",
+      "why": "A key way to build rings of carbon atoms.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Grignard reaction",
+      "creator": "Victor Grignard",
+      "year": 1900,
+      "url": "https://en.wikipedia.org/wiki/Grignard_reaction",
+      "why": "Building carbon-carbon bonds with organometallics.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Wittig reaction",
+      "creator": "Georg Wittig",
+      "year": 1954,
+      "url": "https://en.wikipedia.org/wiki/Wittig_reaction",
+      "why": "Making alkenes from carbonyls.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Catalysis",
+      "creator": "Paul Sabatier",
+      "year": 1897,
+      "url": "https://en.wikipedia.org/wiki/Catalysis",
+      "why": "How catalysts speed reactions without being used up.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Macromolecules",
+      "creator": "Hermann Staudinger",
+      "year": 1920,
+      "url": "https://en.wikipedia.org/wiki/Hermann_Staudinger",
+      "why": "The idea that polymers are long molecular chains.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "The Organic Chemistry Tutor",
+      "creator": "The Organic Chemistry Tutor",
+      "url": "https://www.youtube.com/@TheOrganicChemistryTutor",
+      "why": "Step-by-step walkthroughs of chemistry problems.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Professor Dave Explains",
+      "creator": "Dave Farina",
+      "url": "https://www.youtube.com/@ProfessorDaveExplains",
+      "why": "Short, clear lessons across science.",
+      "added": "2026-12-04"
+    }
+  ]
+}

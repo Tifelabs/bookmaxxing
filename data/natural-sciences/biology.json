@@ -1,0 +1,1045 @@
+{
+  "title": "Biology",
+  "see": [
+    "neuroscience",
+    "medicine",
+    "psychology"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "On the Origin of Species",
+      "creator": "Charles Darwin",
+      "year": 1859,
+      "url": "https://www.gutenberg.org/ebooks/1228",
+      "why": "One long argument for natural selection.",
+      "added": "2026-11-01"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Nothing in Biology Makes Sense Except in the Light of Evolution",
+      "creator": "Theodosius Dobzhansky",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/Theodosius_Dobzhansky",
+      "why": "The case for evolution as biology’s organizing idea.",
+      "added": "2026-11-01"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Molecular Structure of Nucleic Acids",
+      "creator": "Watson and Crick",
+      "year": 1953,
+      "url": "https://www.nature.com/articles/171737a0",
+      "why": "The one-page paper that described the double helix.",
+      "added": "2026-11-01"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "BioInteractive",
+      "creator": "Howard Hughes Medical Institute",
+      "url": "https://www.biointeractive.org/",
+      "why": "Free films, animations, and lessons from working scientists.",
+      "added": "2026-11-01"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Double Helix",
+      "creator": "James Watson",
+      "year": 1968,
+      "url": "https://en.wikipedia.org/wiki/The_Double_Helix",
+      "why": "A frank, controversial account of finding the structure of DNA.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Silent Spring",
+      "creator": "Rachel Carson",
+      "year": 1962,
+      "url": "https://en.wikipedia.org/wiki/Silent_Spring",
+      "why": "The book that launched the environmental movement.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Selfish Gene",
+      "creator": "Richard Dawkins",
+      "year": 1976,
+      "url": "https://en.wikipedia.org/wiki/The_Selfish_Gene",
+      "why": "Evolution seen from the gene’s point of view.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Blind Watchmaker",
+      "creator": "Richard Dawkins",
+      "year": 1986,
+      "url": "https://en.wikipedia.org/wiki/The_Blind_Watchmaker",
+      "why": "How natural selection produces design without a designer.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Ancestor’s Tale",
+      "creator": "Richard Dawkins",
+      "year": 2004,
+      "url": "https://en.wikipedia.org/wiki/The_Ancestor%27s_Tale",
+      "why": "A journey back through evolutionary time.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Why Evolution Is True",
+      "creator": "Jerry Coyne",
+      "year": 2009,
+      "url": "https://en.wikipedia.org/wiki/Why_Evolution_Is_True",
+      "why": "The evidence for evolution, laid out clearly.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Beak of the Finch",
+      "creator": "Jonathan Weiner",
+      "year": 1994,
+      "url": "https://en.wikipedia.org/wiki/The_Beak_of_the_Finch",
+      "why": "Evolution observed in real time on the Galapagos.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Your Inner Fish",
+      "creator": "Neil Shubin",
+      "year": 2008,
+      "url": "https://en.wikipedia.org/wiki/Your_Inner_Fish",
+      "why": "What the human body reveals about our ancestry.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Wonderful Life",
+      "creator": "Stephen Jay Gould",
+      "year": 1989,
+      "url": "https://en.wikipedia.org/wiki/Wonderful_Life_(book)",
+      "why": "The Burgess Shale and the nature of history.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Panda’s Thumb",
+      "creator": "Stephen Jay Gould",
+      "year": 1980,
+      "url": "https://en.wikipedia.org/wiki/The_Panda%27s_Thumb",
+      "why": "Essays on evolution’s oddities.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Gene",
+      "creator": "Siddhartha Mukherjee",
+      "year": 2016,
+      "url": "https://en.wikipedia.org/wiki/The_Gene:_An_Intimate_History",
+      "why": "A history of the gene and its consequences.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "What Is Life?",
+      "creator": "Erwin Schrödinger",
+      "year": 1944,
+      "url": "https://en.wikipedia.org/wiki/What_Is_Life%3F",
+      "why": "A physicist’s questions that inspired a generation of biologists.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Eighth Day of Creation",
+      "creator": "Horace Freeland Judson",
+      "year": 1979,
+      "url": "https://en.wikipedia.org/wiki/The_Eighth_Day_of_Creation",
+      "why": "The history of molecular biology from those who made it.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Life on a Young Planet",
+      "creator": "Andrew Knoll",
+      "year": 2003,
+      "url": "https://en.wikipedia.org/wiki/Life_on_a_Young_Planet",
+      "why": "The first three billion years of life.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Song of the Cell",
+      "creator": "Siddhartha Mukherjee",
+      "year": 2022,
+      "url": "https://en.wikipedia.org/wiki/The_Song_of_the_Cell",
+      "why": "A history of the cell and what it means for medicine.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Lives of a Cell",
+      "creator": "Lewis Thomas",
+      "year": 1974,
+      "url": "https://en.wikipedia.org/wiki/The_Lives_of_a_Cell",
+      "why": "Short essays that make biology feel like wonder.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Hidden Life of Trees",
+      "creator": "Peter Wohlleben",
+      "year": 2015,
+      "url": "https://en.wikipedia.org/wiki/The_Hidden_Life_of_Trees",
+      "why": "What forests communicate and how they cooperate.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Entangled Life",
+      "creator": "Merlin Sheldrake",
+      "year": 2020,
+      "url": "https://en.wikipedia.org/wiki/Entangled_Life",
+      "why": "The hidden world of fungi.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "I Contain Multitudes",
+      "creator": "Ed Yong",
+      "year": 2016,
+      "url": "https://en.wikipedia.org/wiki/I_Contain_Multitudes",
+      "why": "The microbes inside us and what they do.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Voyage of the Beagle",
+      "creator": "Charles Darwin",
+      "year": 1839,
+      "url": "https://en.wikipedia.org/wiki/The_Voyage_of_the_Beagle",
+      "why": "Darwin’s account of the trip that shaped his thinking.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Descent of Man",
+      "creator": "Charles Darwin",
+      "year": 1871,
+      "url": "https://en.wikipedia.org/wiki/The_Descent_of_Man,_and_Selection_in_Relation_to_Sex",
+      "why": "Darwin on human evolution and sexual selection.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Darwin’s Dangerous Idea",
+      "creator": "Daniel Dennett",
+      "year": 1995,
+      "url": "https://en.wikipedia.org/wiki/Darwin%27s_Dangerous_Idea",
+      "why": "The philosophical force of natural selection.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Ants",
+      "creator": "Hölldobler and Wilson",
+      "year": 1990,
+      "url": "https://en.wikipedia.org/wiki/The_Ants",
+      "why": "A Pulitzer-winning study of ant societies.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Sociobiology",
+      "creator": "E. O. Wilson",
+      "year": 1975,
+      "url": "https://en.wikipedia.org/wiki/Sociobiology:_The_New_Synthesis",
+      "why": "The synthesis of animal social behavior and evolution.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "topic",
+      "title": "The Gaia hypothesis",
+      "creator": "James Lovelock",
+      "year": 1972,
+      "url": "https://en.wikipedia.org/wiki/Gaia_hypothesis",
+      "why": "Life and Earth as a self-regulating system.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Biology 2e",
+      "creator": "OpenStax",
+      "year": 2018,
+      "url": "https://openstax.org/details/books/biology-2e",
+      "why": "A free college biology textbook.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "books",
+      "type": "topic",
+      "title": "Experiments on Plant Hybridization",
+      "creator": "Gregor Mendel",
+      "year": 1866,
+      "url": "https://en.wikipedia.org/wiki/Experiments_on_Plant_Hybridization",
+      "why": "The founding experiments of genetics.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Nature",
+      "creator": "Springer Nature",
+      "url": "https://www.nature.com/",
+      "why": "A leading general science journal.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Science",
+      "creator": "AAAS",
+      "url": "https://www.science.org/",
+      "why": "A leading general science journal.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Cell",
+      "creator": "Cell Press",
+      "url": "https://www.cell.com/cell/home",
+      "why": "A leading biology journal.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "PNAS",
+      "creator": "National Academy of Sciences",
+      "url": "https://www.pnas.org/",
+      "why": "Research across the sciences, with many open papers.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "eLife",
+      "creator": "eLife",
+      "url": "https://elifesciences.org/",
+      "why": "Open-access biology and medicine research.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "bioRxiv",
+      "creator": "Cold Spring Harbor",
+      "url": "https://www.biorxiv.org/",
+      "why": "Biology preprints before peer review.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "PLOS Biology",
+      "creator": "PLOS",
+      "url": "https://journals.plos.org/plosbiology/",
+      "why": "An open-access biology journal.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Scitable",
+      "creator": "Nature Education",
+      "url": "https://www.nature.com/scitable/",
+      "why": "Free articles that teach biology concepts.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Tree of Life Web Project",
+      "creator": "Tree of Life",
+      "url": "https://tolweb.org/",
+      "why": "A map of the history of life, by branch.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Encyclopedia of Life",
+      "creator": "EOL",
+      "url": "https://eol.org/",
+      "why": "A page for every species, assembled from many sources.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "NCBI",
+      "creator": "NIH",
+      "url": "https://www.ncbi.nlm.nih.gov/",
+      "why": "The home of GenBank, PubMed, and other biology data.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "UniProt",
+      "creator": "UniProt Consortium",
+      "url": "https://www.uniprot.org/",
+      "why": "The reference database of protein sequences.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "RCSB Protein Data Bank",
+      "creator": "RCSB",
+      "url": "https://www.rcsb.org/",
+      "why": "3D structures of proteins and nucleic acids.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "GenBank",
+      "creator": "NCBI",
+      "url": "https://www.ncbi.nlm.nih.gov/genbank/",
+      "why": "The open archive of DNA sequences.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Ensembl",
+      "creator": "EMBL-EBI",
+      "url": "https://www.ensembl.org/",
+      "why": "Genome browser for vertebrates and more.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "UCSC Genome Browser",
+      "creator": "UC Santa Cruz",
+      "url": "https://genome.ucsc.edu/",
+      "why": "Explore genomes visually.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Human Genome Project",
+      "creator": "NHGRI",
+      "url": "https://www.genome.gov/human-genome-project",
+      "why": "The history and results of sequencing the human genome.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "iNaturalist",
+      "creator": "California Academy of Sciences",
+      "url": "https://www.inaturalist.org/",
+      "why": "Identify and record the species around you.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Biodiversity Heritage Library",
+      "creator": "BHL",
+      "url": "https://www.biodiversitylibrary.org/",
+      "why": "Free historic literature on life on Earth.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Darwin Online",
+      "creator": "John van Wyhe",
+      "url": "http://darwin-online.org.uk/",
+      "why": "Darwin’s published and private works.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Darwin Correspondence Project",
+      "creator": "Cambridge University Library",
+      "url": "https://www.darwinproject.ac.uk/",
+      "why": "Fifteen thousand letters to and from Darwin.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Why Evolution Is True",
+      "creator": "Jerry Coyne",
+      "url": "https://whyevolutionistrue.com/",
+      "why": "A biologist on evolution, science, and its critics.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Quanta Magazine: Biology",
+      "creator": "Simons Foundation",
+      "url": "https://www.quantamagazine.org/biology/",
+      "why": "Careful journalism on frontier biology.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Understanding Evolution",
+      "creator": "UC Berkeley",
+      "url": "https://evolution.berkeley.edu/",
+      "why": "A free guide to evolution for students and teachers.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Biology LibreTexts",
+      "creator": "LibreTexts",
+      "url": "https://bio.libretexts.org/",
+      "why": "Free open textbooks across biology.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Timeline of biology",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Timeline_of_biology",
+      "why": "A chronological map of the field.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Outline of biology",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Outline_of_biology",
+      "why": "A guide to the subfields of biology.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Genetical Evolution of Social Behaviour",
+      "creator": "W. D. Hamilton",
+      "year": 1964,
+      "url": "https://en.wikipedia.org/wiki/Hamilton%27s_rule",
+      "why": "Why animals help their relatives, in one inequality.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "On the Tendency of Species to Form Varieties",
+      "creator": "Darwin and Wallace",
+      "year": 1858,
+      "url": "https://en.wikipedia.org/wiki/On_the_Tendency_of_Species_to_form_Varieties",
+      "why": "The first public presentation of natural selection.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Meselson–Stahl experiment",
+      "creator": "Meselson and Stahl",
+      "year": 1958,
+      "url": "https://en.wikipedia.org/wiki/Meselson%E2%80%93Stahl_experiment",
+      "why": "DNA replicates semi-conservatively.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Hershey–Chase experiment",
+      "creator": "Hershey and Chase",
+      "year": 1952,
+      "url": "https://en.wikipedia.org/wiki/Hershey%E2%80%93Chase_experiment",
+      "why": "DNA is the genetic material.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Avery–MacLeod–McCarty experiment",
+      "creator": "Avery, MacLeod, McCarty",
+      "year": 1944,
+      "url": "https://en.wikipedia.org/wiki/Avery%E2%80%93MacLeod%E2%80%93McCarty_experiment",
+      "why": "The first evidence that DNA carries heredity.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The lac operon",
+      "creator": "Jacob and Monod",
+      "year": 1961,
+      "url": "https://en.wikipedia.org/wiki/Lac_operon",
+      "why": "How genes switch on and off.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The central dogma of molecular biology",
+      "creator": "Francis Crick",
+      "year": 1958,
+      "url": "https://en.wikipedia.org/wiki/Central_dogma_of_molecular_biology",
+      "why": "How information flows from DNA to protein.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Sanger sequencing",
+      "creator": "Frederick Sanger",
+      "year": 1977,
+      "url": "https://en.wikipedia.org/wiki/Sanger_sequencing",
+      "why": "The method that first read DNA.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The polymerase chain reaction",
+      "creator": "Kary Mullis",
+      "year": 1983,
+      "url": "https://en.wikipedia.org/wiki/Polymerase_chain_reaction",
+      "why": "Copying DNA a billion times over.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Programmable Dual-RNA–Guided DNA Endonuclease",
+      "creator": "Jinek et al.",
+      "year": 2012,
+      "url": "https://www.science.org/doi/10.1126/science.1225829",
+      "why": "The paper that made CRISPR a gene-editing tool.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Initial Sequencing and Analysis of the Human Genome",
+      "creator": "International Human Genome Consortium",
+      "year": 2001,
+      "url": "https://www.nature.com/articles/35057062",
+      "why": "The first draft of the human genome.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Dolly the sheep",
+      "creator": "Wilmut et al.",
+      "year": 1996,
+      "url": "https://en.wikipedia.org/wiki/Dolly_(sheep)",
+      "why": "The first mammal cloned from an adult cell.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Miller–Urey experiment",
+      "creator": "Miller and Urey",
+      "year": 1952,
+      "url": "https://en.wikipedia.org/wiki/Miller%E2%80%93Urey_experiment",
+      "why": "Amino acids from simulated early Earth.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The tree of life and three domains",
+      "creator": "Carl Woese",
+      "year": 1977,
+      "url": "https://en.wikipedia.org/wiki/Carl_Woese",
+      "why": "Archaea as a third domain of life.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Endosymbiotic theory",
+      "creator": "Lynn Margulis",
+      "year": 1967,
+      "url": "https://en.wikipedia.org/wiki/Endosymbiotic_theory",
+      "why": "Mitochondria began as free-living bacteria.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Reciprocal altruism",
+      "creator": "Robert Trivers",
+      "year": 1971,
+      "url": "https://en.wikipedia.org/wiki/Reciprocal_altruism",
+      "why": "How cooperation evolves among non-relatives.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Evolutionarily stable strategies",
+      "creator": "Maynard Smith and Price",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/Evolutionarily_stable_strategy",
+      "why": "Game theory applied to animal behavior.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The neutral theory of molecular evolution",
+      "creator": "Motoo Kimura",
+      "year": 1968,
+      "url": "https://en.wikipedia.org/wiki/Neutral_theory_of_molecular_evolution",
+      "why": "Most genetic variation is not driven by selection.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Punctuated equilibrium",
+      "creator": "Eldredge and Gould",
+      "year": 1972,
+      "url": "https://en.wikipedia.org/wiki/Punctuated_equilibrium",
+      "why": "Evolution in bursts rather than steady change.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Spandrels of San Marco and the Panglossian Paradigm",
+      "creator": "Gould and Lewontin",
+      "year": 1979,
+      "url": "https://en.wikipedia.org/wiki/The_Spandrels_of_San_Marco",
+      "why": "A critique of seeing every trait as an adaptation.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The long-term evolution experiment",
+      "creator": "Richard Lenski",
+      "year": 1988,
+      "url": "https://en.wikipedia.org/wiki/Long-term_evolution_experiment",
+      "why": "Tens of thousands of bacterial generations observed.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Hardy–Weinberg principle",
+      "creator": "Hardy and Weinberg",
+      "year": 1908,
+      "url": "https://en.wikipedia.org/wiki/Hardy%E2%80%93Weinberg_principle",
+      "why": "Allele frequencies stay constant without evolutionary forces.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The citric acid cycle",
+      "creator": "Hans Krebs",
+      "year": 1937,
+      "url": "https://en.wikipedia.org/wiki/Citric_acid_cycle",
+      "why": "The central loop of cellular metabolism.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Chemiosmosis",
+      "creator": "Peter Mitchell",
+      "year": 1961,
+      "url": "https://en.wikipedia.org/wiki/Chemiosmosis",
+      "why": "How cells make ATP.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Koch’s postulates",
+      "creator": "Robert Koch",
+      "year": 1884,
+      "url": "https://en.wikipedia.org/wiki/Koch%27s_postulates",
+      "why": "Linking a germ to a disease.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Transposable elements",
+      "creator": "Barbara McClintock",
+      "year": 1950,
+      "url": "https://en.wikipedia.org/wiki/Barbara_McClintock",
+      "why": "Jumping genes in maize.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Photo 51",
+      "creator": "Rosalind Franklin",
+      "year": 1952,
+      "url": "https://en.wikipedia.org/wiki/Photo_51",
+      "why": "The X-ray image that revealed DNA’s helix.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "ENCODE",
+      "creator": "ENCODE Consortium",
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/ENCODE",
+      "why": "A catalogue of the functional elements of the genome.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Epigenetics",
+      "creator": "Conrad Waddington",
+      "year": 1942,
+      "url": "https://en.wikipedia.org/wiki/Epigenetics",
+      "why": "Heritable changes in gene activity without changes in sequence.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The human microbiome",
+      "creator": "Human Microbiome Project",
+      "year": 2007,
+      "url": "https://en.wikipedia.org/wiki/Human_microbiome",
+      "why": "The microbes that live in and on us.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Cambrian explosion",
+      "year": -541,
+      "url": "https://en.wikipedia.org/wiki/Cambrian_explosion",
+      "why": "The rapid appearance of most animal groups.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Tiktaalik",
+      "creator": "Shubin et al.",
+      "year": 2006,
+      "url": "https://en.wikipedia.org/wiki/Tiktaalik",
+      "why": "A fossil bridging fish and land animals.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Lucy",
+      "creator": "Donald Johanson",
+      "year": 1974,
+      "url": "https://en.wikipedia.org/wiki/Lucy_(Australopithecus)",
+      "why": "A 3.2-million-year-old human ancestor.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Neanderthal genome",
+      "creator": "Green et al.",
+      "year": 2010,
+      "url": "https://en.wikipedia.org/wiki/Neanderthal_genome_project",
+      "why": "Neanderthal DNA lives on in many people today.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Biology",
+      "creator": "Khan Academy",
+      "url": "https://www.khanacademy.org/science/biology",
+      "why": "Free lessons from cells to ecosystems.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Fundamentals of Biology (7.01SC)",
+      "creator": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/",
+      "why": "MIT’s introductory biology course, free.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Planet Earth",
+      "creator": "BBC",
+      "year": 2006,
+      "url": "https://en.wikipedia.org/wiki/Planet_Earth_(2006_TV_series)",
+      "why": "A landmark portrait of life on Earth.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Life on Earth",
+      "creator": "David Attenborough",
+      "year": 1979,
+      "url": "https://en.wikipedia.org/wiki/Life_on_Earth_(TV_series)",
+      "why": "The history of life, told by its best narrator.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The Blue Planet",
+      "creator": "BBC",
+      "year": 2001,
+      "url": "https://en.wikipedia.org/wiki/The_Blue_Planet",
+      "why": "The living oceans.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Blue Planet II",
+      "creator": "BBC",
+      "year": 2017,
+      "url": "https://en.wikipedia.org/wiki/Blue_Planet_II",
+      "why": "Ocean life, filmed with new technology.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Our Planet",
+      "creator": "Netflix and WWF",
+      "year": 2019,
+      "url": "https://en.wikipedia.org/wiki/Our_Planet",
+      "why": "The natural world and what threatens it.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The Private Life of Plants",
+      "creator": "David Attenborough",
+      "year": 1995,
+      "url": "https://en.wikipedia.org/wiki/The_Private_Life_of_Plants",
+      "why": "How plants move, compete, and reproduce.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "My Octopus Teacher",
+      "creator": "Ehrlich and Reed",
+      "year": 2020,
+      "url": "https://en.wikipedia.org/wiki/My_Octopus_Teacher",
+      "why": "A year spent with a wild octopus.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Evolution",
+      "creator": "PBS",
+      "year": 2001,
+      "url": "https://en.wikipedia.org/wiki/Evolution_(2001_TV_series)",
+      "why": "A seven-part series on evolution.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "video",
+      "title": "The Inner Life of the Cell",
+      "creator": "Harvard and XVIVO",
+      "year": 2006,
+      "url": "https://en.wikipedia.org/wiki/The_Inner_Life_of_the_Cell",
+      "why": "A famous animation of cellular machinery.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Amoeba Sisters",
+      "creator": "Amoeba Sisters",
+      "url": "https://www.youtube.com/@AmoebaSisters",
+      "why": "Friendly biology lessons.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Journey to the Microcosmos",
+      "creator": "Hank Green",
+      "url": "https://www.youtube.com/@JourneytotheMicrocosmos",
+      "why": "Calm tours of the microscopic world.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Deep Look",
+      "creator": "KQED",
+      "url": "https://www.youtube.com/@KQEDDeepLook",
+      "why": "Short, close-up films of small living things.",
+      "added": "2026-12-04"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "The Brain Scoop",
+      "creator": "Emily Graslie",
+      "url": "https://www.youtube.com/@thebrainscoop",
+      "why": "Natural history museum stories.",
+      "added": "2026-12-04"
+    }
+  ]
+}

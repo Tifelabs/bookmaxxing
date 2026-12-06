@@ -1,0 +1,47 @@
+{
+  "title": "Poetry",
+  "see": [
+    "literature"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Ozymandias",
+      "creator": "Percy Bysshe Shelley",
+      "year": 1818,
+      "url": "https://www.poetryfoundation.org/poems/46565/ozymandias",
+      "why": "Fourteen lines on a ruined statue and the fate of power.",
+      "added": "2026-11-05"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Song of Myself",
+      "creator": "Walt Whitman",
+      "year": 1892,
+      "url": "https://www.poetryfoundation.org/poems/45477/song-of-myself-1892-version",
+      "why": "One self and everyone else at once.",
+      "added": "2026-11-05"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "The Waste Land",
+      "creator": "T. S. Eliot",
+      "year": 1922,
+      "url": "https://en.wikipedia.org/wiki/The_Waste_Land",
+      "why": "The defining poem of modernism.",
+      "added": "2026-11-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Poetry Magazine",
+      "creator": "Poetry Foundation",
+      "url": "https://www.poetryfoundation.org/poetrymagazine",
+      "why": "A century of new poems and essays on them.",
+      "added": "2026-11-04"
+    }
+  ]
+}

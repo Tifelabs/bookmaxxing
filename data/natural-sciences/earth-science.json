@@ -1,0 +1,1030 @@
+{
+  "title": "Earth Science",
+  "see": [
+    "astronomy",
+    "history"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Annals of the Former World",
+      "creator": "John McPhee",
+      "year": 1998,
+      "url": "https://en.wikipedia.org/wiki/Annals_of_the_Former_World",
+      "why": "A journey across North America told through its geology.",
+      "added": "2026-10-31"
+    },
+    {
+      "section": "reading",
+      "type": "article",
+      "title": "The Really Big One",
+      "creator": "Kathryn Schulz",
+      "year": 2015,
+      "url": "https://www.newyorker.com/magazine/2015/07/20/the-really-big-one",
+      "why": "The earthquake that will one day hit the Pacific Northwest.",
+      "added": "2026-10-31"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Extraterrestrial Cause for the Cretaceous-Tertiary Extinction",
+      "creator": "Alvarez et al.",
+      "year": 1980,
+      "url": "https://en.wikipedia.org/wiki/Alvarez_hypothesis",
+      "why": "The case that an asteroid ended the dinosaurs.",
+      "added": "2026-10-31"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Basin and Range",
+      "creator": "John McPhee",
+      "year": 1981,
+      "url": "https://en.wikipedia.org/wiki/Basin_and_Range_(book)",
+      "why": "The first book of Annals: deep time in Nevada.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Rising from the Plains",
+      "creator": "John McPhee",
+      "year": 1986,
+      "url": "https://en.wikipedia.org/wiki/Rising_from_the_Plains",
+      "why": "Geology and a geologist’s family history in Wyoming.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Control of Nature",
+      "creator": "John McPhee",
+      "year": 1989,
+      "url": "https://en.wikipedia.org/wiki/The_Control_of_Nature",
+      "why": "People against lava, floods, and landslides.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Sixth Extinction",
+      "creator": "Elizabeth Kolbert",
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/The_Sixth_Extinction:_An_Unnatural_History",
+      "why": "The case that we are in a mass extinction.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Origin of Continents and Oceans",
+      "creator": "Alfred Wegener",
+      "year": 1915,
+      "url": "https://en.wikipedia.org/wiki/Alfred_Wegener",
+      "why": "The idea of drifting continents, dismissed for fifty years.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Cadillac Desert",
+      "creator": "Marc Reisner",
+      "year": 1986,
+      "url": "https://en.wikipedia.org/wiki/Cadillac_Desert",
+      "why": "The history of water in the American West.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Krakatoa",
+      "creator": "Simon Winchester",
+      "year": 2003,
+      "url": "https://en.wikipedia.org/wiki/Krakatoa:_The_Day_the_World_Exploded",
+      "why": "The 1883 eruption and its global effects.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Map That Changed the World",
+      "creator": "Simon Winchester",
+      "year": 2001,
+      "url": "https://en.wikipedia.org/wiki/The_Map_That_Changed_the_World",
+      "why": "William Smith and the first geological map.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Under a Green Sky",
+      "creator": "Peter Ward",
+      "year": 2007,
+      "url": "https://en.wikipedia.org/wiki/Under_a_Green_Sky",
+      "why": "What past mass extinctions say about our future.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Six Degrees",
+      "creator": "Mark Lynas",
+      "year": 2007,
+      "url": "https://en.wikipedia.org/wiki/Six_Degrees:_Our_Future_on_a_Hotter_Planet",
+      "why": "What each degree of warming would mean.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Uninhabitable Earth",
+      "creator": "David Wallace-Wells",
+      "year": 2019,
+      "url": "https://en.wikipedia.org/wiki/The_Uninhabitable_Earth",
+      "why": "A sobering look at worst-case climate futures.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Merchants of Doubt",
+      "creator": "Oreskes and Conway",
+      "year": 2010,
+      "url": "https://en.wikipedia.org/wiki/Merchants_of_Doubt",
+      "why": "How a few scientists obscured the truth on climate.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Collapse",
+      "creator": "Jared Diamond",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/Collapse:_How_Societies_Choose_to_Fail_or_Succeed",
+      "why": "Why societies fail, with environmental causes.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Sand County Almanac",
+      "creator": "Aldo Leopold",
+      "year": 1949,
+      "url": "https://en.wikipedia.org/wiki/A_Sand_County_Almanac",
+      "why": "The foundational work of the land ethic.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Principles of Geology",
+      "creator": "Charles Lyell",
+      "year": 1830,
+      "url": "https://en.wikipedia.org/wiki/Principles_of_Geology",
+      "why": "The book that made deep time a scientific idea.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Theory of the Earth",
+      "creator": "James Hutton",
+      "year": 1788,
+      "url": "https://en.wikipedia.org/wiki/Theory_of_the_Earth",
+      "why": "The founding statement of deep time.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Sea Around Us",
+      "creator": "Rachel Carson",
+      "year": 1951,
+      "url": "https://en.wikipedia.org/wiki/The_Sea_Around_Us",
+      "why": "A lyrical account of the oceans.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Physical Geology, 2nd Edition",
+      "creator": "Steven Earle",
+      "year": 2019,
+      "url": "https://opentextbc.ca/physicalgeology2ed/",
+      "why": "A free, open introductory geology textbook.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "U.S. Geological Survey",
+      "creator": "USGS",
+      "url": "https://www.usgs.gov/",
+      "why": "Earth science data, maps, and hazard information.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "USGS Earthquake Hazards",
+      "creator": "USGS",
+      "url": "https://earthquake.usgs.gov/",
+      "why": "Live earthquake maps and science.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "NOAA",
+      "creator": "NOAA",
+      "url": "https://www.noaa.gov/",
+      "why": "Weather, ocean, and climate data and research.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "NASA Earth Observatory",
+      "creator": "NASA",
+      "url": "https://earthobservatory.nasa.gov/",
+      "why": "Satellite images and stories about our planet.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "NASA Climate",
+      "creator": "NASA",
+      "url": "https://climate.nasa.gov/",
+      "why": "Evidence, data, and explainers on climate change.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "report",
+      "title": "IPCC Assessment Reports",
+      "creator": "IPCC",
+      "url": "https://www.ipcc.ch/",
+      "why": "The authoritative reviews of climate science.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Climate.gov",
+      "creator": "NOAA",
+      "url": "https://www.climate.gov/",
+      "why": "Climate data, maps, and news for the public.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Berkeley Earth",
+      "creator": "Berkeley Earth",
+      "url": "https://berkeleyearth.org/",
+      "why": "Independent global temperature records.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Carbon Brief",
+      "creator": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/",
+      "why": "Clear coverage of climate science and policy.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "RealClimate",
+      "creator": "Climate scientists",
+      "url": "https://www.realclimate.org/",
+      "why": "Working climate scientists on the science and the debate.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Trends in Atmospheric CO2",
+      "creator": "NOAA",
+      "url": "https://gml.noaa.gov/ccgg/trends/",
+      "why": "The Mauna Loa carbon dioxide record.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Global Volcanism Program",
+      "creator": "Smithsonian",
+      "url": "https://volcano.si.edu/",
+      "why": "Eruption histories for volcanoes worldwide.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "EarthScope",
+      "creator": "EarthScope Consortium",
+      "url": "https://www.earthscope.org/",
+      "why": "Seismic and geodetic data and research.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Geological Society of America",
+      "creator": "GSA",
+      "url": "https://www.geosociety.org/",
+      "why": "The field’s leading U.S. society.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "American Geophysical Union",
+      "creator": "AGU",
+      "url": "https://www.agu.org/",
+      "why": "Earth and space science community and publications.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Eos",
+      "creator": "AGU",
+      "url": "https://eos.org/",
+      "why": "News and features on Earth and space science.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Nature Geoscience",
+      "creator": "Nature",
+      "url": "https://www.nature.com/ngeo/",
+      "why": "A leading Earth science research journal.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "National Weather Service",
+      "creator": "NOAA",
+      "url": "https://www.weather.gov/",
+      "why": "Forecasts and warnings for the U.S.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "tool",
+      "title": "Windy",
+      "creator": "Windy",
+      "url": "https://www.windy.com/",
+      "why": "Live global weather visualization.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "tool",
+      "title": "Earth Nullschool",
+      "creator": "Cameron Beccario",
+      "url": "https://earth.nullschool.net/",
+      "why": "A real-time map of global winds and ocean currents.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "tool",
+      "title": "NASA Worldview",
+      "creator": "NASA",
+      "url": "https://worldview.earthdata.nasa.gov/",
+      "why": "Near-real-time satellite imagery of the whole Earth.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "tool",
+      "title": "Google Earth Engine",
+      "creator": "Google",
+      "url": "https://earthengine.google.com/",
+      "why": "Planetary-scale satellite data and analysis.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Macrostrat",
+      "creator": "University of Wisconsin",
+      "url": "https://macrostrat.org/",
+      "why": "A map of the rock units of North America and beyond.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Mindat",
+      "creator": "Hudson Institute of Mineralogy",
+      "url": "https://www.mindat.org/",
+      "why": "The largest online database of minerals and localities.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "British Geological Survey",
+      "creator": "BGS",
+      "url": "https://www.bgs.ac.uk/",
+      "why": "Geoscience data and research from the UK.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "International Chronostratigraphic Chart",
+      "creator": "ICS",
+      "url": "https://stratigraphy.org/chart",
+      "why": "The official geologic time scale.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Geologic time scale",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Geologic_time_scale",
+      "why": "Eons, eras, and periods of Earth history.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Outline of Earth sciences",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Outline_of_Earth_sciences",
+      "why": "A map of the field and its subfields.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Keeling Curve",
+      "creator": "Charles David Keeling",
+      "year": 1958,
+      "url": "https://en.wikipedia.org/wiki/Keeling_Curve",
+      "why": "The longest direct record of atmospheric carbon dioxide.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Plate tectonics",
+      "creator": "Wilson, Morgan, McKenzie",
+      "year": 1967,
+      "url": "https://en.wikipedia.org/wiki/Plate_tectonics",
+      "why": "The theory that unified Earth science.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Vine–Matthews–Morley hypothesis",
+      "creator": "Vine, Matthews, Morley",
+      "year": 1963,
+      "url": "https://en.wikipedia.org/wiki/Vine%E2%80%93Matthews%E2%80%93Morley_hypothesis",
+      "why": "Magnetic stripes that confirmed seafloor spreading.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Wilson cycle",
+      "creator": "J. Tuzo Wilson",
+      "year": 1966,
+      "url": "https://en.wikipedia.org/wiki/Wilson_cycle",
+      "why": "Oceans open and close over hundreds of millions of years.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Seafloor spreading",
+      "creator": "Harry Hess",
+      "year": 1962,
+      "url": "https://en.wikipedia.org/wiki/Seafloor_spreading",
+      "why": "New crust forms at ocean ridges.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Richter scale",
+      "creator": "Charles Richter",
+      "year": 1935,
+      "url": "https://en.wikipedia.org/wiki/Richter_scale",
+      "why": "The first magnitude scale for earthquakes.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Gutenberg–Richter law",
+      "creator": "Gutenberg and Richter",
+      "year": 1944,
+      "url": "https://en.wikipedia.org/wiki/Gutenberg%E2%80%93Richter_law",
+      "why": "How earthquake frequency relates to magnitude.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Mohorovičić discontinuity",
+      "creator": "Andrija Mohorovičić",
+      "year": 1909,
+      "url": "https://en.wikipedia.org/wiki/Mohorovi%C4%8Di%C4%87_discontinuity",
+      "why": "The boundary between crust and mantle.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Inge Lehmann and the inner core",
+      "creator": "Inge Lehmann",
+      "year": 1936,
+      "url": "https://en.wikipedia.org/wiki/Inge_Lehmann",
+      "why": "The discovery of Earth’s solid inner core.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Siccar Point",
+      "creator": "James Hutton",
+      "year": 1788,
+      "url": "https://en.wikipedia.org/wiki/Siccar_Point",
+      "why": "The unconformity that revealed deep time.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Uniformitarianism",
+      "creator": "Hutton and Lyell",
+      "year": 1830,
+      "url": "https://en.wikipedia.org/wiki/Uniformitarianism",
+      "why": "The present is the key to the past.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Radiometric dating and Earth’s age",
+      "creator": "Arthur Holmes",
+      "year": 1913,
+      "url": "https://en.wikipedia.org/wiki/Arthur_Holmes",
+      "why": "Using radioactivity to date rocks.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Clair Patterson and the age of the Earth",
+      "creator": "Clair Patterson",
+      "year": 1956,
+      "url": "https://en.wikipedia.org/wiki/Clair_Cameron_Patterson",
+      "why": "4.55 billion years, and the dangers of lead.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Milankovitch cycles",
+      "creator": "Milutin Milanković",
+      "year": 1941,
+      "url": "https://en.wikipedia.org/wiki/Milankovitch_cycles",
+      "why": "Orbital changes that pace the ice ages.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Svante Arrhenius and the greenhouse effect",
+      "creator": "Svante Arrhenius",
+      "year": 1896,
+      "url": "https://en.wikipedia.org/wiki/Svante_Arrhenius",
+      "why": "The first calculation of carbon dioxide and warming.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Guy Callendar",
+      "creator": "Guy Stewart Callendar",
+      "year": 1938,
+      "url": "https://en.wikipedia.org/wiki/Guy_Stewart_Callendar",
+      "why": "An early link between fossil fuels and warming.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "James Hansen’s 1988 testimony",
+      "creator": "James Hansen",
+      "year": 1988,
+      "url": "https://en.wikipedia.org/wiki/James_Hansen",
+      "why": "The scientist who brought global warming to Congress.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The hockey stick graph",
+      "creator": "Mann, Bradley, Hughes",
+      "year": 1998,
+      "url": "https://en.wikipedia.org/wiki/Hockey_stick_graph_(global_temperature)",
+      "why": "A reconstruction of temperature over centuries.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Snowball Earth",
+      "creator": "Joseph Kirschvink",
+      "year": 1992,
+      "url": "https://en.wikipedia.org/wiki/Snowball_Earth",
+      "why": "Times when ice may have covered the planet.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Great Oxidation Event",
+      "year": -2400,
+      "url": "https://en.wikipedia.org/wiki/Great_Oxidation_Event",
+      "why": "How life changed the atmosphere.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Permian–Triassic extinction",
+      "year": -252,
+      "url": "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event",
+      "why": "The worst mass extinction in Earth’s history.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Chicxulub crater",
+      "creator": "Hildebrand et al.",
+      "year": 1991,
+      "url": "https://en.wikipedia.org/wiki/Chicxulub_crater",
+      "why": "The impact crater that ended the dinosaur age.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Younger Dryas",
+      "year": -10900,
+      "url": "https://en.wikipedia.org/wiki/Younger_Dryas",
+      "why": "A sudden return to cold as the last ice age ended.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Ice ages",
+      "creator": "Louis Agassiz",
+      "year": 1837,
+      "url": "https://en.wikipedia.org/wiki/Ice_age",
+      "why": "The history of Earth’s glaciations.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Daisyworld",
+      "creator": "Lovelock and Watson",
+      "year": 1983,
+      "url": "https://en.wikipedia.org/wiki/Daisyworld",
+      "why": "A model of life regulating a planet’s temperature.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Thermohaline circulation",
+      "creator": "Wallace Broecker",
+      "year": 1987,
+      "url": "https://en.wikipedia.org/wiki/Thermohaline_circulation",
+      "why": "The ocean conveyor belt.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "El Niño–Southern Oscillation",
+      "creator": "Jacob Bjerknes",
+      "year": 1969,
+      "url": "https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation",
+      "why": "A climate cycle with worldwide effects.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Montreal Protocol",
+      "year": 1987,
+      "url": "https://en.wikipedia.org/wiki/Montreal_Protocol",
+      "why": "The treaty that healed the ozone layer.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Kyoto Protocol",
+      "year": 1997,
+      "url": "https://en.wikipedia.org/wiki/Kyoto_Protocol",
+      "why": "The first global climate treaty with binding targets.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Paris Agreement",
+      "year": 2015,
+      "url": "https://en.wikipedia.org/wiki/Paris_Agreement",
+      "why": "The current global framework on climate.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Planetary boundaries",
+      "creator": "Rockström et al.",
+      "year": 2009,
+      "url": "https://en.wikipedia.org/wiki/Planetary_boundaries",
+      "why": "Limits within which humanity can operate safely.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Anthropocene",
+      "creator": "Crutzen and Stoermer",
+      "year": 2000,
+      "url": "https://en.wikipedia.org/wiki/Anthropocene",
+      "why": "Is this a new geological epoch?",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The 1883 eruption of Krakatoa",
+      "year": 1883,
+      "url": "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa",
+      "why": "A volcanic eruption heard around the world.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The 1815 eruption of Mount Tambora",
+      "year": 1815,
+      "url": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
+      "why": "The eruption behind the year without a summer.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The 79 CE eruption of Vesuvius",
+      "creator": "Pliny the Younger",
+      "year": 79,
+      "url": "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD",
+      "why": "The eruption that buried Pompeii.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The 1755 Lisbon earthquake",
+      "year": 1755,
+      "url": "https://en.wikipedia.org/wiki/1755_Lisbon_earthquake",
+      "why": "A disaster that shook European thought.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The 1906 San Francisco earthquake",
+      "year": 1906,
+      "url": "https://en.wikipedia.org/wiki/1906_San_Francisco_earthquake",
+      "why": "The quake that led to modern seismology.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The 2011 Tōhoku earthquake and tsunami",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/2011_T%C5%8Dhoku_earthquake_and_tsunami",
+      "why": "One of the most powerful quakes ever recorded.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The 2004 Indian Ocean earthquake and tsunami",
+      "year": 2004,
+      "url": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami",
+      "why": "A catastrophe that drove tsunami warning systems.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Cascadia subduction zone",
+      "year": 1700,
+      "url": "https://en.wikipedia.org/wiki/Cascadia_subduction_zone",
+      "why": "The fault behind the Pacific Northwest’s greatest hazard.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Yellowstone Caldera",
+      "year": 1871,
+      "url": "https://en.wikipedia.org/wiki/Yellowstone_Caldera",
+      "why": "One of the world’s largest volcanic systems.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The 1980 eruption of Mount St. Helens",
+      "year": 1980,
+      "url": "https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens",
+      "why": "The most destructive eruption in U.S. history.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Pangaea",
+      "creator": "Alfred Wegener",
+      "year": 1915,
+      "url": "https://en.wikipedia.org/wiki/Pangaea",
+      "why": "The supercontinent that began to break up 200 million years ago.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Deccan Traps",
+      "year": -66,
+      "url": "https://en.wikipedia.org/wiki/Deccan_Traps",
+      "why": "Massive lava flows near the end of the dinosaurs.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Mid-Atlantic Ridge",
+      "creator": "Tharp and Heezen",
+      "year": 1953,
+      "url": "https://en.wikipedia.org/wiki/Mid-Atlantic_Ridge",
+      "why": "Where the Atlantic is slowly widening.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Hadley cell",
+      "creator": "George Hadley",
+      "year": 1735,
+      "url": "https://en.wikipedia.org/wiki/Hadley_cell",
+      "why": "A basic pattern of atmospheric circulation.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Coriolis force",
+      "creator": "Gaspard-Gustave de Coriolis",
+      "year": 1835,
+      "url": "https://en.wikipedia.org/wiki/Coriolis_force",
+      "why": "Why storms rotate as they do.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Gulf Stream",
+      "creator": "Benjamin Franklin",
+      "year": 1770,
+      "url": "https://en.wikipedia.org/wiki/Gulf_Stream",
+      "why": "A warm current that shapes climate across the Atlantic.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Grand Canyon",
+      "year": 1869,
+      "url": "https://en.wikipedia.org/wiki/Grand_Canyon",
+      "why": "A window into two billion years of geology.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Earth: The Power of the Planet",
+      "creator": "Iain Stewart",
+      "year": 2007,
+      "url": "https://en.wikipedia.org/wiki/Earth:_The_Power_of_the_Planet",
+      "why": "A geologist’s tour of the forces that shaped Earth.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "How the Earth Was Made",
+      "creator": "History Channel",
+      "year": 2007,
+      "url": "https://en.wikipedia.org/wiki/How_the_Earth_Was_Made",
+      "why": "Earth’s history, from formation to now.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Frozen Planet",
+      "creator": "BBC",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Frozen_Planet",
+      "why": "The polar regions and their changing ice.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Chasing Ice",
+      "creator": "Jeff Orlowski",
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/Chasing_Ice",
+      "why": "Time-lapse photography of vanishing glaciers.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "An Inconvenient Truth",
+      "creator": "Davis Guggenheim",
+      "year": 2006,
+      "url": "https://en.wikipedia.org/wiki/An_Inconvenient_Truth",
+      "why": "A film that brought climate change to a wide audience.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Introduction to Geology (12.001)",
+      "creator": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/courses/12-001-introduction-to-geology-fall-2013/",
+      "why": "MIT’s introductory geology course, free.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "The Atmosphere, the Ocean, and Environmental Change",
+      "creator": "Ron Smith, Yale",
+      "url": "https://oyc.yale.edu/geology-and-geophysics/gg-140",
+      "why": "A Yale course on climate and the oceans.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Geology Hub",
+      "creator": "Geology Hub",
+      "url": "https://www.youtube.com/@GeologyHub",
+      "why": "Plain explanations of geology and geologic hazards.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "tool",
+      "title": "Climate Time Machine",
+      "creator": "NASA",
+      "url": "https://climate.nasa.gov/interactives/climate-time-machine/",
+      "why": "Interactive views of sea ice, sea level, and carbon over time.",
+      "added": "2026-12-05"
+    }
+  ]
+}

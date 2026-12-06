@@ -1,0 +1,1231 @@
+{
+  "title": "Artificial Intelligence",
+  "see": [
+    "computer-science",
+    "neuroscience",
+    "philosophy"
+  ],
+  "entries": [
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "The Bitter Lesson",
+      "creator": "Rich Sutton",
+      "year": 2019,
+      "url": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html",
+      "why": "General methods that scale beat clever hand-built ones.",
+      "added": "2026-10-25"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Computing Machinery and Intelligence",
+      "creator": "Alan Turing",
+      "year": 1950,
+      "url": "https://academic.oup.com/mind/article/LIX/236/433/986238",
+      "why": "Opens with the question \"Can machines think?\"",
+      "added": "2026-10-25"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Attention Is All You Need",
+      "creator": "Vaswani et al.",
+      "year": 2017,
+      "url": "https://arxiv.org/abs/1706.03762",
+      "why": "Introduced the transformer behind modern language models.",
+      "added": "2026-10-24"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Neural Networks: Zero to Hero",
+      "creator": "Andrej Karpathy",
+      "url": "https://karpathy.ai/zero-to-hero.html",
+      "why": "Build a language model from scratch, step by step.",
+      "added": "2026-10-24"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Artificial Intelligence: A Modern Approach",
+      "creator": "Russell and Norvig",
+      "year": 1995,
+      "url": "https://en.wikipedia.org/wiki/Artificial_Intelligence:_A_Modern_Approach",
+      "why": "The standard textbook for the field.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Superintelligence",
+      "creator": "Nick Bostrom",
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/Superintelligence:_Paths,_Dangers,_Strategies",
+      "why": "The case for taking advanced AI risk seriously.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Human Compatible",
+      "creator": "Stuart Russell",
+      "year": 2019,
+      "url": "https://en.wikipedia.org/wiki/Human_Compatible",
+      "why": "A leading researcher on building AI that stays under human control.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Alignment Problem",
+      "creator": "Brian Christian",
+      "year": 2020,
+      "url": "https://en.wikipedia.org/wiki/The_Alignment_Problem",
+      "why": "The history of getting machines to do what we mean.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Life 3.0",
+      "creator": "Max Tegmark",
+      "year": 2017,
+      "url": "https://en.wikipedia.org/wiki/Life_3.0",
+      "why": "Being human in the age of artificial intelligence.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Deep Learning",
+      "creator": "Goodfellow, Bengio, Courville",
+      "year": 2016,
+      "url": "https://www.deeplearningbook.org/",
+      "why": "The standard textbook, free online.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Neural Networks and Deep Learning",
+      "creator": "Michael Nielsen",
+      "url": "http://neuralnetworksanddeeplearning.com/",
+      "why": "A free, hands-on introduction that builds up from first principles.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Dive into Deep Learning",
+      "creator": "Zhang, Lipton, Li, Smola",
+      "url": "https://d2l.ai/",
+      "why": "An interactive, code-first deep learning textbook.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Pattern Recognition and Machine Learning",
+      "creator": "Christopher Bishop",
+      "year": 2006,
+      "url": "https://en.wikipedia.org/wiki/Pattern_Recognition_and_Machine_Learning",
+      "why": "A rigorous Bayesian treatment of machine learning.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Reinforcement Learning: An Introduction",
+      "creator": "Sutton and Barto",
+      "year": 1998,
+      "url": "http://incompleteideas.net/book/the-book-2nd.html",
+      "why": "The standard text on reinforcement learning, free online.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "The Elements of Statistical Learning",
+      "creator": "Hastie, Tibshirani, Friedman",
+      "year": 2001,
+      "url": "https://hastie.su.domains/ElemStatLearn/",
+      "why": "A classic on statistical methods in machine learning.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Understanding Machine Learning",
+      "creator": "Shalev-Shwartz and Ben-David",
+      "year": 2014,
+      "url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/",
+      "why": "The theory of why learning algorithms work.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Probabilistic Machine Learning: An Introduction",
+      "creator": "Kevin Murphy",
+      "year": 2022,
+      "url": "https://probml.github.io/pml-book/",
+      "why": "A comprehensive modern textbook, free online.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Information Theory, Inference, and Learning Algorithms",
+      "creator": "David MacKay",
+      "year": 2003,
+      "url": "http://www.inference.org.uk/mackay/itila/",
+      "why": "A beautiful book linking information theory and learning.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Mathematics for Machine Learning",
+      "creator": "Deisenroth, Faisal, Ong",
+      "year": 2020,
+      "url": "https://mml-book.github.io/",
+      "why": "The linear algebra, calculus, and probability you need.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Speech and Language Processing",
+      "creator": "Jurafsky and Martin",
+      "year": 2000,
+      "url": "https://web.stanford.edu/~jurafsky/slp3/",
+      "why": "The standard text on natural language processing.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "The Hundred-Page Machine Learning Book",
+      "creator": "Andriy Burkov",
+      "year": 2019,
+      "url": "http://themlbook.com/",
+      "why": "A compact overview of machine learning.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Artificial Intelligence: A Guide for Thinking Humans",
+      "creator": "Melanie Mitchell",
+      "year": 2019,
+      "url": "https://en.wikipedia.org/wiki/Artificial_Intelligence:_A_Guide_for_Thinking_Humans",
+      "why": "A clear-eyed look at what AI can and cannot do.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Master Algorithm",
+      "creator": "Pedro Domingos",
+      "year": 2015,
+      "url": "https://en.wikipedia.org/wiki/The_Master_Algorithm",
+      "why": "The five schools of machine learning and the quest to unify them.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Weapons of Math Destruction",
+      "creator": "Cathy O’Neil",
+      "year": 2016,
+      "url": "https://en.wikipedia.org/wiki/Weapons_of_Math_Destruction",
+      "why": "How opaque algorithms can harm people.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Perceptrons",
+      "creator": "Minsky and Papert",
+      "year": 1969,
+      "url": "https://en.wikipedia.org/wiki/Perceptrons_(book)",
+      "why": "The book that shaped, and stalled, early neural network research.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Emperor’s New Mind",
+      "creator": "Roger Penrose",
+      "year": 1989,
+      "url": "https://en.wikipedia.org/wiki/The_Emperor%27s_New_Mind",
+      "why": "A physicist’s argument that minds are not computers.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Rebooting AI",
+      "creator": "Marcus and Davis",
+      "year": 2019,
+      "url": "https://en.wikipedia.org/wiki/Rebooting_AI",
+      "why": "An argument that today’s AI is brittle, and what would fix it.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "I, Robot",
+      "creator": "Isaac Asimov",
+      "year": 1950,
+      "url": "https://en.wikipedia.org/wiki/I,_Robot",
+      "why": "Short stories that put the Three Laws of Robotics to the test.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Do Androids Dream of Electric Sheep?",
+      "creator": "Philip K. Dick",
+      "year": 1968,
+      "url": "https://en.wikipedia.org/wiki/Do_Androids_Dream_of_Electric_Sheep%3F",
+      "why": "What makes someone, or something, human?",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "As We May Think",
+      "creator": "Vannevar Bush",
+      "year": 1945,
+      "url": "https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/",
+      "why": "The essay that imagined hypertext and personal knowledge machines.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "colah’s blog",
+      "creator": "Christopher Olah",
+      "url": "https://colah.github.io/",
+      "why": "Beautifully illustrated explanations of neural networks.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Lil’Log",
+      "creator": "Lilian Weng",
+      "url": "https://lilianweng.github.io/",
+      "why": "Thorough surveys of current machine learning topics.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "The Unreasonable Effectiveness of Recurrent Neural Networks",
+      "creator": "Andrej Karpathy",
+      "year": 2015,
+      "url": "http://karpathy.github.io/2015/05/21/rnn-effectiveness/",
+      "why": "A vivid look at what recurrent networks can learn.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "A Recipe for Training Neural Networks",
+      "creator": "Andrej Karpathy",
+      "year": 2019,
+      "url": "http://karpathy.github.io/2019/04/25/recipe/",
+      "why": "Practical habits for getting deep learning to work.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Distill",
+      "creator": "Distill",
+      "url": "https://distill.pub/",
+      "why": "Clear, interactive explanations of machine learning research.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "The Illustrated Transformer",
+      "creator": "Jay Alammar",
+      "year": 2018,
+      "url": "https://jalammar.github.io/illustrated-transformer/",
+      "why": "The best visual walkthrough of the transformer.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Understanding LSTM Networks",
+      "creator": "Christopher Olah",
+      "year": 2015,
+      "url": "https://colah.github.io/posts/2015-08-Understanding-LSTMs/",
+      "why": "A clear explanation of long short-term memory.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Neural Networks, Manifolds, and Topology",
+      "creator": "Christopher Olah",
+      "year": 2014,
+      "url": "https://colah.github.io/posts/2014-03-NN-Manifolds-Topology/",
+      "why": "A geometric view of what networks do to data.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Why the Future Doesn’t Need Us",
+      "creator": "Bill Joy",
+      "year": 2000,
+      "url": "https://www.wired.com/2000/04/joy-2/",
+      "why": "An early warning about robotics, genetics, and nanotech.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "fast.ai",
+      "creator": "Howard and Thomas",
+      "url": "https://www.fast.ai/",
+      "why": "Free practical deep learning courses and research.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Hugging Face Learn",
+      "creator": "Hugging Face",
+      "url": "https://huggingface.co/learn",
+      "why": "Free courses on language models, diffusion, and more.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "arXiv: Artificial Intelligence",
+      "creator": "Cornell University",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "why": "The latest AI preprints.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "arXiv: Machine Learning",
+      "creator": "Cornell University",
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "why": "The latest machine learning preprints.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "OpenReview",
+      "creator": "OpenReview",
+      "url": "https://openreview.net/",
+      "why": "Open peer review for major machine learning conferences.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Stanford Institute for Human-Centered AI",
+      "creator": "Stanford HAI",
+      "url": "https://hai.stanford.edu/",
+      "why": "Research and policy on AI and society.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "report",
+      "title": "AI Index Report",
+      "creator": "Stanford HAI",
+      "url": "https://aiindex.stanford.edu/report/",
+      "why": "A yearly data-driven look at the state of AI.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "AI Alignment Forum",
+      "creator": "Alignment Forum",
+      "url": "https://www.alignmentforum.org/",
+      "why": "Technical discussion of making advanced AI safe.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "LessWrong",
+      "creator": "LessWrong",
+      "url": "https://www.lesswrong.com/",
+      "why": "A community essaying on rationality and AI.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "newsletter",
+      "title": "Import AI",
+      "creator": "Jack Clark",
+      "url": "https://importai.substack.com/",
+      "why": "A weekly digest of AI research and policy.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Gradient",
+      "creator": "The Gradient",
+      "url": "https://thegradient.pub/",
+      "why": "Essays and interviews on AI research.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "newsletter",
+      "title": "AI Snake Oil",
+      "creator": "Narayanan and Kapoor",
+      "url": "https://www.aisnakeoil.com/",
+      "why": "Separating AI hype from reality.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Anthropic Research",
+      "creator": "Anthropic",
+      "url": "https://www.anthropic.com/research",
+      "why": "Papers on AI safety, interpretability, and capabilities.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Google DeepMind Research",
+      "creator": "Google DeepMind",
+      "url": "https://deepmind.google/research/",
+      "why": "Publications from one of the leading AI labs.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "CS231n Course Notes",
+      "creator": "Stanford",
+      "url": "https://cs231n.github.io/",
+      "why": "Excellent notes on deep learning for vision.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Machine Learning Crash Course",
+      "creator": "Google",
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "why": "A free, fast introduction with exercises.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Kaggle Learn",
+      "creator": "Kaggle",
+      "url": "https://www.kaggle.com/learn",
+      "why": "Short, hands-on data science and ML lessons.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "scikit-learn User Guide",
+      "creator": "scikit-learn",
+      "url": "https://scikit-learn.org/stable/user_guide.html",
+      "why": "A tour of classic machine learning methods.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "PyTorch Tutorials",
+      "creator": "PyTorch",
+      "url": "https://pytorch.org/tutorials/",
+      "why": "Official tutorials for the main deep learning library.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Timeline of artificial intelligence",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Timeline_of_artificial_intelligence",
+      "why": "A chronological map of the field.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "History of artificial intelligence",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_artificial_intelligence",
+      "why": "From ancient myths to modern machine learning.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "AI winter",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AI_winter",
+      "why": "The periods when funding and interest collapsed, and why.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Dartmouth Workshop",
+      "creator": "McCarthy et al.",
+      "year": 1956,
+      "url": "https://en.wikipedia.org/wiki/Dartmouth_workshop",
+      "why": "The summer meeting where the term “artificial intelligence” began.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Deep Residual Learning for Image Recognition",
+      "creator": "He et al.",
+      "year": 2015,
+      "url": "https://arxiv.org/abs/1512.03385",
+      "why": "The skip connections that made very deep networks trainable.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "A Logical Calculus of the Ideas Immanent in Nervous Activity",
+      "creator": "McCulloch and Pitts",
+      "year": 1943,
+      "url": "https://en.wikipedia.org/wiki/Warren_Sturgis_McCulloch",
+      "why": "The first mathematical model of a neuron.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Perceptron",
+      "creator": "Frank Rosenblatt",
+      "year": 1958,
+      "url": "https://en.wikipedia.org/wiki/Perceptron",
+      "why": "An early learning machine that sparked the first neural network boom.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Backpropagation",
+      "creator": "Rumelhart, Hinton, Williams",
+      "year": 1986,
+      "url": "https://en.wikipedia.org/wiki/Backpropagation",
+      "why": "Training neural networks by gradient descent.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Long short-term memory",
+      "creator": "Hochreiter and Schmidhuber",
+      "year": 1997,
+      "url": "https://en.wikipedia.org/wiki/Long_short-term_memory",
+      "why": "A recurrent network that remembers over long spans.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "LeNet",
+      "creator": "LeCun et al.",
+      "year": 1998,
+      "url": "https://en.wikipedia.org/wiki/LeNet",
+      "why": "Convolutional networks that read handwritten digits.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "AlexNet",
+      "creator": "Krizhevsky, Sutskever, Hinton",
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/AlexNet",
+      "why": "The deep network that launched the modern AI boom.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "ImageNet",
+      "creator": "Fei-Fei Li et al.",
+      "year": 2009,
+      "url": "https://en.wikipedia.org/wiki/ImageNet",
+      "why": "The dataset and challenge that drove deep learning.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Improving Neural Networks by Preventing Co-Adaptation of Feature Detectors",
+      "creator": "Hinton et al.",
+      "year": 2012,
+      "url": "https://arxiv.org/abs/1207.0580",
+      "why": "Introduced dropout.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Adam: A Method for Stochastic Optimization",
+      "creator": "Kingma and Ba",
+      "year": 2014,
+      "url": "https://arxiv.org/abs/1412.6980",
+      "why": "The most widely used optimizer.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Batch Normalization",
+      "creator": "Ioffe and Szegedy",
+      "year": 2015,
+      "url": "https://arxiv.org/abs/1502.03167",
+      "why": "Stabilizing and speeding up training.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Generative Adversarial Networks",
+      "creator": "Goodfellow et al.",
+      "year": 2014,
+      "url": "https://arxiv.org/abs/1406.2661",
+      "why": "Two networks learn by competing.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Auto-Encoding Variational Bayes",
+      "creator": "Kingma and Welling",
+      "year": 2013,
+      "url": "https://arxiv.org/abs/1312.6114",
+      "why": "The variational autoencoder.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Efficient Estimation of Word Representations in Vector Space",
+      "creator": "Mikolov et al.",
+      "year": 2013,
+      "url": "https://arxiv.org/abs/1301.3781",
+      "why": "Word2vec: meanings as vectors.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Sequence to Sequence Learning with Neural Networks",
+      "creator": "Sutskever, Vinyals, Le",
+      "year": 2014,
+      "url": "https://arxiv.org/abs/1409.3215",
+      "why": "The encoder-decoder idea for translation.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+      "creator": "Bahdanau, Cho, Bengio",
+      "year": 2014,
+      "url": "https://arxiv.org/abs/1409.0473",
+      "why": "The first attention mechanism for translation.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers",
+      "creator": "Devlin et al.",
+      "year": 2018,
+      "url": "https://arxiv.org/abs/1810.04805",
+      "why": "Pretraining that reshaped language understanding.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Language Models are Few-Shot Learners",
+      "creator": "Brown et al.",
+      "year": 2020,
+      "url": "https://arxiv.org/abs/2005.14165",
+      "why": "GPT-3 and the power of scale.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Scaling Laws for Neural Language Models",
+      "creator": "Kaplan et al.",
+      "year": 2020,
+      "url": "https://arxiv.org/abs/2001.08361",
+      "why": "Performance follows predictable power laws.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Training Compute-Optimal Large Language Models",
+      "creator": "Hoffmann et al.",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2203.15556",
+      "why": "Chinchilla: models were undertrained on data.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Training Language Models to Follow Instructions with Human Feedback",
+      "creator": "Ouyang et al.",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2203.02155",
+      "why": "InstructGPT and reinforcement learning from human feedback.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Constitutional AI: Harmlessness from AI Feedback",
+      "creator": "Bai et al.",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2212.08073",
+      "why": "Training models with a written set of principles.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Deep Reinforcement Learning from Human Preferences",
+      "creator": "Christiano et al.",
+      "year": 2017,
+      "url": "https://arxiv.org/abs/1706.03741",
+      "why": "Learning goals from human comparisons.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Playing Atari with Deep Reinforcement Learning",
+      "creator": "Mnih et al.",
+      "year": 2013,
+      "url": "https://arxiv.org/abs/1312.5602",
+      "why": "Deep Q-networks learn games from pixels.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Human-Level Control Through Deep Reinforcement Learning",
+      "creator": "Mnih et al.",
+      "year": 2015,
+      "url": "https://www.nature.com/articles/nature14236",
+      "why": "A single agent masters dozens of Atari games.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Mastering the Game of Go with Deep Neural Networks and Tree Search",
+      "creator": "Silver et al.",
+      "year": 2016,
+      "url": "https://www.nature.com/articles/nature16961",
+      "why": "AlphaGo beats a top human professional.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Mastering the Game of Go Without Human Knowledge",
+      "creator": "Silver et al.",
+      "year": 2017,
+      "url": "https://www.nature.com/articles/nature24270",
+      "why": "AlphaGo Zero learns from self-play alone.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Highly Accurate Protein Structure Prediction with AlphaFold",
+      "creator": "Jumper et al.",
+      "year": 2021,
+      "url": "https://www.nature.com/articles/s41586-021-03819-2",
+      "why": "AI predicts protein structures at near-experimental accuracy.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "An Image Is Worth 16x16 Words",
+      "creator": "Dosovitskiy et al.",
+      "year": 2020,
+      "url": "https://arxiv.org/abs/2010.11929",
+      "why": "Transformers applied to images.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Learning Transferable Visual Models From Natural Language Supervision",
+      "creator": "Radford et al.",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2103.00020",
+      "why": "CLIP: connecting images and text.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Denoising Diffusion Probabilistic Models",
+      "creator": "Ho, Jain, Abbeel",
+      "year": 2020,
+      "url": "https://arxiv.org/abs/2006.11239",
+      "why": "The method behind modern image generators.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+      "creator": "Rombach et al.",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2112.10752",
+      "why": "The basis of Stable Diffusion.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "U-Net",
+      "creator": "Ronneberger, Fischer, Brox",
+      "year": 2015,
+      "url": "https://arxiv.org/abs/1505.04597",
+      "why": "A network for biomedical image segmentation.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "You Only Look Once",
+      "creator": "Redmon et al.",
+      "year": 2015,
+      "url": "https://arxiv.org/abs/1506.02640",
+      "why": "Real-time object detection.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+      "creator": "Hu et al.",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2106.09685",
+      "why": "Cheap fine-tuning of huge models.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+      "creator": "Wei et al.",
+      "year": 2022,
+      "url": "https://arxiv.org/abs/2201.11903",
+      "why": "Showing intermediate steps improves reasoning.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "LLaMA: Open and Efficient Foundation Language Models",
+      "creator": "Touvron et al.",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2302.13971",
+      "why": "Strong open models from public data.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "creator": "Lewis et al.",
+      "year": 2020,
+      "url": "https://arxiv.org/abs/2005.11401",
+      "why": "Combining search with generation.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Concrete Problems in AI Safety",
+      "creator": "Amodei et al.",
+      "year": 2016,
+      "url": "https://arxiv.org/abs/1606.06565",
+      "why": "A taxonomy of near-term safety problems.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Explaining and Harnessing Adversarial Examples",
+      "creator": "Goodfellow, Shlens, Szegedy",
+      "year": 2014,
+      "url": "https://arxiv.org/abs/1412.6572",
+      "why": "Why tiny changes can fool neural networks.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "On the Dangers of Stochastic Parrots",
+      "creator": "Bender et al.",
+      "year": 2021,
+      "url": "https://dl.acm.org/doi/10.1145/3442188.3445922",
+      "why": "A critique of ever-larger language models.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Sparks of Artificial General Intelligence",
+      "creator": "Bubeck et al.",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2303.12712",
+      "why": "Early experiments with GPT-4.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Mathematical Framework for Transformer Circuits",
+      "creator": "Elhage et al.",
+      "year": 2021,
+      "url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "why": "A foundation for understanding transformers from the inside.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Minds, Brains, and Programs",
+      "creator": "John Searle",
+      "year": 1980,
+      "url": "https://en.wikipedia.org/wiki/Chinese_room",
+      "why": "The Chinese room argument against strong AI.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The frame problem",
+      "creator": "McCarthy and Hayes",
+      "year": 1969,
+      "url": "https://en.wikipedia.org/wiki/Frame_problem",
+      "why": "How does a machine know what stays the same?",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Moravec’s paradox",
+      "creator": "Hans Moravec",
+      "year": 1988,
+      "url": "https://en.wikipedia.org/wiki/Moravec%27s_paradox",
+      "why": "What is easy for people is hard for machines, and the reverse.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "ELIZA",
+      "creator": "Joseph Weizenbaum",
+      "year": 1966,
+      "url": "https://en.wikipedia.org/wiki/ELIZA",
+      "why": "An early chatbot that people took seriously.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Deep Blue",
+      "creator": "IBM",
+      "year": 1997,
+      "url": "https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)",
+      "why": "The computer that beat the world chess champion.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Machine Learning Specialization",
+      "creator": "Andrew Ng",
+      "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+      "why": "The most popular introduction to machine learning.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "CS229: Machine Learning",
+      "creator": "Stanford",
+      "url": "https://cs229.stanford.edu/",
+      "why": "Stanford’s machine learning course, with notes and lectures.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "CS224N: NLP with Deep Learning",
+      "creator": "Stanford",
+      "url": "https://web.stanford.edu/class/cs224n/",
+      "why": "A leading course on language models.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Introduction to Deep Learning (6.S191)",
+      "creator": "MIT",
+      "url": "http://introtodeeplearning.com/",
+      "why": "A fast-paced MIT course with free lectures.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Neural Networks",
+      "creator": "3Blue1Brown",
+      "url": "https://www.3blue1brown.com/topics/neural-networks",
+      "why": "A visual introduction to how networks learn.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Two Minute Papers",
+      "creator": "Károly Zsolnai-Fehér",
+      "url": "https://www.youtube.com/@TwoMinutePapers",
+      "why": "Short summaries of new research.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Yannic Kilcher",
+      "creator": "Yannic Kilcher",
+      "url": "https://www.youtube.com/@YannicKilcher",
+      "why": "Paper walkthroughs and AI news.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "StatQuest",
+      "creator": "Josh Starmer",
+      "url": "https://www.youtube.com/@statquest",
+      "why": "Clear, friendly explanations of statistics and machine learning.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Robert Miles AI Safety",
+      "creator": "Robert Miles",
+      "url": "https://www.youtube.com/@RobertMilesAI",
+      "why": "Accessible explanations of AI safety problems.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Lex Fridman Podcast",
+      "creator": "Lex Fridman",
+      "url": "https://lexfridman.com/podcast/",
+      "why": "Long interviews with AI researchers and others.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Machine Learning Street Talk",
+      "creator": "MLST",
+      "url": "https://www.youtube.com/@MachineLearningStreetTalk",
+      "why": "Technical conversations with leading researchers.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "AlphaGo",
+      "creator": "Greg Kohs",
+      "year": 2017,
+      "url": "https://en.wikipedia.org/wiki/AlphaGo_(film)",
+      "why": "The story of the match against Lee Sedol.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Ex Machina",
+      "creator": "Alex Garland",
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/Ex_Machina_(film)",
+      "why": "A thriller about a test for machine consciousness.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Her",
+      "creator": "Spike Jonze",
+      "year": 2013,
+      "url": "https://en.wikipedia.org/wiki/Her_(film)",
+      "why": "A man falls in love with an AI voice assistant.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Blade Runner",
+      "creator": "Ridley Scott",
+      "year": 1982,
+      "url": "https://en.wikipedia.org/wiki/Blade_Runner",
+      "why": "Replicants and the question of what is human.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Coded Bias",
+      "creator": "Shalini Kantayya",
+      "year": 2020,
+      "url": "https://en.wikipedia.org/wiki/Coded_Bias",
+      "why": "How facial recognition and algorithms encode bias.",
+      "added": "2026-12-05"
+    }
+  ]
+}

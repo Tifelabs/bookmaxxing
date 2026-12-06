@@ -1,0 +1,77 @@
+{
+  "title": "Literature",
+  "see": [
+    "poetry",
+    "philosophy"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Moby-Dick",
+      "creator": "Herman Melville",
+      "year": 1851,
+      "url": "https://www.gutenberg.org/ebooks/2701",
+      "why": "A whaling voyage that becomes an obsession.",
+      "added": "2026-11-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Frankenstein",
+      "creator": "Mary Shelley",
+      "year": 1818,
+      "url": "https://www.gutenberg.org/ebooks/84",
+      "why": "What a creator owes what they make.",
+      "added": "2026-11-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Metamorphosis",
+      "creator": "Franz Kafka",
+      "year": 1915,
+      "url": "https://www.gutenberg.org/ebooks/5200",
+      "why": "A man wakes up transformed, and his family’s reaction is the real story.",
+      "added": "2026-11-07"
+    },
+    {
+      "section": "books",
+      "type": "story",
+      "title": "The Yellow Wallpaper",
+      "creator": "Charlotte Perkins Gilman",
+      "year": 1892,
+      "url": "https://www.gutenberg.org/ebooks/1952",
+      "why": "A woman confined \"for her own good.\"",
+      "added": "2026-11-06"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Flatland",
+      "creator": "Edwin A. Abbott",
+      "year": 1884,
+      "url": "https://www.gutenberg.org/ebooks/97",
+      "why": "A satire that teaches you to imagine other dimensions.",
+      "added": "2026-11-06"
+    },
+    {
+      "section": "books",
+      "type": "story",
+      "title": "The Library of Babel",
+      "creator": "Jorge Luis Borges",
+      "year": 1941,
+      "url": "https://en.wikipedia.org/wiki/The_Library_of_Babel",
+      "why": "A universe that is one endless library.",
+      "added": "2026-11-06"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "The Paris Review Interviews",
+      "url": "https://www.theparisreview.org/interviews",
+      "why": "Writers on how they actually work.",
+      "added": "2026-11-06"
+    }
+  ]
+}

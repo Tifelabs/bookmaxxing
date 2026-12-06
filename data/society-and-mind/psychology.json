@@ -1,0 +1,1109 @@
+{
+  "title": "Psychology",
+  "see": [
+    "biology",
+    "linguistics",
+    "living"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Man's Search for Meaning",
+      "creator": "Viktor Frankl",
+      "year": 1946,
+      "url": "https://en.wikipedia.org/wiki/Man%27s_Search_for_Meaning",
+      "why": "A psychiatrist’s account of finding purpose in a concentration camp.",
+      "added": "2026-10-26"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Classics in the History of Psychology",
+      "creator": "York University",
+      "url": "https://psychclassics.yorku.ca/",
+      "why": "Original papers from William James, Pavlov, and others.",
+      "added": "2026-10-26"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Prospect Theory",
+      "creator": "Kahneman and Tversky",
+      "year": 1979,
+      "url": "https://en.wikipedia.org/wiki/Prospect_theory",
+      "why": "How people actually judge risk and loss.",
+      "added": "2026-10-26"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Behavioral Study of Obedience",
+      "creator": "Stanley Milgram",
+      "year": 1963,
+      "url": "https://en.wikipedia.org/wiki/Milgram_experiment",
+      "why": "How far ordinary people will go when told to by an authority.",
+      "added": "2026-10-26"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Thinking, Fast and Slow",
+      "creator": "Daniel Kahneman",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow",
+      "why": "A Nobel laureate on how the mind makes errors.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Principles of Psychology",
+      "creator": "William James",
+      "year": 1890,
+      "url": "https://en.wikipedia.org/wiki/The_Principles_of_Psychology",
+      "why": "The foundational text of American psychology.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Influence",
+      "creator": "Robert Cialdini",
+      "year": 1984,
+      "url": "https://en.wikipedia.org/wiki/Influence:_The_Psychology_of_Persuasion",
+      "why": "Six principles of persuasion, from social psychology.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Predictably Irrational",
+      "creator": "Dan Ariely",
+      "year": 2008,
+      "url": "https://en.wikipedia.org/wiki/Predictably_Irrational",
+      "why": "How people make systematically irrational choices.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Nudge",
+      "creator": "Thaler and Sunstein",
+      "year": 2008,
+      "url": "https://en.wikipedia.org/wiki/Nudge_(book)",
+      "why": "How small design choices shape decisions.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Flow",
+      "creator": "Mihaly Csikszentmihalyi",
+      "year": 1990,
+      "url": "https://en.wikipedia.org/wiki/Flow:_The_Psychology_of_Optimal_Experience",
+      "why": "The state of deep absorption in a task.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Happiness Hypothesis",
+      "creator": "Jonathan Haidt",
+      "year": 2006,
+      "url": "https://en.wikipedia.org/wiki/The_Happiness_Hypothesis",
+      "why": "Ancient wisdom tested against modern psychology.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Righteous Mind",
+      "creator": "Jonathan Haidt",
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/The_Righteous_Mind",
+      "why": "Why good people are divided by politics and religion.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Stumbling on Happiness",
+      "creator": "Daniel Gilbert",
+      "year": 2006,
+      "url": "https://en.wikipedia.org/wiki/Stumbling_on_Happiness",
+      "why": "Why we are poor at predicting what will make us happy.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Interpretation of Dreams",
+      "creator": "Sigmund Freud",
+      "year": 1899,
+      "url": "https://en.wikipedia.org/wiki/The_Interpretation_of_Dreams",
+      "why": "The book that launched psychoanalysis.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Civilization and Its Discontents",
+      "creator": "Sigmund Freud",
+      "year": 1930,
+      "url": "https://en.wikipedia.org/wiki/Civilization_and_Its_Discontents",
+      "why": "Freud on the conflict between desire and society.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Man and His Symbols",
+      "creator": "Carl Jung",
+      "year": 1964,
+      "url": "https://en.wikipedia.org/wiki/Man_and_His_Symbols",
+      "why": "Jung’s accessible introduction to the unconscious.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Escape from Freedom",
+      "creator": "Erich Fromm",
+      "year": 1941,
+      "url": "https://en.wikipedia.org/wiki/Escape_from_Freedom",
+      "why": "Why people give up freedom for security.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Denial of Death",
+      "creator": "Ernest Becker",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/The_Denial_of_Death",
+      "why": "How the fear of death shapes human behavior.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "On Becoming a Person",
+      "creator": "Carl Rogers",
+      "year": 1961,
+      "url": "https://en.wikipedia.org/wiki/On_Becoming_a_Person",
+      "why": "The founder of person-centered therapy.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Walden Two",
+      "creator": "B. F. Skinner",
+      "year": 1948,
+      "url": "https://en.wikipedia.org/wiki/Walden_Two",
+      "why": "A novel of a community built on behaviorist principles.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Beyond Freedom and Dignity",
+      "creator": "B. F. Skinner",
+      "year": 1971,
+      "url": "https://en.wikipedia.org/wiki/Beyond_Freedom_and_Dignity",
+      "why": "Skinner’s argument for engineering behavior.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Body Keeps the Score",
+      "creator": "Bessel van der Kolk",
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/The_Body_Keeps_the_Score",
+      "why": "Trauma and how it is stored in the body.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Mismeasure of Man",
+      "creator": "Stephen Jay Gould",
+      "year": 1981,
+      "url": "https://en.wikipedia.org/wiki/The_Mismeasure_of_Man",
+      "why": "A critique of the history of intelligence testing.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Moonwalking with Einstein",
+      "creator": "Joshua Foer",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Moonwalking_with_Einstein",
+      "why": "A journalist trains his memory to compete.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Mistakes Were Made (But Not by Me)",
+      "creator": "Tavris and Aronson",
+      "year": 2007,
+      "url": "https://en.wikipedia.org/wiki/Mistakes_Were_Made_(but_Not_by_Me)",
+      "why": "Why we justify our own errors.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Invisible Gorilla",
+      "creator": "Chabris and Simons",
+      "year": 2010,
+      "url": "https://en.wikipedia.org/wiki/The_Invisible_Gorilla",
+      "why": "How our intuitions deceive us.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Misbehaving",
+      "creator": "Richard Thaler",
+      "year": 2015,
+      "url": "https://en.wikipedia.org/wiki/Misbehaving:_The_Making_of_Behavioral_Economics",
+      "why": "The founding story of behavioral economics.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Undoing Project",
+      "creator": "Michael Lewis",
+      "year": 2016,
+      "url": "https://en.wikipedia.org/wiki/The_Undoing_Project",
+      "why": "The friendship of Kahneman and Tversky.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Noise",
+      "creator": "Kahneman, Sibony, Sunstein",
+      "year": 2021,
+      "url": "https://en.wikipedia.org/wiki/Noise:_A_Flaw_in_Human_Judgment",
+      "why": "Why human judgments vary when they should not.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Psychology 2e",
+      "creator": "OpenStax",
+      "year": 2020,
+      "url": "https://openstax.org/details/books/psychology-2e",
+      "why": "A free college psychology textbook.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "The Magical Number Seven, Plus or Minus Two",
+      "creator": "George A. Miller",
+      "year": 1956,
+      "url": "https://psychclassics.yorku.ca/Miller/",
+      "why": "Limits on how much we can hold in mind.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Psychology as the Behaviorist Views It",
+      "creator": "John B. Watson",
+      "year": 1913,
+      "url": "https://psychclassics.yorku.ca/Watson/views.htm",
+      "why": "The manifesto of behaviorism.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "What Is an Emotion?",
+      "creator": "William James",
+      "year": 1884,
+      "url": "https://psychclassics.yorku.ca/James/emotion.htm",
+      "why": "The James–Lange theory of emotion.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "The Will to Believe",
+      "creator": "William James",
+      "year": 1896,
+      "url": "https://en.wikipedia.org/wiki/The_Will_to_Believe",
+      "why": "When is belief justified without proof?",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "A Theory of Human Motivation",
+      "creator": "Abraham Maslow",
+      "year": 1943,
+      "url": "https://psychclassics.yorku.ca/Maslow/motivation.htm",
+      "why": "The paper behind the hierarchy of needs.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Noba",
+      "creator": "Noba Project",
+      "url": "https://nobaproject.com/",
+      "why": "Free, peer-reviewed introductory psychology textbooks.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "American Psychological Association",
+      "creator": "APA",
+      "url": "https://www.apa.org/",
+      "why": "Research, guidance, and resources from the field’s society.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Association for Psychological Science",
+      "creator": "APS",
+      "url": "https://www.psychologicalscience.org/",
+      "why": "News and research from academic psychology.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "PsyArXiv",
+      "creator": "Center for Open Science",
+      "url": "https://psyarxiv.com/",
+      "why": "Psychology preprints before peer review.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Open Science Framework",
+      "creator": "Center for Open Science",
+      "url": "https://osf.io/",
+      "why": "Open data, materials, and preregistrations.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "paper",
+      "title": "Estimating the Reproducibility of Psychological Science",
+      "creator": "Open Science Collaboration",
+      "year": 2015,
+      "url": "https://www.science.org/doi/10.1126/science.aac4716",
+      "why": "A large attempt to replicate published findings.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Behavioral Scientist",
+      "creator": "Behavioral Science & Policy",
+      "url": "https://behavioralscientist.org/",
+      "why": "Essays on behavioral science for general readers.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "BPS Research Digest",
+      "creator": "British Psychological Society",
+      "url": "https://digest.bps.org.uk/",
+      "why": "Summaries of new psychology studies.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Edge",
+      "creator": "Edge Foundation",
+      "url": "https://www.edge.org/",
+      "why": "Conversations with leading thinkers across the sciences.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Greater Good Science Center",
+      "creator": "UC Berkeley",
+      "url": "https://greatergood.berkeley.edu/",
+      "why": "Research on well-being, compassion, and connection.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Psychology Stack Exchange",
+      "creator": "Stack Exchange",
+      "url": "https://psychology.stackexchange.com/",
+      "why": "Questions and answers on psychology and neuroscience.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "List of cognitive biases",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_cognitive_biases",
+      "why": "A catalog of ways reasoning goes wrong.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Timeline of psychology",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Timeline_of_psychology",
+      "why": "A chronological map of the field.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Outline of psychology",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Outline_of_psychology",
+      "why": "A map of the subfields.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Judgment under Uncertainty: Heuristics and Biases",
+      "creator": "Tversky and Kahneman",
+      "year": 1974,
+      "url": "https://www.science.org/doi/10.1126/science.185.4157.1124",
+      "why": "The paper that mapped how people misjudge probability.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Asch conformity experiments",
+      "creator": "Solomon Asch",
+      "year": 1951,
+      "url": "https://en.wikipedia.org/wiki/Asch_conformity_experiments",
+      "why": "How people yield to group pressure.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Harry Harlow’s monkeys",
+      "creator": "Harry Harlow",
+      "year": 1958,
+      "url": "https://en.wikipedia.org/wiki/Harry_Harlow",
+      "why": "The need for contact comfort in attachment.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Attachment theory",
+      "creator": "John Bowlby",
+      "year": 1969,
+      "url": "https://en.wikipedia.org/wiki/Attachment_theory",
+      "why": "How early bonds shape development.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Strange Situation",
+      "creator": "Mary Ainsworth",
+      "year": 1970,
+      "url": "https://en.wikipedia.org/wiki/Strange_situation",
+      "why": "A method for studying infant attachment.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Jean Piaget and cognitive development",
+      "creator": "Jean Piaget",
+      "year": 1936,
+      "url": "https://en.wikipedia.org/wiki/Jean_Piaget",
+      "why": "How children’s thinking develops in stages.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The zone of proximal development",
+      "creator": "Lev Vygotsky",
+      "year": 1934,
+      "url": "https://en.wikipedia.org/wiki/Zone_of_proximal_development",
+      "why": "Learning at the edge of what you can do alone.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Classical conditioning",
+      "creator": "Ivan Pavlov",
+      "year": 1897,
+      "url": "https://en.wikipedia.org/wiki/Classical_conditioning",
+      "why": "Learning by association.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Operant conditioning",
+      "creator": "B. F. Skinner",
+      "year": 1938,
+      "url": "https://en.wikipedia.org/wiki/Operant_conditioning",
+      "why": "Learning from consequences.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Bobo doll experiment",
+      "creator": "Albert Bandura",
+      "year": 1961,
+      "url": "https://en.wikipedia.org/wiki/Bobo_doll_experiment",
+      "why": "Children learn by watching others.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Cognitive dissonance",
+      "creator": "Leon Festinger",
+      "year": 1957,
+      "url": "https://en.wikipedia.org/wiki/Cognitive_dissonance",
+      "why": "The discomfort of holding conflicting beliefs.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The forgetting curve",
+      "creator": "Hermann Ebbinghaus",
+      "year": 1885,
+      "url": "https://en.wikipedia.org/wiki/Forgetting_curve",
+      "why": "How memory fades over time.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The misinformation effect",
+      "creator": "Elizabeth Loftus",
+      "year": 1974,
+      "url": "https://en.wikipedia.org/wiki/Misinformation_effect",
+      "why": "How suggestions change eyewitness memory.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Stroop effect",
+      "creator": "John Ridley Stroop",
+      "year": 1935,
+      "url": "https://en.wikipedia.org/wiki/Stroop_effect",
+      "why": "Why naming ink colors is hard when the word says another color.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The working memory model",
+      "creator": "Baddeley and Hitch",
+      "year": 1974,
+      "url": "https://en.wikipedia.org/wiki/Baddeley%27s_model_of_working_memory",
+      "why": "How we hold and manipulate information.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Inattentional blindness",
+      "creator": "Simons and Chabris",
+      "year": 1999,
+      "url": "https://en.wikipedia.org/wiki/Inattentional_blindness",
+      "why": "Missing the obvious when attention is elsewhere.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Big Five personality traits",
+      "creator": "Costa and McCrae",
+      "year": 1992,
+      "url": "https://en.wikipedia.org/wiki/Big_Five_personality_traits",
+      "why": "The leading model of personality.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The hedonic treadmill",
+      "creator": "Brickman and Campbell",
+      "year": 1971,
+      "url": "https://en.wikipedia.org/wiki/Hedonic_treadmill",
+      "why": "How we adapt to good and bad events.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The bystander effect",
+      "creator": "Darley and Latané",
+      "year": 1968,
+      "url": "https://en.wikipedia.org/wiki/Bystander_effect",
+      "why": "Why people help less when others are present.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Learned helplessness",
+      "creator": "Martin Seligman",
+      "year": 1967,
+      "url": "https://en.wikipedia.org/wiki/Learned_helplessness",
+      "why": "How repeated failure can produce passivity.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Positive psychology",
+      "creator": "Martin Seligman",
+      "year": 1998,
+      "url": "https://en.wikipedia.org/wiki/Positive_psychology",
+      "why": "The study of what makes life go well.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Flynn effect",
+      "creator": "James Flynn",
+      "year": 1984,
+      "url": "https://en.wikipedia.org/wiki/Flynn_effect",
+      "why": "Why IQ scores rose over the twentieth century.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Heuristics in judgment and decision-making",
+      "creator": "Tversky and Kahneman",
+      "year": 1974,
+      "url": "https://en.wikipedia.org/wiki/Heuristics_in_judgment_and_decision-making",
+      "why": "The shortcuts the mind uses.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Terror management theory",
+      "creator": "Greenberg, Pyszczynski, Solomon",
+      "year": 1986,
+      "url": "https://en.wikipedia.org/wiki/Terror_management_theory",
+      "why": "How awareness of death shapes behavior.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Self-determination theory",
+      "creator": "Deci and Ryan",
+      "year": 1985,
+      "url": "https://en.wikipedia.org/wiki/Self-determination_theory",
+      "why": "Autonomy, competence, and relatedness as basic needs.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The replication crisis",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Replication_crisis",
+      "why": "Why many findings fail to replicate.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Dunning–Kruger effect",
+      "creator": "Dunning and Kruger",
+      "year": 1999,
+      "url": "https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect",
+      "why": "A much-discussed and contested finding about self-assessment.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Stanford marshmallow experiment",
+      "creator": "Walter Mischel",
+      "year": 1972,
+      "url": "https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment",
+      "why": "A famous delay-of-gratification study, since questioned.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "On Being Sane in Insane Places",
+      "creator": "David Rosenhan",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/Rosenhan_experiment",
+      "why": "A controversial study of psychiatric diagnosis.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Stanford prison experiment",
+      "creator": "Philip Zimbardo",
+      "year": 1971,
+      "url": "https://en.wikipedia.org/wiki/Stanford_prison_experiment",
+      "why": "A famous and heavily criticized study of roles and power.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Implicit association test",
+      "creator": "Greenwald et al.",
+      "year": 1998,
+      "url": "https://en.wikipedia.org/wiki/Implicit-association_test",
+      "why": "A measure of automatic associations, with disputed validity.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Introduction to Psychology (PSYC 110)",
+      "creator": "Paul Bloom, Yale",
+      "url": "https://oyc.yale.edu/psychology/psyc-110",
+      "why": "A full Yale course on the science of the mind.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Crash Course Psychology",
+      "creator": "Hank Green",
+      "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtOPRKzVLY0jJY-uHOH9KVU6",
+      "why": "Forty brisk episodes covering the field.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The Century of the Self",
+      "creator": "Adam Curtis",
+      "year": 2002,
+      "url": "https://en.wikipedia.org/wiki/The_Century_of_the_Self",
+      "why": "How psychoanalysis shaped consumerism and politics.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Obedience",
+      "creator": "Stanley Milgram",
+      "year": 1965,
+      "url": "https://en.wikipedia.org/wiki/Obedience_(1965_film)",
+      "why": "Milgram’s own film of his experiment.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Inside Out",
+      "creator": "Pete Docter",
+      "year": 2015,
+      "url": "https://en.wikipedia.org/wiki/Inside_Out_(2015_film)",
+      "why": "An animated film about emotions that experts consulted on.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Hidden Brain",
+      "creator": "Shankar Vedantam",
+      "url": "https://hiddenbrain.org/",
+      "why": "Stories about the unconscious patterns that drive behavior.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "The Psychology Podcast",
+      "creator": "Scott Barry Kaufman",
+      "url": "https://scottbarrykaufman.com/podcast/",
+      "why": "Interviews with leading psychologists.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Invisibilia",
+      "creator": "NPR",
+      "year": 2015,
+      "url": "https://en.wikipedia.org/wiki/Invisibilia",
+      "why": "Stories on the invisible forces that shape behavior.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Very Bad Wizards",
+      "creator": "Tamler Sommers and David Pizarro",
+      "url": "https://verybadwizards.com/",
+      "why": "A psychologist and a philosopher discuss moral thought.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Games People Play",
+      "creator": "Eric Berne",
+      "year": 1964,
+      "url": "https://en.wikipedia.org/wiki/Games_People_Play_(book)",
+      "why": "Transactional analysis of everyday social patterns.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Art of Loving",
+      "creator": "Erich Fromm",
+      "year": 1956,
+      "url": "https://en.wikipedia.org/wiki/The_Art_of_Loving",
+      "why": "Love as a skill and a practice.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Surfaces and Essences",
+      "creator": "Hofstadter and Sander",
+      "year": 2013,
+      "url": "https://en.wikipedia.org/wiki/Surfaces_and_Essences",
+      "why": "The case that analogy is the core of thought.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "How Emotions Are Made",
+      "creator": "Lisa Feldman Barrett",
+      "year": 2017,
+      "url": "https://en.wikipedia.org/wiki/How_Emotions_Are_Made",
+      "why": "A constructionist theory of emotion.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Learned Optimism",
+      "creator": "Martin Seligman",
+      "year": 1990,
+      "url": "https://en.wikipedia.org/wiki/Learned_Optimism",
+      "why": "How explanatory style shapes resilience.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "An Unquiet Mind",
+      "creator": "Kay Redfield Jamison",
+      "year": 1995,
+      "url": "https://en.wikipedia.org/wiki/An_Unquiet_Mind",
+      "why": "A psychologist’s memoir of living with bipolar disorder.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Simply Psychology",
+      "creator": "Saul McLeod",
+      "url": "https://www.simplypsychology.org/",
+      "why": "Plain-language summaries of major theories and studies.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The cognitive revolution",
+      "creator": "Chomsky, Miller, Bruner",
+      "year": 1956,
+      "url": "https://en.wikipedia.org/wiki/Cognitive_revolution",
+      "why": "The shift from behaviorism to the study of mind.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Gestalt psychology",
+      "creator": "Wertheimer, Köhler, Koffka",
+      "year": 1912,
+      "url": "https://en.wikipedia.org/wiki/Gestalt_psychology",
+      "why": "The whole is different from the sum of its parts.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Wilhelm Wundt’s laboratory",
+      "creator": "Wilhelm Wundt",
+      "year": 1879,
+      "url": "https://en.wikipedia.org/wiki/Wilhelm_Wundt",
+      "why": "The founding of experimental psychology.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Psychoanalysis",
+      "creator": "Sigmund Freud",
+      "year": 1896,
+      "url": "https://en.wikipedia.org/wiki/Psychoanalysis",
+      "why": "The theory and practice that began modern therapy.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Jungian archetypes",
+      "creator": "Carl Jung",
+      "year": 1919,
+      "url": "https://en.wikipedia.org/wiki/Jungian_archetypes",
+      "why": "Universal patterns in the collective unconscious.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Erikson’s stages of psychosocial development",
+      "creator": "Erik Erikson",
+      "year": 1950,
+      "url": "https://en.wikipedia.org/wiki/Erikson%27s_stages_of_psychosocial_development",
+      "why": "Eight stages of identity across life.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Kohlberg’s stages of moral development",
+      "creator": "Lawrence Kohlberg",
+      "year": 1958,
+      "url": "https://en.wikipedia.org/wiki/Lawrence_Kohlberg%27s_stages_of_moral_development",
+      "why": "How moral reasoning grows.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Theory of mind",
+      "creator": "Premack and Woodruff",
+      "year": 1978,
+      "url": "https://en.wikipedia.org/wiki/Theory_of_mind",
+      "why": "Understanding that others have beliefs and intentions.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The mirror test",
+      "creator": "Gordon Gallup",
+      "year": 1970,
+      "url": "https://en.wikipedia.org/wiki/Mirror_test",
+      "why": "A test of self-recognition in animals.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Little Albert experiment",
+      "creator": "Watson and Rayner",
+      "year": 1920,
+      "url": "https://en.wikipedia.org/wiki/Little_Albert_experiment",
+      "why": "A controversial study of conditioned fear.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The fundamental attribution error",
+      "creator": "Lee Ross",
+      "year": 1977,
+      "url": "https://en.wikipedia.org/wiki/Fundamental_attribution_error",
+      "why": "We blame character over circumstances.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Confirmation bias",
+      "creator": "Peter Wason",
+      "year": 1960,
+      "url": "https://en.wikipedia.org/wiki/Confirmation_bias",
+      "why": "Seeking evidence that supports what we already think.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The availability heuristic",
+      "creator": "Tversky and Kahneman",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/Availability_heuristic",
+      "why": "Judging likelihood by how easily examples come to mind.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Anchoring",
+      "creator": "Tversky and Kahneman",
+      "year": 1974,
+      "url": "https://en.wikipedia.org/wiki/Anchoring_effect",
+      "why": "How a first number shapes later estimates.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Priming",
+      "creator": "Meyer and Schvaneveldt",
+      "year": 1971,
+      "url": "https://en.wikipedia.org/wiki/Priming_(psychology)",
+      "why": "How exposure influences later responses.",
+      "added": "2026-12-05"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The mere-exposure effect",
+      "creator": "Robert Zajonc",
+      "year": 1968,
+      "url": "https://en.wikipedia.org/wiki/Mere-exposure_effect",
+      "why": "We tend to like what is familiar.",
+      "added": "2026-12-05"
+    }
+  ]
+}

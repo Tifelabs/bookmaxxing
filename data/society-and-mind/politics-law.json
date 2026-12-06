@@ -1,0 +1,49 @@
+{
+  "title": "Politics and Law",
+  "see": [
+    "economics",
+    "history",
+    "philosophy"
+  ],
+  "entries": [
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Federalist Papers",
+      "creator": "Hamilton, Madison, Jay",
+      "year": 1788,
+      "url": "https://www.gutenberg.org/ebooks/1404",
+      "why": "The argument for the US Constitution, from its authors.",
+      "added": "2026-10-27"
+    },
+    {
+      "section": "reading",
+      "type": "letter",
+      "title": "Letter from Birmingham Jail",
+      "creator": "Martin Luther King Jr.",
+      "year": 1963,
+      "url": "https://www.africa.upenn.edu/Articles_Gen/Letter_Birmingham.html",
+      "why": "A reply to critics who asked him to wait.",
+      "added": "2026-10-26"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Tragedy of the Commons",
+      "creator": "Garrett Hardin",
+      "year": 1968,
+      "url": "https://www.science.org/doi/10.1126/science.162.3859.1243",
+      "why": "Why shared resources get overused.",
+      "added": "2026-10-26"
+    },
+    {
+      "section": "watch",
+      "type": "archive",
+      "title": "Oyez",
+      "creator": "Chicago-Kent College of Law",
+      "url": "https://www.oyez.org/",
+      "why": "Audio and summaries of US Supreme Court cases.",
+      "added": "2026-10-26"
+    }
+  ]
+}
