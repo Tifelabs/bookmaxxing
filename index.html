@@ -1,222 +1,392 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>bookmaxxing.com — For Sale</title>
-<link rel="icon" type="image/gif" href="images/book3.gif">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
-<style>
-* { box-sizing: border-box; margin: 0; padding: 0; }
-body {
-  font-family: 'DM Sans', sans-serif;
-  background: #f4f1ea;
-  color: #1a1714;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-#hero {
-  width: calc(100% - 2rem);
-  max-width: 860px;
-  height: clamp(140px, 28vw, 220px);
-  position: relative;
-  overflow: hidden;
-  border-radius: 10px;
-  margin: clamp(1.5rem, 4vw, 2.5rem) auto 0;
-  background: #1a1714;
-}
-.slide {
-  position: absolute;
-  inset: 0;
-  background-size: cover;
-  background-position: center;
-  opacity: 0;
-  transition: opacity 1.4s ease-in-out;
-}
-.slide.active { opacity: 1; }
-#hero-overlay {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(to bottom, rgba(10,8,6,0.15), rgba(10,8,6,0.55));
-  z-index: 1;
-}
-#caption {
-  position: absolute;
-  bottom: 0.75rem;
-  left: 1rem;
-  font-size: 10px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: rgba(255,255,255,0.5);
-  z-index: 2;
-}
-.content {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  padding: clamp(1.75rem, 5vw, 2.5rem) 1.5rem clamp(3rem, 10vw, 6.5rem);
-  max-width: 860px;
-  width: 100%;
-}
-h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(2rem, 9vw, 4.5rem);
-  font-weight: 700;
-  line-height: 1.05;
-  margin-bottom: 0.85rem;
-}
-.sub { font-size: 16px; color: #6b665c; margin-bottom: 0.75rem; }
-.email a {
-  font-size: 16px;
-  color: #1a1714;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-.price {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(1.8rem, 6vw, 3rem);
-  font-weight: 700;
-  margin: 1.25rem 0 1rem;
-  letter-spacing: -0.01em;
-}
-.pills { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
-.pill {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  padding: 5px 15px;
-  font-size: 11px;
-  font-weight: 500;
-  border-radius: 25px;
-  overflow: hidden;
-  cursor: default;
-  transition: transform 0.2s;
-}
-.pill:hover { transform: translateY(-1px); }
-.pill::before {
-  content: '';
-  position: absolute;
-  top: 0; left: -100%;
-  width: 50%; height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.5), transparent);
-  transform: skewX(-25deg);
-  animation: shine 2.5s infinite;
-}
-@keyframes shine {
-  0%, 100% { left: -100%; }
-  50% { left: 100%; }
-}
-.pill-btc {
-  color: #333;
-  background: linear-gradient(145deg, #ffd700, #ffeb3b);
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1), inset 0 1px 3px rgba(255,255,255,0.4);
-}
-.pill-usdc {
-  color: #0d2a6e;
-  background: linear-gradient(145deg, #2979ff, #64b5f6);
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1), inset 0 1px 3px rgba(255,255,255,0.3);
-}
-.pill-usdc::before {
-  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.35), transparent);
-}
-
-/* ——— Thinker mark: fully fluid across all devices, no shrinking breakpoints ——— */
-.thinker-wrap {
-  position: absolute;
-  bottom: clamp(-6.5rem, -18vw, -2.5rem);
-  right: clamp(0.5rem, 2vw, 1rem);
-  width: clamp(120px, 30vw, 340px);
-  opacity: 0.9;
-  transition: opacity 0.25s ease, transform 0.25s ease;
-  pointer-events: none;
-}
-.thinker-wrap img {
-  width: 100%;
-  height: auto;
-  display: block;
-  border-radius: 8px;
-  filter: drop-shadow(0 6px 14px rgba(26,23,20,0.18));
-}
-.thinker-caption {
-  margin-top: 0.35rem;
-  font-size: clamp(8px, 2vw, 10px);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #8a847a;
-  text-align: right;
-  line-height: 1.3;
-  white-space: nowrap;
-}
-
-/* Hide the caption text on very small phones (it gets too cramped to read),
-   but the image itself keeps scaling fluidly with the clamp() above */
-@media (max-width: 380px) {
-  .thinker-caption { display: none; }
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bookmaxxing — Read more. Discover more. Think deeper.</title>
+  <meta name="description" content="A curated collection of books, essays, papers, films, courses, and archives for the endlessly curious.">
+  <meta name="theme-color" content="#fbf8f1">
+  <link rel="canonical" href="https://bookmaxxing.com/index.html">
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" type="application/rss+xml" title="Bookmaxxing: recently added" href="https://bookmaxxing.com/feed.xml">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%238a3b24'/%3E%3Ctext x='32' y='47' font-size='42' font-family='Georgia,serif' text-anchor='middle' fill='%23fbf8f1'%3EB%3C/text%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bookmaxxing — Read more. Discover more. Think deeper.">
+  <meta property="og:description" content="A curated collection of books, essays, papers, films, courses, and archives for the endlessly curious.">
+  <meta property="og:url" content="https://bookmaxxing.com/index.html">
+  <meta property="og:image" content="https://bookmaxxing.com/images/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script src="search.js" defer></script>
 </head>
-<body>
-<div id="hero">
-  <div id="hero-overlay"></div>
-  <div id="caption"></div>
-</div>
 
-<div class="content">
-  <h1>bookmaxxing.com</h1>
-  <p class="sub">This domain is for sale.</p>
-  <a class="email" href="mailto:tifelabs@gmail.com">tifelabs@gmail[dot]com</a>
-  <a href="https://x.com/tifyszn">Message me on X[dot]com</a>
-  <p class="price">$150,000 USD</p>
-  <div class="pills">
-    <span class="pill pill-btc"><img src="images/btc.svg" width="14" height="14" alt=""> Bitcoin</span>
-    <span class="pill pill-usdc"><img src="images/usdc.svg" width="14" height="14" alt=""> USDC</span>
-  </div>
+<body id="top">
 
-  <div class="thinker-wrap">
-    <img src="images/the_thinker.png" alt="The Thinker by Auguste Rodin" width="220" height="260">
-    <div class="thinker-caption">The Thinker · Rodin</div>
-  </div>
-</div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<script>
-const imgs = [
-  ['https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=1400&q=80', 'Ancient library'],
-  ['https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1400&q=80', 'Grand library'],
-  ['https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1400&q=80', 'Old books'],
-  ['https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=1400&q=80', 'Vintage reading'],
-  ['https://images.unsplash.com/photo-1568667256549-094345857637?auto=format&fit=crop&w=1400&q=80', 'Library shelves'],
-  ['https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=1400&q=80', 'Mythology'],
-  ['https://images.unsplash.com/photo-1614935151651-0bea6508db6b?auto=format&fit=crop&w=1400&q=80', 'Science'],
-  ['https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=1400&q=80', 'Mathematics'],
-  ['https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1400&q=80', 'Philosophy'],
-];
+  <aside class="reader-art" aria-hidden="true">
+    <img src="images/gigachad.webp" alt="" width="520" height="646" decoding="async">
+  </aside>
 
-const hero = document.getElementById('hero');
-const caption = document.getElementById('caption');
-const overlay = document.getElementById('hero-overlay');
-let cur = 0;
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Bookmaxxing</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html#contents">Subjects</a>
+        <a href="index.html#about">About</a>
+        <a href="https://github.com/tifelabs/bookmaxxing/issues/new">Submit a resource</a>
 
-const slides = imgs.map(([url, label], i) => {
-  const el = document.createElement('div');
-  el.className = 'slide' + (i === 0 ? ' active' : '');
-  el.style.backgroundImage = `url(${url})`;
-  hero.insertBefore(el, overlay);
-  return { el, label };
-});
+      </nav>
+    </div>
+  </header>
 
-caption.textContent = slides[0].label;
+  <main id="main" class="container" tabindex="-1">
+    <div class="intro">
+      <h1>Read more. Discover more. Think deeper.</h1>
+      <p>
+        A curated index of 894 resources across
+        30 subjects. Choose a subject to see its
+        books, essays, papers, and courses, or search everything.
+      </p>
+    </div>
 
-setInterval(() => {
-  slides[cur].el.classList.remove('active');
-  cur = (cur + 1) % slides.length;
-  slides[cur].el.classList.add('active');
-  caption.textContent = slides[cur].label;
-}, 3800);
-</script>
+    <form id="filters" class="filters" role="search" aria-label="Search all resources" hidden>
+      <div class="search-row">
+        <label for="q">Search</label>
+        <input id="q" name="q" type="search" placeholder="Titles, creators, topics" autocomplete="off" aria-controls="results">
+      </div>
+
+      <details class="filter-options">
+        <summary>Filter by subject or format</summary>
+        <div class="filter-fields">
+          <div class="field">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+              <option value="">All subjects</option>
+              <option value="astronomy">Astronomy</option>
+<option value="biology">Biology</option>
+<option value="chemistry">Chemistry</option>
+<option value="earth-science">Earth Science</option>
+<option value="mathematics">Mathematics</option>
+<option value="medicine">Medicine and Health</option>
+<option value="neuroscience">Neuroscience</option>
+<option value="physics">Physics</option>
+<option value="ai">Artificial Intelligence</option>
+<option value="computer-science">Computer Science</option>
+<option value="cryptography">Cryptography</option>
+<option value="engineering">Engineering</option>
+<option value="programming">Programming</option>
+<option value="anthropology">Anthropology</option>
+<option value="history">History</option>
+<option value="linguistics">Linguistics</option>
+<option value="literature">Literature</option>
+<option value="philosophy">Philosophy</option>
+<option value="poetry">Poetry</option>
+<option value="religion-mythology">Religion and Mythology</option>
+<option value="architecture-design">Architecture and Design</option>
+<option value="art">Art</option>
+<option value="film-photography">Film and Photography</option>
+<option value="music">Music</option>
+<option value="economics">Economics</option>
+<option value="politics-law">Politics and Law</option>
+<option value="psychology">Psychology</option>
+<option value="writing-craft">Writing and Craft</option>
+<option value="curiosities">Curiosities</option>
+<option value="living">The Art of Living</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="format">Format</label>
+            <select id="format" name="format">
+              <option value="">All formats</option>
+              <option value="books">Books and literature</option>
+<option value="articles">Articles and essays</option>
+<option value="blogs">Blogs and newsletters</option>
+<option value="papers">Research papers</option>
+<option value="watch">Watch and listen</option>
+<option value="courses">Courses</option>
+<option value="archives">Archives and collections</option>
+<option value="practice">Practice and tools</option>
+<option value="reference">Guides and reference</option>
+            </select>
+          </div>
+          <button id="clear" type="reset">Clear</button>
+        </div>
+      </details>
+
+      <p id="count" class="results-count" role="status" aria-atomic="true"></p>
+    </form>
+
+    <section id="results" class="results" aria-label="Search results" hidden>
+      <ul id="result-list" class="resource-list"></ul>
+    </section>
+
+    <nav id="contents" aria-label="Subjects">
+      <h2 class="contents-title">Subjects</h2>
+      <div class="collection-grid">
+
+      <div class="collection-group">
+        <h3>Natural sciences</h3>
+        <ul>
+
+            <li>
+              <a href="astronomy.html">Astronomy</a>
+              <span class="nav-count">4</span>
+            </li>
+
+            <li>
+              <a href="biology.html">Biology</a>
+              <span class="nav-count">4</span>
+            </li>
+
+            <li>
+              <a href="chemistry.html">Chemistry</a>
+              <span class="nav-count">4</span>
+            </li>
+
+            <li>
+              <a href="earth-science.html">Earth Science</a>
+              <span class="nav-count">3</span>
+            </li>
+
+            <li>
+              <a href="mathematics.html">Mathematics</a>
+              <span class="nav-count">100</span>
+            </li>
+
+            <li>
+              <a href="medicine.html">Medicine and Health</a>
+              <span class="nav-count">3</span>
+            </li>
+
+            <li>
+              <a href="neuroscience.html">Neuroscience</a>
+              <span class="nav-count">100</span>
+            </li>
+
+            <li>
+              <a href="physics.html">Physics</a>
+              <span class="nav-count">100</span>
+            </li>
+        </ul>
+      </div>
+
+      <div class="collection-group">
+        <h3>Technology</h3>
+        <ul>
+
+            <li>
+              <a href="ai.html">Artificial Intelligence</a>
+              <span class="nav-count">4</span>
+            </li>
+
+            <li>
+              <a href="computer-science.html">Computer Science</a>
+              <span class="nav-count">5</span>
+            </li>
+
+            <li>
+              <a href="cryptography.html">Cryptography</a>
+              <span class="nav-count">7</span>
+            </li>
+
+            <li>
+              <a href="engineering.html">Engineering</a>
+              <span class="nav-count">100</span>
+            </li>
+
+            <li>
+              <a href="programming.html">Programming</a>
+              <span class="nav-count">248</span>
+            </li>
+        </ul>
+      </div>
+
+      <div class="collection-group">
+        <h3>Humanities</h3>
+        <ul>
+
+            <li>
+              <a href="anthropology.html">Anthropology</a>
+              <span class="nav-count">3</span>
+            </li>
+
+            <li>
+              <a href="history.html">History</a>
+              <span class="nav-count">4</span>
+            </li>
+
+            <li>
+              <a href="linguistics.html">Linguistics</a>
+              <span class="nav-count">4</span>
+            </li>
+
+            <li>
+              <a href="literature.html">Literature</a>
+              <span class="nav-count">7</span>
+            </li>
+
+            <li>
+              <a href="philosophy.html">Philosophy</a>
+              <span class="nav-count">6</span>
+            </li>
+
+            <li>
+              <a href="poetry.html">Poetry</a>
+              <span class="nav-count">4</span>
+            </li>
+
+            <li>
+              <a href="religion-mythology.html">Religion and Mythology</a>
+              <span class="nav-count">3</span>
+            </li>
+        </ul>
+      </div>
+
+      <div class="collection-group">
+        <h3>Arts</h3>
+        <ul>
+
+            <li>
+              <a href="architecture-design.html">Architecture and Design</a>
+              <span class="nav-count">50</span>
+            </li>
+
+            <li>
+              <a href="art.html">Art</a>
+              <span class="nav-count">50</span>
+            </li>
+
+            <li>
+              <a href="film-photography.html">Film and Photography</a>
+              <span class="nav-count">50</span>
+            </li>
+
+            <li>
+              <a href="music.html">Music</a>
+              <span class="nav-count">3</span>
+            </li>
+        </ul>
+      </div>
+
+      <div class="collection-group">
+        <h3>Society and mind</h3>
+        <ul>
+
+            <li>
+              <a href="economics.html">Economics</a>
+              <span class="nav-count">4</span>
+            </li>
+
+            <li>
+              <a href="politics-law.html">Politics and Law</a>
+              <span class="nav-count">4</span>
+            </li>
+
+            <li>
+              <a href="psychology.html">Psychology</a>
+              <span class="nav-count">4</span>
+            </li>
+
+            <li>
+              <a href="writing-craft.html">Writing and Craft</a>
+              <span class="nav-count">4</span>
+            </li>
+        </ul>
+      </div>
+
+      <div class="collection-group">
+        <h3>Life</h3>
+        <ul>
+
+            <li>
+              <a href="curiosities.html">Curiosities</a>
+              <span class="nav-count">7</span>
+            </li>
+
+            <li>
+              <a href="living.html">The Art of Living</a>
+              <span class="nav-count">5</span>
+            </li>
+        </ul>
+      </div>
+      </div>
+    </nav>
+
+
+    <section id="recent" class="recent-section" aria-labelledby="recent-title">
+      <div class="section-heading">
+        <h2 id="recent-title">Recently added</h2>
+        <a href="feed.xml">RSS feed</a>
+      </div>
+      <ul class="recent-list">
+
+          <li>
+            <a href="mathematics.html#entry-mathematics-32">A Course of Pure Mathematics</a>
+            <span class="muted">Mathematics</span>
+          </li>
+
+          <li>
+            <a href="engineering.html#entry-engineering-66">A Critical Analysis of Crack Propagation Laws</a>
+            <span class="muted">Engineering</span>
+          </li>
+
+          <li>
+            <a href="neuroscience.html#entry-neuroscience-71">A Default Mode of Brain Function</a>
+            <span class="muted">Neuroscience</span>
+          </li>
+
+          <li>
+            <a href="physics.html#entry-physics-19">A Dynamical Theory of the Electromagnetic Field</a>
+            <span class="muted">Physics</span>
+          </li>
+
+          <li>
+            <a href="mathematics.html#entry-mathematics-26">A First Course in Linear Algebra</a>
+            <span class="muted">Mathematics</span>
+          </li>
+
+          <li>
+            <a href="mathematics.html#entry-mathematics-70">A Formal Proof of the Kepler Conjecture</a>
+            <span class="muted">Mathematics</span>
+          </li>
+
+          <li>
+            <a href="neuroscience.html#entry-neuroscience-56">A Logical Calculus of the Ideas Immanent in Nervous Activity</a>
+            <span class="muted">Neuroscience</span>
+          </li>
+
+          <li>
+            <a href="physics.html#entry-physics-74">A Model of Leptons</a>
+            <span class="muted">Physics</span>
+          </li>
+      </ul>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <p>Bookmaxxing is a collection for the endlessly curious: books, essays, papers, courses, films, and archives gathered across fields of knowledge.</p>
+      <ul>
+        <li>Lasting value over what is trending.</li>
+        <li>Free to read or watch where possible.</li>
+        <li>A short explanation of why each resource is worth exploring.</li>
+        <li>No accounts, ads, or personalized rankings.</li>
+      </ul>
+      <p>Some links lead to publisher or reference pages rather than free full texts. Access and reuse rights depend on the original source.</p>
+    </section>
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Bookmaxxing</strong>. For the endlessly curious.</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="https://github.com/tifelabs/bookmaxxing/issues/new">Submit a resource</a>
+
+        <a href="feed.xml">RSS</a>
+        <a href="#top">Back to top ↑</a>
+      </nav>
+      <p class="meta">© 2026 Bookmaxxing. Linked works belong to their respective creators.</p>
+    </div>
+  </footer>
 </body>
 </html>
