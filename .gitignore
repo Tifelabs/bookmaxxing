@@ -1,2 +1,24 @@
+# Environment variables
 .env
-bookmaxxing
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# OS files
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Security audit reports
+/security-report.json
+/security-report.sarif
