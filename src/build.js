@@ -1,0 +1,697 @@
+"use strict";
+
+const fs = require("node:fs");
+const path = require("node:path");
+const crypto = require("node:crypto");
+
+const {
+  ROOT,
+  SECTION_LABELS,
+  FORMAT_LABELS,
+  isObject,
+  isText,
+  isHttpUrl,
+  readJson,
+  loadCatalog
+} = require("./data.js");
+
+const OUTPUT = path.join(ROOT, "dist");
+
+function escape(value) {
+  return String(value ?? "").replace(/[&<>"']/gu, character => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  })[character]);
+}
+
+function xml(value) {
+  return escape(String(value ?? "").replace(
+    /[\u0000-\u0008\u000b\u000c\u000e-\u001f]/gu,
+    ""
+  ));
+}
+
+function readSite() {
+  const site = readJson(path.join(ROOT, "config", "site.json"));
+
+  if (!isObject(site)) {
+    throw new Error("config/site.json must contain an object.");
+  }
+
+  for (const field of ["title", "tagline", "description"]) {
+    if (!isText(site[field])) {
+      throw new Error(`config/site.json: missing "${field}"`);
+    }
+  }
+
+  if (!isHttpUrl(site.url)) {
+    throw new Error("config/site.json: invalid site URL");
+  }
+
+  const base = new URL(site.url);
+
+  if (base.search || base.hash) {
+    throw new Error("Site URL must not contain a query or fragment.");
+  }
+
+  if (!base.pathname.endsWith("/")) base.pathname += "/";
+
+  for (const field of ["github", "support", "kofi"]) {
+    if (site[field] && !isHttpUrl(site[field])) {
+      throw new Error(`config/site.json: invalid "${field}" URL`);
+    }
+  }
+
+  const github = site.github
+    ? site.github.replace(/\/+$/u, "")
+    : "";
+
+  const donate = isObject(site.donate) ? site.donate : {};
+  const evmAddress = /^0x[0-9a-fA-F]{40}$/u;
+  const EVM_NETWORKS = new Set([
+    "ethereum",
+    "base",
+    "arbitrum",
+    "optimism",
+    "polygon"
+  ]);
+
+  // A Solana address is 32 bytes written in base58.
+  const BASE58 =
+    "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz";
+
+  const isSolanaAddress = value => {
+    if (!/^[1-9A-HJ-NP-Za-km-z]{32,44}$/u.test(value)) return false;
+
+    let number = 0n;
+
+    for (const character of value) {
+      number = number * 58n + BigInt(BASE58.indexOf(character));
+    }
+
+    const hex = number.toString(16);
+    const bytes = Math.ceil(hex.length / 2);
+    const leadingZeros = value.match(/^1*/u)[0].length;
+
+    return bytes + leadingZeros === 32;
+  };
+
+  const network = String(donate.usdcNetwork || "Ethereum").trim();
+  const networkKey = network.toLowerCase();
+  const isSolana = networkKey === "solana";
+
+  if (!isSolana && !EVM_NETWORKS.has(networkKey)) {
+    throw new Error(
+      `config/site.json: donate.usdcNetwork "${network}" is not supported. ` +
+      "Use Solana, Ethereum, Base, Arbitrum, Optimism, or Polygon."
+    );
+  }
+
+  if (donate.ethAddress && !evmAddress.test(donate.ethAddress)) {
+    throw new Error(
+      "config/site.json: donate.ethAddress is not a valid Ethereum " +
+      "address (0x followed by 40 hexadecimal characters)."
+    );
+  }
+
+  if (donate.usdcAddress) {
+    const valid = isSolana
+      ? isSolanaAddress(donate.usdcAddress)
+      : evmAddress.test(donate.usdcAddress);
+
+    if (!valid) {
+      throw new Error(
+        isSolana
+          ? "config/site.json: donate.usdcAddress is not a valid Solana " +
+            "address (32 bytes, base58, usually 43 or 44 characters)."
+          : "config/site.json: donate.usdcAddress is not a valid " +
+            "Ethereum-style address (0x followed by 40 hexadecimal characters)."
+      );
+    }
+  }
+
+  // "verses" is a list. A single "verse" object still works.
+  const rawVerses = Array.isArray(site.verses)
+    ? site.verses
+    : isObject(site.verse)
+      ? [site.verse]
+      : [];
+
+  const verses = rawVerses.map((item, index) => {
+    if (!isObject(item) || !item.text || !item.reference) {
+      throw new Error(
+        `config/site.json: verses[${index}] needs both "text" and "reference".`
+      );
+    }
+
+    return {
+      text: String(item.text),
+      reference: String(item.reference),
+      version: String(item.version || "KJV")
+    };
+  });
+
+  const seconds = Number(site.verseIntervalSeconds ?? 8);
+
+  if (!Number.isFinite(seconds) || seconds < 4 || seconds > 60) {
+    throw new Error(
+      'config/site.json: "verseIntervalSeconds" must be between 4 and 60.'
+    );
+  }
+
+  const author = isObject(site.author) ? site.author : {};
+
+  if (author.url && !isHttpUrl(author.url)) {
+    throw new Error('config/site.json: invalid "author.url"');
+  }
+
+  const eth = donate.ethAddress || "";
+
+  return {
+    ...site,
+    base: base.href,
+    submit: github ? `${github}/issues/new` : "",
+    support: site.support || site.kofi || "",
+    verses,
+    verseInterval: seconds * 1000,
+    eth,
+    // Ethereum-style networks can share the ETH address. Solana never
+    // does, so a Solana USDC address must always be set explicitly.
+    usdc: donate.usdcAddress || (isSolana ? "" : eth),
+    usdcNetwork: isSolana
+      ? "Solana"
+      : network.charAt(0).toUpperCase() + network.slice(1).toLowerCase(),
+    author: {
+      name: author.name || site.title,
+      url: author.url || ""
+    }
+  };
+}
+
+function renderVerse(site) {
+  const verses = site.verses;
+
+  if (!verses.length) return "";
+
+  const link = verse =>
+    "https://www.biblegateway.com/passage/?search=" +
+    `${encodeURIComponent(verse.reference)}&version=${encodeURIComponent(verse.version)}`;
+
+  const slides = verses.map((verse, index) => `
+        <figure class="verse-slide${index === 0 ? " is-active" : ""}">
+          <blockquote>
+            <p>${escape(verse.text)}</p>
+          </blockquote>
+          <figcaption>
+            <a href="${escape(link(verse))}" rel="noopener">${escape(verse.reference)}</a>
+            (${escape(verse.version)})
+          </figcaption>
+        </figure>`).join("");
+
+  const controls = verses.length > 1 ? `
+      <div class="verse-controls" hidden>
+        ${verses.map((verse, index) => `<button class="verse-dot" type="button" aria-label="Show ${escape(verse.reference)}"${index === 0 ? ' aria-current="true"' : ""}></button>`).join("\n        ")}
+        <button class="verse-pause" type="button">Pause</button>
+      </div>` : "";
+
+  return `
+      <div class="verse" id="verses" role="group" aria-label="Verses" data-interval="${site.verseInterval}">
+        <div class="verse-stage">${slides}
+        </div>${controls}
+      </div>`;
+}
+
+function renderDonate(site) {
+  const pills = [];
+  const wallets = [];
+
+  if (site.kofi) {
+    pills.push(
+      `<a class="donate-button donate-button--large" href="${escape(site.kofi)}" rel="noopener">☕ Ko-fi</a>`
+    );
+  }
+
+  if (site.eth) {
+    pills.push(
+      `<a class="donate-button donate-button--large" href="#wallet-eth" data-copy="${escape(site.eth)}" aria-label="Copy ETH address">Ξ ETH</a>`
+    );
+    wallets.push(`
+        <div class="wallet" id="wallet-eth">
+          <dt>ETH <span class="muted">on Ethereum</span></dt>
+          <dd><code>${escape(site.eth)}</code></dd>
+        </div>`);
+  }
+
+  if (site.usdc) {
+    pills.push(
+      `<a class="donate-button donate-button--large" href="#wallet-usdc" data-copy="${escape(site.usdc)}" aria-label="Copy USDC address on ${escape(site.usdcNetwork)}">$ USDC on ${escape(site.usdcNetwork)}</a>`
+    );
+    wallets.push(`
+        <div class="wallet" id="wallet-usdc">
+          <dt>USDC <span class="muted">on ${escape(site.usdcNetwork)}</span></dt>
+          <dd><code>${escape(site.usdc)}</code></dd>
+        </div>`);
+  }
+
+  if (!pills.length) return "";
+
+  return `
+    <section id="support" class="support" aria-labelledby="support-title">
+      <h2 id="support-title">Support ${escape(site.title)}</h2>
+
+      <p>
+        ${escape(site.title)} has no ads, accounts, or tracking.
+        If it has been useful to you, you can help keep it going.
+      </p>
+
+      <div class="pill-row">
+        ${pills.join("\n        ")}
+      </div>
+
+      ${wallets.length ? `
+      <dl class="wallets">${wallets.join("")}
+      </dl>
+
+      <p class="meta">
+        Crypto gifts are final. Send only on the network shown${
+          site.usdc && site.usdcNetwork === "Solana"
+            ? " (when sending USDC from an exchange, choose Solana as the network)"
+            : ""
+        }, and check the address before you send.
+      </p>` : ""}
+
+      <p id="copy-status" class="visually-hidden" role="status" aria-live="polite"></p>
+    </section>`;
+}
+
+function renderEntry(entry) {
+  const metadata = [
+    entry.creator,
+    entry.year,
+    entry.type.replace(/-/gu, " ")
+  ].filter(value => value !== undefined && value !== "");
+
+  const archive = entry.archive
+    ? `<a class="archive-link" href="${escape(entry.archive)}">Archived copy</a>`
+    : "";
+
+  const image = entry.image
+    ? `
+      <img
+        class="resource-image"
+        src="${escape(entry.image)}"
+        alt="${escape(entry.alt)}"
+        loading="lazy"
+        decoding="async"
+      >`
+    : "";
+
+  const tags = entry.tags?.length
+    ? `<p class="tags">${entry.tags.map(escape).join(" · ")}</p>`
+    : "";
+
+  return `
+    <li
+      id="${escape(entry.anchor)}"
+      class="resource"
+      data-format="${escape(entry.format)}"
+    >
+      <a class="resource-title" href="${escape(entry.url)}">${escape(entry.title)}</a>
+      <p class="resource-meta">${metadata.map(escape).join(" · ")}</p>
+      <p class="resource-why">${escape(entry.why)}</p>
+      ${tags}
+      ${archive}
+      ${image}
+    </li>`;
+}
+
+function recentEntries(entries) {
+  const today = new Date().toISOString().slice(0, 10);
+  const seen = new Set();
+
+  return entries
+    .filter(entry => entry.added && entry.added <= today)
+    .sort((a, b) =>
+      b.added.localeCompare(a.added) ||
+      a.title.localeCompare(b.title, "en")
+    )
+    .filter(entry => {
+      const key = new URL(entry.url).href;
+
+      if (seen.has(key)) return false;
+
+      seen.add(key);
+      return true;
+    });
+}
+
+function renderFeed(site, entries) {
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>${xml(site.title)}: recently added</title>
+    <link>${xml(site.base)}</link>
+    <description>${xml(site.description)}</description>
+    <language>en</language>
+    ${entries.slice(0, 30).map(entry => {
+      const guid = crypto
+        .createHash("sha256")
+        .update(new URL(entry.url).href)
+        .digest("hex");
+
+      const date = new Date(
+        `${entry.added}T00:00:00Z`
+      ).toUTCString();
+
+      return `
+      <item>
+        <title>${xml(entry.title)}</title>
+        <link>${xml(entry.url)}</link>
+        <guid isPermaLink="false">urn:sha256:${guid}</guid>
+        <pubDate>${xml(date)}</pubDate>
+        <description>${xml(`${entry.why} — ${entry.subjectTitle}`)}</description>
+      </item>`;
+    }).join("\n")}
+  </channel>
+</rss>
+`;
+}
+
+const pageUrl = id => `${id}.html`;
+
+function renderContents(catalog) {
+  return catalog.groups.map(group => {
+    const subjects = catalog.subjects.filter(
+      subject => subject.group === group.id
+    );
+
+    return `
+      <div class="collection-group">
+        <h3>${escape(group.title)}</h3>
+        <ul>
+          ${subjects.map(subject => `
+            <li>
+              <a href="${pageUrl(subject.id)}">${escape(subject.title)}</a>
+              <span class="nav-count">${subject.entries.length}</span>
+            </li>`).join("\n")}
+        </ul>
+      </div>`;
+  }).join("\n");
+}
+
+function renderRecent(entries) {
+  if (!entries.length) return "";
+
+  return `
+    <section id="recent" class="recent-section" aria-labelledby="recent-title">
+      <div class="section-heading">
+        <h2 id="recent-title">Recently added</h2>
+        <a href="feed.xml">RSS feed</a>
+      </div>
+      <ul class="recent-list">
+        ${entries.slice(0, 8).map(entry => `
+          <li>
+            <a href="${pageUrl(entry.subject)}#${escape(entry.anchor)}">${escape(entry.title)}</a>
+            <span class="muted">${escape(entry.subjectTitle)}</span>
+          </li>`).join("\n")}
+      </ul>
+    </section>`;
+}
+
+function renderSubjectBody(subject, entries, catalog, index) {
+  const sections = Object.entries(SECTION_LABELS)
+    .map(([key, label]) => {
+      const matching = entries.filter(entry => entry.section === key);
+
+      if (!matching.length) return "";
+
+      return `
+        <section class="resource-group" aria-labelledby="group-${key}">
+          <h2 id="group-${key}">${escape(label)}</h2>
+          <ul class="resource-list">
+            ${matching.map(renderEntry).join("\n")}
+          </ul>
+        </section>`;
+    })
+    .join("\n");
+
+  const jump = Object.entries(SECTION_LABELS)
+    .filter(([key]) => entries.some(entry => entry.section === key))
+    .map(([key, label]) => `<a href="#group-${key}">${escape(label)}</a>`)
+    .join(" · ");
+
+  const related = subject.see.length
+    ? `<p class="see">Related: ${subject.see.map(id =>
+        `<a href="${pageUrl(id)}">${escape(catalog.byId.get(id).title)}</a>`
+      ).join(" · ")}</p>`
+    : "";
+
+  const previous = catalog.subjects[index - 1];
+  const next = catalog.subjects[index + 1];
+
+  const neighbours = `
+    <nav class="subject-nav" aria-label="More subjects">
+      ${previous
+        ? `<a rel="prev" href="${pageUrl(previous.id)}">← ${escape(previous.title)}</a>`
+        : "<span></span>"}
+      <a href="index.html#contents">All subjects</a>
+      ${next
+        ? `<a rel="next" href="${pageUrl(next.id)}">${escape(next.title)} →</a>`
+        : "<span></span>"}
+    </nav>`;
+
+  return { sections, jump, related, neighbours };
+}
+
+function build() {
+  const catalog = loadCatalog();
+  const site = readSite();
+
+  if (process.argv.includes("--validate")) {
+    console.log(
+      `Valid: ${catalog.subjects.length} subjects, ` +
+      `${catalog.entries.length} entries.`
+    );
+    return;
+  }
+
+  const recent = recentEntries(catalog.entries);
+  const availableFormats = new Set(
+    catalog.entries.map(entry => entry.format)
+  );
+  const hasOg = fs.existsSync(path.join(ROOT, "images", "og.png"));
+
+  const read = name => fs.readFileSync(path.join(__dirname, name), "utf8");
+  const homeTemplate = read("template.html");
+  const subjectTemplate = read("subject.html");
+
+  const submit = site.submit
+    ? `<a href="${escape(site.submit)}">Submit a resource</a>`
+    : "";
+  const donateSection = renderDonate(site);
+
+  const supportHref = donateSection
+    ? "index.html#support"
+    : site.support;
+
+  const support = supportHref
+    ? `<a href="${escape(supportHref)}">Support</a>`
+    : "";
+
+  const supportButton = supportHref
+    ? `<a class="donate-button" href="${escape(supportHref)}">Support</a>`
+    : "";
+
+  const head = (title, description, file, script) => `
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${escape(title)}</title>
+  <meta name="description" content="${escape(description)}">
+  <meta name="theme-color" content="#fbf8f1">
+  <link rel="canonical" href="${escape(new URL(file, site.base).href)}">
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" type="application/rss+xml" title="${escape(site.title)}: recently added" href="${escape(new URL("feed.xml", site.base).href)}">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%238a3b24'/%3E%3Ctext x='32' y='47' font-size='42' font-family='Georgia,serif' text-anchor='middle' fill='%23fbf8f1'%3EB%3C/text%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="${escape(title)}">
+  <meta property="og:description" content="${escape(description)}">
+  <meta property="og:url" content="${escape(new URL(file, site.base).href)}">
+  ${hasOg ? `<meta property="og:image" content="${escape(new URL("images/og.png", site.base).href)}">
+  <meta name="twitter:card" content="summary_large_image">` : `<meta name="twitter:card" content="summary">`}
+  ${script ? '<script src="search.js" defer></script>\n  <script src="support.js" defer></script>\n  <script src="verse.js" defer></script>' : ""}`;
+
+  const banner = `
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <aside class="reader-art" aria-hidden="true">
+    <img src="images/gigachad.webp" alt="" width="520" height="646" decoding="async">
+  </aside>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="images/logo.webp" alt="${escape(site.title)}" width="628" height="73" decoding="async"></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html#contents">Subjects</a>
+        <a href="index.html#about">About</a>
+        ${submit}
+        ${supportButton}
+      </nav>
+    </div>
+  </header>`;
+
+  const footer = `
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>${escape(site.title)}</strong>. For the endlessly curious.</p>
+      <p class="made-by">Made with <span role="img" aria-label="love">❤️</span> by ${site.author.url ? `<a href="${escape(site.author.url)}" rel="noopener">${escape(site.author.name)}</a>` : escape(site.author.name)}</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        ${submit}
+        ${support}
+        <a href="feed.xml">RSS</a>
+        <a href="#top">Back to top ↑</a>
+      </nav>
+      <p class="meta">© ${new Date().getUTCFullYear()} ${escape(site.title)}. Linked works belong to their respective creators.</p>
+    </div>
+  </footer>`;
+
+  const fill = (template, values) =>
+    template.replace(/\{\{([A-Z_]+)\}\}/gu, (_, key) => {
+      if (!Object.hasOwn(values, key)) {
+        throw new Error(`Unknown template placeholder: ${key}`);
+      }
+
+      return values[key];
+    });
+
+  const verseHtml = renderVerse(site);
+
+  // A missing placeholder would otherwise fail silently.
+  for (const [key, html, what] of [
+    ["VERSE", verseHtml, "the verses"],
+    ["DONATE", donateSection, "the support section"]
+  ]) {
+    if (html && !homeTemplate.includes(`{{${key}}}`)) {
+      throw new Error(
+        `src/template.html is missing {{${key}}}, so ${what} would not ` +
+        "appear. Add it back, or use the template.html that came with this build."
+      );
+    }
+  }
+
+  fs.rmSync(OUTPUT, { recursive: true, force: true });
+  fs.mkdirSync(OUTPUT, { recursive: true });
+
+  // Home page
+  const homeTitle = `${site.title} — ${site.tagline}`;
+
+  fs.writeFileSync(path.join(OUTPUT, "index.html"), fill(homeTemplate, {
+    HEAD: head(homeTitle, site.description, "index.html", true),
+    BANNER: banner,
+    FOOTER: footer,
+    TITLE: escape(site.title),
+    TAGLINE: escape(site.tagline),
+    RESOURCE_COUNT: catalog.entries.length.toLocaleString("en-US"),
+    SUBJECT_COUNT: String(catalog.subjects.length),
+    CONTENTS: renderContents(catalog),
+    RECENT: renderRecent(recent),
+    DONATE: donateSection,
+    VERSE: verseHtml,
+    SUBJECT_OPTIONS: catalog.subjects.map(subject =>
+      `<option value="${escape(subject.id)}">${escape(subject.title)}</option>`
+    ).join("\n"),
+    FORMAT_OPTIONS: Object.entries(FORMAT_LABELS)
+      .filter(([key]) => availableFormats.has(key))
+      .map(([key, label]) =>
+        `<option value="${escape(key)}">${escape(label)}</option>`
+      ).join("\n")
+  }));
+
+  // One page per subject
+  catalog.subjects.forEach((subject, index) => {
+    const entries = catalog.entries.filter(
+      entry => entry.subject === subject.id
+    );
+    const group = catalog.groups.find(item => item.id === subject.group);
+    const body = renderSubjectBody(subject, entries, catalog, index);
+
+    const description =
+      `${entries.length} curated resources on ${subject.title}: ` +
+      `books, articles, papers, courses and more.`;
+
+    fs.writeFileSync(
+      path.join(OUTPUT, pageUrl(subject.id)),
+      fill(subjectTemplate, {
+        HEAD: head(`${subject.title} — ${site.title}`, description, pageUrl(subject.id), false),
+        BANNER: banner,
+        FOOTER: footer,
+        SUBJECT_ID: escape(subject.id),
+        SUBJECT_TITLE: escape(subject.title),
+        GROUP_TITLE: escape(group ? group.title : ""),
+        COUNT: String(entries.length),
+        JUMP: body.jump,
+        SECTIONS: body.sections,
+        RELATED: body.related,
+        NEIGHBOURS: body.neighbours
+      })
+    );
+  });
+
+  // Search index, loaded on demand by search.js
+  fs.writeFileSync(
+    path.join(OUTPUT, "search-index.json"),
+    JSON.stringify(catalog.entries.map(entry => ({
+      t: entry.title,
+      c: entry.creator || "",
+      y: entry.year === undefined ? "" : String(entry.year),
+      k: entry.type,
+      f: entry.format,
+      s: entry.subject,
+      n: entry.subjectTitle,
+      w: entry.why,
+      u: entry.url,
+      a: entry.anchor
+    })))
+  );
+
+  fs.writeFileSync(path.join(OUTPUT, "feed.xml"), renderFeed(site, recent));
+
+  for (const file of ["style.css", "search.js", "support.js", "verse.js"]) {
+    fs.copyFileSync(path.join(__dirname, file), path.join(OUTPUT, file));
+  }
+
+  const images = path.join(ROOT, "images");
+
+  if (fs.existsSync(images)) {
+    fs.cpSync(images, path.join(OUTPUT, "images"), { recursive: true });
+  }
+
+  const urls = [
+    "index.html",
+    ...catalog.subjects.map(subject => pageUrl(subject.id))
+  ].map(file => `  <url>\n    <loc>${xml(new URL(file === "index.html" ? "" : file, site.base).href)}</loc>\n  </url>`);
+
+  fs.writeFileSync(
+    path.join(OUTPUT, "sitemap.xml"),
+    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`
+  );
+
+  fs.writeFileSync(
+    path.join(OUTPUT, "robots.txt"),
+    `User-agent: *\nAllow: /\n\nSitemap: ${new URL("sitemap.xml", site.base).href}\n`
+  );
+
+  console.log(
+    `Built dist/: home + ${catalog.subjects.length} subject pages, ` +
+    `${catalog.entries.length} entries.`
+  );
+}
+
+try {
+  build();
+} catch (error) {
+  console.error(error.message);
+  process.exitCode = 1;
+}

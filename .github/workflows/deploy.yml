@@ -1,0 +1,149 @@
+
+name: Build and Deploy Bookmaxxing
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bookmaxxing-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+
+  # ==========================================
+  # 1. BUILD AND TEST
+  # ==========================================
+  build:
+    name: Validate, Test and Build
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: read
+      pages: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Validate data
+        run: npm run validate
+
+      - name: Run tests
+        run: npm test
+
+      - name: Build production website
+        run: npm run build
+
+      - name: Copy custom domain
+        run: cp CNAME dist/CNAME
+
+      - name: Upload build for security scanning
+        uses: actions/upload-artifact@v4
+        with:
+          name: bookmaxxing-dist
+          path: dist/
+          retention-days: 1
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+  # ==========================================
+  # 2. SECURITY AUDIT
+  # ==========================================
+  security:
+    name: Security Audit
+    runs-on: ubuntu-latest
+
+    needs: build
+    if: always()
+
+    permissions:
+      contents: read
+      security-events: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 22
+
+      - name: Download production build
+        if: needs.build.result == 'success'
+        uses: actions/download-artifact@v4
+        with:
+          name: bookmaxxing-dist
+          path: dist/
+
+      - name: Run Bookmaxxing security audit
+        id: audit
+        run: node scripts/security-audit.js
+
+      - name: Upload security reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bookmaxxing-security-reports
+          path: |
+            security-report.json
+            security-report.sarif
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: Upload SARIF to GitHub Code Scanning
+        if: always() && github.event_name != 'pull_request' && hashFiles('security-report.sarif') != ''
+        uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: security-report.sarif
+          category: bookmaxxing-security-auditor
+
+  # ==========================================
+  # 3. DEPLOY
+  # ==========================================
+  deploy:
+    name: Deploy to GitHub Pages
+    runs-on: ubuntu-latest
+
+    needs:
+      - build
+      - security
+
+    if: github.event_name != 'pull_request' && needs.build.result == 'success' && needs.security.result == 'success'
+
+    permissions:
+      pages: write
+      id-token: write
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

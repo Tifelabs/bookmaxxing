@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>{{HEAD}}
+</head>
+
+<body id="top">
+  {{BANNER}}
+
+  <main id="main" class="container" tabindex="-1">
+    <div class="intro">
+      <h1>{{TAGLINE}}</h1>
+      <p>
+        A curated index of {{RESOURCE_COUNT}} resources across
+        {{SUBJECT_COUNT}} subjects. Choose a subject to see its
+        books, essays, papers, and courses, or search everything.
+      </p>
+
+      {{VERSE}}
+    </div>
+
+    <form id="filters" class="filters" role="search" aria-label="Search all resources" hidden>
+      <div class="search-row">
+        <label for="q">Search</label>
+        <input id="q" name="q" type="search" placeholder="Titles, creators, topics" autocomplete="off" aria-controls="results">
+      </div>
+
+      <details class="filter-options">
+        <summary>Filter by subject or format</summary>
+        <div class="filter-fields">
+          <div class="field">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+              <option value="">All subjects</option>
+              {{SUBJECT_OPTIONS}}
+            </select>
+          </div>
+          <div class="field">
+            <label for="format">Format</label>
+            <select id="format" name="format">
+              <option value="">All formats</option>
+              {{FORMAT_OPTIONS}}
+            </select>
+          </div>
+          <button id="clear" type="reset">Clear</button>
+        </div>
+      </details>
+
+      <p id="count" class="results-count" role="status" aria-atomic="true"></p>
+    </form>
+
+    <section id="results" class="results" aria-label="Search results" hidden>
+      <ul id="result-list" class="resource-list"></ul>
+    </section>
+
+    <nav id="contents" aria-label="Subjects">
+      <h2 class="contents-title">Subjects</h2>
+      <div class="collection-grid">
+        {{CONTENTS}}
+      </div>
+    </nav>
+
+    {{RECENT}}
+
+    <section id="about" class="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <p>{{TITLE}} is a collection for the endlessly curious: books, essays, papers, courses, films, and archives gathered across fields of knowledge.</p>
+      <ul>
+        <li>Lasting value over what is trending.</li>
+        <li>Free to read or watch where possible.</li>
+        <li>A short explanation of why each resource is worth exploring.</li>
+        <li>No accounts, ads, or personalized rankings.</li>
+      </ul>
+      <p>Some links lead to publisher or reference pages rather than free full texts. Access and reuse rights depend on the original source.</p>
+    </section>
+
+    {{DONATE}}
+  </main>
+
+  {{FOOTER}}
+</body>
+</html>
