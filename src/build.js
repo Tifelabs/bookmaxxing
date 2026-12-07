@@ -466,6 +466,191 @@ function renderSubjectBody(subject, entries, catalog, index) {
   return { sections, jump, related, neighbours };
 }
 
+const X_FILE = path.join(ROOT, "data", "_x-bangers.json");
+
+function loadXCollection() {
+  if (!fs.existsSync(X_FILE)) return null;
+
+  let raw;
+
+  try {
+    raw = JSON.parse(fs.readFileSync(X_FILE, "utf8"));
+  } catch (error) {
+    throw new Error(
+      `collections/x-bangers.json is not valid JSON: ${error.message}`
+    );
+  }
+
+  const hosts = new Set([
+    "x.com",
+    "www.x.com",
+    "twitter.com",
+    "www.twitter.com",
+    "mobile.twitter.com"
+  ]);
+
+  const errors = [];
+  const seen = new Set();
+  const entries = [];
+  const drafts = [];
+
+  (Array.isArray(raw.entries) ? raw.entries : []).forEach((item, index) => {
+    const at = `collections/x-bangers.json, entry ${index + 1}`;
+
+    if (!isObject(item)) {
+      errors.push(`${at}: must be an object`);
+      return;
+    }
+
+    const author = String(item.author || "").trim();
+    const title = String(item.title || "").trim();
+    const link = String(item.url || item.link || "").trim();
+    const kind = item.kind || "article";
+
+    if (!author) errors.push(`${at}: missing "author"`);
+    if (!title) errors.push(`${at}: missing "title"`);
+
+    let url = "";
+    let handle = "";
+
+    try {
+      const parsed = new URL(link);
+      const match = parsed.pathname.match(
+        /^\/([A-Za-z0-9_]{1,15})\/status\/(\d+)\/?$/u
+      );
+
+      if (!hosts.has(parsed.hostname) || !match) throw new Error("bad link");
+
+      // Drop tracking parameters such as ?s=20&a=...
+      handle = match[1];
+      url = `https://x.com/${match[1]}/status/${match[2]}`;
+    } catch {
+      errors.push(
+        `${at}: "url" must be a link to a post, like https://x.com/name/status/123`
+      );
+    }
+
+    if (!["article", "screenshot"].includes(kind)) {
+      errors.push(`${at}: "kind" must be "article" or "screenshot"`);
+    }
+
+    let image = "";
+
+    if (kind === "screenshot") {
+      image = String(item.image || "").trim();
+
+      if (!/^images\/x\/[\w.-]+$/u.test(image) && !isHttpUrl(image)) {
+        errors.push(
+          `${at}: screenshots need an "image" like images/x/name.png`
+        );
+      }
+
+      if (!item.alt) {
+        errors.push(`${at}: screenshots need "alt" text describing the image`);
+      }
+    }
+
+    if (url) {
+      if (seen.has(url)) errors.push(`${at}: duplicate of an earlier entry`);
+      seen.add(url);
+    }
+
+    const entry = {
+      author,
+      title,
+      url,
+      handle,
+      kind,
+      image,
+      alt: String(item.alt || ""),
+      why: String(item.why || "")
+    };
+
+    (item.draft ? drafts : entries).push(entry);
+  });
+
+  if (errors.length) throw new Error(errors.join("\n"));
+
+  if (drafts.length) {
+    console.warn(
+      `Best of X: ${drafts.length} draft ${drafts.length === 1 ? "entry is" : "entries are"} ` +
+      "hidden. Remove \"draft\": true to publish."
+    );
+  }
+
+  entries.forEach((entry, index) => {
+    entry.anchor = `x-${index + 1}`;
+  });
+
+  return {
+    title: String(raw.title || "Best of X"),
+    intro: String(raw.intro || ""),
+    entries
+  };
+}
+
+function renderXItem(entry) {
+  return `
+        <li class="x-item" id="${escape(entry.anchor)}">
+          <a href="${escape(entry.url)}" rel="noopener">${escape(entry.title)}</a>
+          <span class="meta">by ${escape(entry.author)} (@${escape(entry.handle)})</span>${
+            entry.why ? `<span class="resource-why">${escape(entry.why)}</span>` : ""
+          }
+        </li>`;
+}
+
+function renderXTeaser(collection) {
+  if (!collection || !collection.entries.length) return "";
+
+  const articles = collection.entries.filter(entry => entry.kind === "article");
+  const shots = collection.entries.length - articles.length;
+
+  return `
+    <section id="best-of-x" class="x-section" aria-labelledby="x-title">
+      <h2 id="x-title">${escape(collection.title)}</h2>
+      <p>Banger articles and screenshots from X, collected in one place.</p>
+      <ul class="x-list">${articles.slice(0, 5).map(renderXItem).join("")}
+      </ul>
+      <p class="x-more">
+        <a href="x.html">See all ${collection.entries.length} ${shots ? "posts" : "articles"} on the ${escape(collection.title)} page</a>
+      </p>
+    </section>`;
+}
+
+function renderXPage(collection) {
+  const articles = collection.entries.filter(entry => entry.kind === "article");
+  const shots = collection.entries.filter(entry => entry.kind === "screenshot");
+
+  const articleHtml = articles.length
+    ? `
+    <section class="x-section" aria-labelledby="x-articles">
+      <h2 id="x-articles">Banger articles</h2>
+      <ul class="x-list">${articles.map(renderXItem).join("")}
+      </ul>
+    </section>`
+    : "";
+
+  const shotHtml = shots.length
+    ? `
+    <section class="x-section" aria-labelledby="x-shots">
+      <h2 id="x-shots">Banger screenshots</h2>
+      <div class="x-grid">${shots.map(entry => `
+        <figure class="x-card" id="${escape(entry.anchor)}">
+          <a href="${escape(entry.url)}" rel="noopener">
+            <img src="${escape(entry.image)}" alt="${escape(entry.alt)}" loading="lazy">
+          </a>
+          <figcaption>
+            ${escape(entry.title)}
+            <span class="meta">by ${escape(entry.author)} (@${escape(entry.handle)}) &middot; <a href="${escape(entry.url)}" rel="noopener">view original</a></span>
+          </figcaption>
+        </figure>`).join("")}
+      </div>
+    </section>`
+    : "";
+
+  return { articleHtml, shotHtml };
+}
+
 function build() {
   const catalog = loadCatalog();
   const site = readSite();
@@ -477,6 +662,10 @@ function build() {
     );
     return;
   }
+
+  const xCollection = loadXCollection();
+  const hasX = Boolean(xCollection && xCollection.entries.length);
+  const xLink = hasX ? '<a href="x.html">Best of X</a>' : "";
 
   const recent = recentEntries(catalog.entries);
   const availableFormats = new Set(
@@ -535,6 +724,7 @@ function build() {
       <a class="brand" href="index.html"><img src="images/logo.webp" alt="${escape(site.title)}" width="628" height="73" decoding="async"></a>
       <nav class="main-nav" aria-label="Main navigation">
         <a href="index.html#contents">Subjects</a>
+        ${xLink}
         <a href="index.html#about">About</a>
         ${submit}
         ${supportButton}
@@ -548,6 +738,7 @@ function build() {
       <p><strong>${escape(site.title)}</strong>. For the endlessly curious.</p>
       <p class="made-by">Made with <span role="img" aria-label="love">❤️</span> by ${site.author.url ? `<a href="${escape(site.author.url)}" rel="noopener">${escape(site.author.name)}</a>` : escape(site.author.name)}</p>
       <nav class="footer-links" aria-label="Footer navigation">
+        ${xLink}
         ${submit}
         ${support}
         <a href="feed.xml">RSS</a>
@@ -567,11 +758,13 @@ function build() {
     });
 
   const verseHtml = renderVerse(site);
+  const xTeaser = renderXTeaser(xCollection);
 
   // A missing placeholder would otherwise fail silently.
   for (const [key, html, what] of [
     ["VERSE", verseHtml, "the verses"],
-    ["DONATE", donateSection, "the support section"]
+    ["DONATE", donateSection, "the support section"],
+    ["X_SECTION", xTeaser, "the Best of X section"]
   ]) {
     if (html && !homeTemplate.includes(`{{${key}}}`)) {
       throw new Error(
@@ -599,6 +792,7 @@ function build() {
     RECENT: renderRecent(recent),
     DONATE: donateSection,
     VERSE: verseHtml,
+    X_SECTION: xTeaser,
     SUBJECT_OPTIONS: catalog.subjects.map(subject =>
       `<option value="${escape(subject.id)}">${escape(subject.title)}</option>`
     ).join("\n"),
@@ -639,6 +833,31 @@ function build() {
     );
   });
 
+  // Best of X page
+  if (hasX) {
+    const x = renderXPage(xCollection);
+    const count = xCollection.entries.length;
+
+    fs.writeFileSync(
+      path.join(OUTPUT, "x.html"),
+      fill(read("collection.html"), {
+        HEAD: head(
+          `${xCollection.title} — ${site.title}`,
+          `${count} banger articles and screenshots from X, collected in one place.`,
+          "x.html",
+          false
+        ),
+        BANNER: banner,
+        FOOTER: footer,
+        TITLE: escape(xCollection.title),
+        INTRO: escape(xCollection.intro),
+        COUNT_LINE: `${count} ${count === 1 ? "post" : "posts"}`,
+        ARTICLES: x.articleHtml,
+        SCREENSHOTS: x.shotHtml
+      })
+    );
+  }
+
   // Search index, loaded on demand by search.js
   fs.writeFileSync(
     path.join(OUTPUT, "search-index.json"),
@@ -670,6 +889,7 @@ function build() {
 
   const urls = [
     "index.html",
+    ...(hasX ? ["x.html"] : []),
     ...catalog.subjects.map(subject => pageUrl(subject.id))
   ].map(file => `  <url>\n    <loc>${xml(new URL(file === "index.html" ? "" : file, site.base).href)}</loc>\n  </url>`);
 

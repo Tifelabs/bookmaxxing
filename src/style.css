@@ -1045,3 +1045,136 @@ button:hover {
     display: none !important;
   }
 }
+
+/* ---------- Colour accents ---------- */
+
+/* Change these two sets to retheme the verses and the Best of X pages. */
+:root {
+  --verse: #2f5d50;
+  --verse-ink: #24433a;
+  --verse-tint: #edf2ea;
+  --verse-muted: #587066;
+
+  --x: #2b4a63;
+  --x-tint: #eaf0f5;
+}
+
+/* Verses: forest green, so they read as separate from the page links. */
+.verse {
+  padding: 0.9rem 1.1rem;
+  border-left: 4px solid var(--verse);
+  background: var(--verse-tint);
+}
+
+.verse-slide blockquote p {
+  color: var(--verse-ink);
+}
+
+.verse-slide figcaption {
+  color: var(--verse-muted);
+}
+
+.verse-slide figcaption a,
+.verse-slide figcaption a:visited {
+  color: var(--verse);
+}
+
+.verse-dot::before {
+  border-color: var(--verse);
+}
+
+.verse-dot[aria-current="true"]::before {
+  background: var(--verse);
+}
+
+.verse-pause {
+  border-color: #c5d3c4;
+  color: var(--verse-muted);
+}
+
+.verse-pause:hover {
+  border-color: var(--verse);
+}
+
+/* Best of X: slate blue. */
+.x-section {
+  margin-block: 2.5rem;
+  padding: 0.9rem 1.1rem 0.4rem;
+  border-left: 4px solid var(--x);
+  background: var(--x-tint);
+}
+
+.x-section h2 {
+  margin-top: 0;
+  border-bottom-color: #c3d1de;
+  color: var(--x);
+}
+
+.x-section a,
+.x-section a:visited {
+  color: var(--x);
+}
+
+.x-list {
+  list-style: none;
+  margin: 0.5rem 0 1rem;
+  padding: 0;
+}
+
+.x-item {
+  margin-block: 0.7rem;
+}
+
+.x-item > a {
+  font-weight: 600;
+}
+
+.x-item .meta {
+  display: block;
+  color: #4d6174;
+}
+
+.x-more {
+  margin: 0.4rem 0 0.8rem;
+  font-size: 0.95rem;
+}
+
+.x-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 1rem;
+  margin-block: 0.8rem 1.2rem;
+}
+
+.x-card {
+  margin: 0;
+}
+
+.x-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #c3d1de;
+  border-radius: 0.5rem;
+  background: white;
+}
+
+.x-card figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.9rem;
+}
+
+.x-card .meta {
+  display: block;
+  color: #4d6174;
+}
+
+.x-page .x-section {
+  margin-top: 1.5rem;
+}
+
+@media print {
+  .x-section {
+    background: white;
+  }
+}

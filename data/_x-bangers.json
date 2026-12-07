@@ -1,0 +1,42 @@
+{
+  "title": "Best of X",
+  "intro": "Banger articles and screenshots from X, collected in one place. Each link goes to the original post, and X may ask you to sign in to read it.",
+  "entries": [
+    {
+      "author": "Vittorio",
+      "title": "Why Young Women Moved Left While Young Men Stayed Sane",
+      "url": "https://x.com/IterIntellectus/status/2012220254504530043"
+    },
+    {
+      "author": "Vittorio",
+      "title": "How to Build a Human",
+      "url": "https://x.com/IterIntellectus/status/2045110532236104158"
+    },
+    {
+      "author": "Alexei",
+      "title": "Neuroplasticity: How Repetition Quietly Decides Who You Become",
+      "url": "https://x.com/alexeixbt/status/2086051211271196886"
+    },
+    {
+      "author": "Beaver",
+      "title": "Deloitte, a $74 billion cancer metastasized across America",
+      "url": "https://x.com/beaverd/status/2013366996180574446"
+    },
+    {
+      "author": "Dan Koe",
+      "title": "How to fix your entire life in 1 day",
+      "url": "https://x.com/thedankoe/status/2010751592346030461"
+    },
+    {
+      "draft": true,
+      "author": "Dan Koe",
+      "title": "How to fix your entire life in 1 day",
+      "url": "https://x.com/thedankoe/status/2012956603297964167"
+    },
+    {
+      "author": "Addy Osmani",
+      "title": "Your Ambition is your Agent's Bottleneck.",
+      "url": "https://x.com/addyosmani/status/2128026328871952420"
+    }
+  ]
+}
