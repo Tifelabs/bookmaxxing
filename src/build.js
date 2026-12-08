@@ -621,20 +621,37 @@ function renderXItem(entry) {
         </li>`;
 }
 
+
 function renderXCard(entry, hidden = false) {
   const credit = `by ${entry.author} (@${entry.handle})`;
   const caption = [entry.title, credit].filter(Boolean).join(" \u2014 ");
 
   return `
-        <figure class="x-card" id="${escape(entry.anchor)}" data-url="${escape(entry.url)}" data-caption="${escape(caption)}"${hidden ? " hidden" : ""}>
-          <a class="x-zoom" href="${escape(entry.url)}" target="_blank" rel="noopener" aria-label="Open the post by ${escape(entry.author)} on X (opens in a new tab)">
-            <img src="${escape(entry.image)}" alt="${escape(entry.alt)}" loading="lazy">
-          </a>
-          <figcaption>${entry.title ? escape(entry.title) : ""}
-            <span class="meta">${escape(credit)} &middot; <a href="${escape(entry.url)}" target="_blank" rel="noopener">view original</a></span>
-          </figcaption>
-        </figure>`;
+    <figure class="x-card" id="${escape(entry.anchor)}"
+      data-url="${escape(entry.url)}"
+      data-caption="${escape(caption)}"${hidden ? " hidden" : ""}>
+
+      <a class="x-zoom"
+        href="${escape(entry.url)}"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Open the post by ${escape(entry.author)} on X (opens in a new tab)">
+        <img src="${escape(entry.image)}"
+          alt="${escape(entry.alt)}"
+          loading="lazy">
+      </a>
+
+      <figcaption>${entry.title ? escape(entry.title) : ""}
+        <span class="meta">
+          ${escape(credit)} &middot;
+          <a href="${escape(entry.url)}"
+            target="_blank"
+            rel="noopener noreferrer">view original</a>
+        </span>
+      </figcaption>
+    </figure>`;
 }
+
 
 function renderXTeaser(collection) {
   if (!collection || !collection.entries.length) return "";
