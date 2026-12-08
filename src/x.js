@@ -53,39 +53,68 @@
   let index = 0;
   let opener = null;
 
+
   function build() {
     dialog = document.createElement("dialog");
     dialog.className = "x-lightbox";
     dialog.setAttribute("aria-label", "Screenshot viewer");
 
-    dialog.innerHTML =
-      '<div class="x-lightbox-inner">' +
-        '<div class="x-lightbox-bar">' +
-          '<span class="x-lightbox-count" aria-live="polite"></span>' +
-          '<button type="button" class="x-lightbox-close">Close</button>' +
-        "</div>" +
-        '<div class="x-lightbox-stage">' +
-          '<button type="button" class="x-lightbox-nav" data-step="-1" aria-label="Previous screenshot">\u2039</button>' +
-          '<img class="x-lightbox-img" alt="">' +
-          '<button type="button" class="x-lightbox-nav" data-step="1" aria-label="Next screenshot">\u203a</button>' +
-        "</div>" +
-        '<p class="x-lightbox-caption"></p>' +
-        '<a class="x-lightbox-original" target="_blank" rel="noopener">View the original post on X</a>' +
-      "</div>";
+    const inner = document.createElement("div");
+    inner.className = "x-lightbox-inner";
 
+    const bar = document.createElement("div");
+    bar.className = "x-lightbox-bar";
+
+    count = document.createElement("span");
+    count.className = "x-lightbox-count";
+    count.setAttribute("aria-live", "polite");
+
+    const close = document.createElement("button");
+    close.type = "button";
+    close.className = "x-lightbox-close";
+    close.textContent = "Close";
+
+    bar.append(count, close);
+
+    const stage = document.createElement("div");
+    stage.className = "x-lightbox-stage";
+
+    previous = document.createElement("button");
+    previous.type = "button";
+    previous.className = "x-lightbox-nav";
+    previous.dataset.step = "-1";
+    previous.setAttribute("aria-label", "Previous screenshot");
+    previous.textContent = "\u2039";
+
+    image = document.createElement("img");
+    image.className = "x-lightbox-img";
+    image.alt = "";
+
+    next = document.createElement("button");
+    next.type = "button";
+    next.className = "x-lightbox-nav";
+    next.dataset.step = "1";
+    next.setAttribute("aria-label", "Next screenshot");
+    next.textContent = "\u203a";
+
+    stage.append(previous, image, next);
+
+    caption = document.createElement("p");
+    caption.className = "x-lightbox-caption";
+
+    original = document.createElement("a");
+    original.className = "x-lightbox-original";
+    original.target = "_blank";
+    original.rel = "noopener noreferrer";
+    original.textContent = "View the original post on X";
+
+    inner.append(bar, stage, caption, original);
+    dialog.append(inner);
     document.body.append(dialog);
 
-    image = dialog.querySelector(".x-lightbox-img");
-    caption = dialog.querySelector(".x-lightbox-caption");
-    count = dialog.querySelector(".x-lightbox-count");
-    original = dialog.querySelector(".x-lightbox-original");
-    previous = dialog.querySelector('[data-step="-1"]');
-    next = dialog.querySelector('[data-step="1"]');
+    close.addEventListener("click", () => dialog.close());
 
-    dialog.querySelector(".x-lightbox-close")
-      .addEventListener("click", () => dialog.close());
-
-    dialog.querySelectorAll(".x-lightbox-nav").forEach(button => {
+    [previous, next].forEach(button => {
       button.addEventListener("click", () => {
         show(index + Number(button.dataset.step));
       });
@@ -108,6 +137,7 @@
       if (opener) opener.focus();
     });
   }
+
 
   function show(position) {
     if (!group.length) return;
