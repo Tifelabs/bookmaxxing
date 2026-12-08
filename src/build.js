@@ -466,19 +466,32 @@ function renderSubjectBody(subject, entries, catalog, index) {
   return { sections, jump, related, neighbours };
 }
 
-const X_FILE = path.join(ROOT, "data", "_x-bangers.json");
+// Either location works. The first one that exists is used.
+const X_FILE_CANDIDATES = [
+  path.join(ROOT, "collections", "x-bangers.json"),
+  path.join(ROOT, "data", "_x-bangers.json")
+];
 
 function loadXCollection() {
-  if (!fs.existsSync(X_FILE)) return null;
+  const file = X_FILE_CANDIDATES.find(candidate => fs.existsSync(candidate));
+
+  if (!file) {
+    console.warn(
+      "Best of X: no collection file found, so the section is skipped. " +
+      "Looked for: " +
+      X_FILE_CANDIDATES.map(candidate => path.relative(ROOT, candidate)).join(", ")
+    );
+    return null;
+  }
+
+  const label = path.relative(ROOT, file);
 
   let raw;
 
   try {
-    raw = JSON.parse(fs.readFileSync(X_FILE, "utf8"));
+    raw = JSON.parse(fs.readFileSync(file, "utf8"));
   } catch (error) {
-    throw new Error(
-      `collections/x-bangers.json is not valid JSON: ${error.message}`
-    );
+    throw new Error(`${label} is not valid JSON: ${error.message}`);
   }
 
   const hosts = new Set([
@@ -495,7 +508,7 @@ function loadXCollection() {
   const drafts = [];
 
   (Array.isArray(raw.entries) ? raw.entries : []).forEach((item, index) => {
-    const at = `collections/x-bangers.json, entry ${index + 1}`;
+    const at = `${label}, entry ${index + 1}`;
 
     if (!isObject(item)) {
       errors.push(`${at}: must be an object`);
@@ -508,7 +521,7 @@ function loadXCollection() {
     const kind = item.kind || "article";
 
     if (!author) errors.push(`${at}: missing "author"`);
-    if (!title) errors.push(`${at}: missing "title"`);
+    if (!title && kind === "article") errors.push(`${at}: missing "title"`);
 
     let url = "";
     let handle = "";
@@ -539,14 +552,14 @@ function loadXCollection() {
     if (kind === "screenshot") {
       image = String(item.image || "").trim();
 
-      if (!/^images\/x\/[\w.-]+$/u.test(image) && !isHttpUrl(image)) {
+      const local = /^images\/x\/[\w.-]+$/u.test(image);
+
+      if (!local && !isHttpUrl(image)) {
         errors.push(
           `${at}: screenshots need an "image" like images/x/name.png`
         );
-      }
-
-      if (!item.alt) {
-        errors.push(`${at}: screenshots need "alt" text describing the image`);
+      } else if (local && !fs.existsSync(path.join(ROOT, image))) {
+        errors.push(`${at}: image file not found: ${image}`);
       }
     }
 
@@ -566,21 +579,30 @@ function loadXCollection() {
       why: String(item.why || "")
     };
 
+    if (kind === "screenshot" && !entry.alt) {
+      entry.alt = `Screenshot of a post by ${author} (@${handle}) on X`;
+    }
+
     (item.draft ? drafts : entries).push(entry);
   });
 
   if (errors.length) throw new Error(errors.join("\n"));
 
-  if (drafts.length) {
-    console.warn(
-      `Best of X: ${drafts.length} draft ${drafts.length === 1 ? "entry is" : "entries are"} ` +
-      "hidden. Remove \"draft\": true to publish."
-    );
-  }
-
   entries.forEach((entry, index) => {
     entry.anchor = `x-${index + 1}`;
   });
+
+  if (!entries.length) {
+    console.warn(
+      `Best of X: ${label} has no published entries, so the section is skipped. ` +
+      'Check that "entries" is a list and that nothing is marked "draft": true.'
+    );
+  } else {
+    console.log(
+      `Best of X: ${entries.length} published from ${label}` +
+      (drafts.length ? ` (${drafts.length} draft hidden)` : "")
+    );
+  }
 
   return {
     title: String(raw.title || "Best of X"),
@@ -599,20 +621,47 @@ function renderXItem(entry) {
         </li>`;
 }
 
+function renderXCard(entry, hidden = false) {
+  const credit = `by ${entry.author} (@${entry.handle})`;
+  const caption = [entry.title, credit].filter(Boolean).join(" \u2014 ");
+
+  return `
+        <figure class="x-card" id="${escape(entry.anchor)}" data-url="${escape(entry.url)}" data-caption="${escape(caption)}"${hidden ? " hidden" : ""}>
+          <a class="x-zoom" href="${escape(entry.url)}" target="_blank" rel="noopener" aria-label="Open the post by ${escape(entry.author)} on X (opens in a new tab)">
+            <img src="${escape(entry.image)}" alt="${escape(entry.alt)}" loading="lazy">
+          </a>
+          <figcaption>${entry.title ? escape(entry.title) : ""}
+            <span class="meta">${escape(credit)} &middot; <a href="${escape(entry.url)}" target="_blank" rel="noopener">view original</a></span>
+          </figcaption>
+        </figure>`;
+}
+
 function renderXTeaser(collection) {
   if (!collection || !collection.entries.length) return "";
 
   const articles = collection.entries.filter(entry => entry.kind === "article");
-  const shots = collection.entries.length - articles.length;
+  const shots = collection.entries.filter(entry => entry.kind === "screenshot");
+
+  const list = articles.length
+    ? `
+      <ul class="x-list">${articles.slice(0, 5).map(renderXItem).join("")}
+      </ul>`
+    : "";
+
+  // Three screenshots show at a time. x.js picks a different set on each visit.
+  const grid = shots.length
+    ? `
+      <h3 class="x-subhead">Screenshots</h3>
+      <div class="x-grid x-teaser-grid" data-shuffle data-limit="3">${shots.map((entry, index) => renderXCard(entry, index >= 3)).join("")}
+      </div>`
+    : "";
 
   return `
     <section id="best-of-x" class="x-section" aria-labelledby="x-title">
       <h2 id="x-title">${escape(collection.title)}</h2>
-      <p>Banger articles and screenshots from X, collected in one place.</p>
-      <ul class="x-list">${articles.slice(0, 5).map(renderXItem).join("")}
-      </ul>
+      <p>Banger articles and screenshots from X, collected in one place.</p>${list}${grid}
       <p class="x-more">
-        <a href="x.html">See all ${collection.entries.length} ${shots ? "posts" : "articles"} on the ${escape(collection.title)} page</a>
+        <a href="x.html">See all ${collection.entries.length} ${articles.length && shots.length ? "posts" : shots.length ? "screenshots" : "articles"} on the ${escape(collection.title)} page</a>
       </p>
     </section>`;
 }
@@ -633,17 +682,11 @@ function renderXPage(collection) {
   const shotHtml = shots.length
     ? `
     <section class="x-section" aria-labelledby="x-shots">
-      <h2 id="x-shots">Banger screenshots</h2>
-      <div class="x-grid">${shots.map(entry => `
-        <figure class="x-card" id="${escape(entry.anchor)}">
-          <a href="${escape(entry.url)}" rel="noopener">
-            <img src="${escape(entry.image)}" alt="${escape(entry.alt)}" loading="lazy">
-          </a>
-          <figcaption>
-            ${escape(entry.title)}
-            <span class="meta">by ${escape(entry.author)} (@${escape(entry.handle)}) &middot; <a href="${escape(entry.url)}" rel="noopener">view original</a></span>
-          </figcaption>
-        </figure>`).join("")}
+      <div class="x-section-head">
+        <h2 id="x-shots">Banger screenshots</h2>
+        <button class="x-shuffle" type="button" data-target="#x-shot-grid" hidden>Shuffle</button>
+      </div>
+      <div class="x-grid" id="x-shot-grid" data-shuffle>${shots.map(entry => renderXCard(entry)).join("")}
       </div>
     </section>`
     : "";
@@ -694,6 +737,13 @@ function build() {
     ? `<a class="donate-button" href="${escape(supportHref)}">Support</a>`
     : "";
 
+  const HOME_SCRIPTS = ["search.js", "support.js", "verse.js", "x.js"];
+
+  const scriptTags = list =>
+    (list === true ? HOME_SCRIPTS : list || [])
+      .map(file => `<script src="${file}" defer></script>`)
+      .join("\n  ");
+
   const head = (title, description, file, script) => `
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -710,7 +760,7 @@ function build() {
   <meta property="og:url" content="${escape(new URL(file, site.base).href)}">
   ${hasOg ? `<meta property="og:image" content="${escape(new URL("images/og.png", site.base).href)}">
   <meta name="twitter:card" content="summary_large_image">` : `<meta name="twitter:card" content="summary">`}
-  ${script ? '<script src="search.js" defer></script>\n  <script src="support.js" defer></script>\n  <script src="verse.js" defer></script>' : ""}`;
+  ${scriptTags(script)}`;
 
   const banner = `
   <a class="skip-link" href="#main">Skip to content</a>
@@ -845,7 +895,7 @@ function build() {
           `${xCollection.title} — ${site.title}`,
           `${count} banger articles and screenshots from X, collected in one place.`,
           "x.html",
-          false
+          ["x.js"]
         ),
         BANNER: banner,
         FOOTER: footer,
@@ -877,7 +927,7 @@ function build() {
 
   fs.writeFileSync(path.join(OUTPUT, "feed.xml"), renderFeed(site, recent));
 
-  for (const file of ["style.css", "search.js", "support.js", "verse.js"]) {
+  for (const file of ["style.css", "search.js", "support.js", "verse.js", "x.js"]) {
     fs.copyFileSync(path.join(__dirname, file), path.join(OUTPUT, file));
   }
 

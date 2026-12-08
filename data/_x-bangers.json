@@ -37,6 +37,48 @@
       "author": "Addy Osmani",
       "title": "Your Ambition is your Agent's Bottleneck.",
       "url": "https://x.com/addyosmani/status/2128026328871952420"
+    },
+
+    {
+    "kind": "screenshot",
+    "author": "Jaivin",
+    "url": "https://x.com/jaivin/status/2107558218629288035?a=oWCmQFpHRuZwppJEAZU&s=20",
+    "image": "images/x/tweetcraft.png"
+    },
+    {
+    "kind": "screenshot",
+    "author": "John Collison",
+    "url": "https://x.com/collision/status/1529452415346302976?a=W_x7FHUau2CJ8JLBIdA&s=20",
+    "image": "images/x/passion_project.png"
+    },
+
+    {
+    "kind": "screenshot",
+    "author": "Naval",
+    "title": "What it says",
+    "url": "https://x.com/naval/status/1259593847580946432?a=FZSs1GxS4CmpC0k9Nk0&s=20",
+    "image": "images/x/intelligence.png"
+    },
+
+    {
+    "kind": "screenshot",
+    "author": "Herrighton Darkholme",
+    "url": "https://x.com/hd_nvim/status/2112943574320820401?a=CwVm2lQrPsdCO61uElk&s=20",
+    "image": "images/x/rsa.png"
+    },
+
+    {
+    "kind": "screenshot",
+    "author": "Sam Altman",
+    "url": "https://x.com/sama/status/1598038815599661056?a=Ov_guhBpZ_yFmwf_-sI&s=20",
+    "image": "images/x/chatgpt.png"
+    },
+
+    {
+    "kind": "screenshot",
+    "author": "Bill Ackman",
+    "url":  "https://x.com/BillAckman/status/1989793183698714946?a=pmb3Uky8CsWsOXaGNcA&s=20",
+    "image": "images/x/bill.png"
     }
   ]
 }

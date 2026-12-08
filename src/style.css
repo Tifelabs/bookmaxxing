@@ -1178,3 +1178,193 @@ button:hover {
     background: white;
   }
 }
+
+/* ---------- Best of X: screenshots ---------- */
+
+.x-subhead {
+  margin: 1.2rem 0 0.3rem;
+  color: var(--x);
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.x-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+
+.x-section-head h2 {
+  flex: 1;
+  margin: 0;
+}
+
+.x-shuffle {
+  min-height: 0;
+  padding: 0.3rem 0.9rem;
+  border: 1px solid var(--x);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--x);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.x-shuffle:hover {
+  background: var(--x);
+  color: white;
+}
+
+.x-card a {
+  display: block;
+  transition: transform 0.15s ease;
+}
+
+.x-card a:hover {
+  transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .x-card a {
+    transition: none;
+  }
+
+  .x-card a:hover {
+    transform: none;
+  }
+}
+
+/* ---------- Click to enlarge (lightbox) ---------- */
+
+.x-zoom {
+  cursor: zoom-in;
+}
+
+.x-lightbox-open {
+  overflow: hidden;
+}
+
+dialog.x-lightbox {
+  width: 100vw;
+  max-width: none;
+  height: 100vh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #fff;
+}
+
+dialog.x-lightbox::backdrop {
+  background: rgba(16, 24, 32, 0.88);
+}
+
+dialog.x-lightbox[open] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.x-lightbox-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  max-width: min(96vw, 70rem);
+  max-height: 96vh;
+  padding: 0.5rem;
+}
+
+.x-lightbox-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.x-lightbox-count {
+  color: #c9d6e2;
+  font-size: 0.85rem;
+}
+
+.x-lightbox-close,
+.x-lightbox-nav {
+  min-height: 0;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.x-lightbox-close {
+  margin-left: auto;
+  padding: 0.35rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.x-lightbox-close:hover,
+.x-lightbox-nav:hover {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: #fff;
+}
+
+.x-lightbox-stage {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 0;
+}
+
+.x-lightbox-nav {
+  flex: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.x-lightbox-img {
+  display: block;
+  max-width: 100%;
+  max-height: 72vh;
+  object-fit: contain;
+  border-radius: 0.4rem;
+  background: #fff;
+}
+
+.x-lightbox-caption {
+  max-width: 40rem;
+  margin: 0;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.x-lightbox-original,
+.x-lightbox-original:visited {
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 30rem) {
+  .x-lightbox-stage {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .x-lightbox-img {
+    order: -1;
+    width: 100%;
+  }
+}
+
+@media print {
+  dialog.x-lightbox {
+    display: none !important;
+  }
+}
