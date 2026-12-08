@@ -45,6 +45,1016 @@
       "url": "https://en.wikipedia.org/wiki/The_Market_for_Lemons",
       "why": "How hidden information can break a market.",
       "added": "2026-10-27"
+    },
+
+     {
+      "section": "books",
+      "type": "book",
+      "title": "The Theory of Moral Sentiments",
+      "creator": "Adam Smith",
+      "year": 1759,
+      "url": "https://en.wikipedia.org/wiki/The_Theory_of_Moral_Sentiments",
+      "why": "Smith’s earlier book on sympathy and morality.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "On the Principles of Political Economy and Taxation",
+      "creator": "David Ricardo",
+      "year": 1817,
+      "url": "https://en.wikipedia.org/wiki/On_the_Principles_of_Political_Economy_and_Taxation",
+      "why": "Comparative advantage and the theory of rent.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "An Essay on the Principle of Population",
+      "creator": "Thomas Malthus",
+      "year": 1798,
+      "url": "https://en.wikipedia.org/wiki/An_Essay_on_the_Principle_of_Population",
+      "why": "The argument that population outruns food.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Principles of Economics",
+      "creator": "Alfred Marshall",
+      "year": 1890,
+      "url": "https://en.wikipedia.org/wiki/Principles_of_Economics_(Marshall)",
+      "why": "The textbook that built modern microeconomics.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Das Kapital",
+      "creator": "Karl Marx",
+      "year": 1867,
+      "url": "https://en.wikipedia.org/wiki/Das_Kapital",
+      "why": "A critique of capitalism that shaped the twentieth century.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Theory of the Leisure Class",
+      "creator": "Thorstein Veblen",
+      "year": 1899,
+      "url": "https://en.wikipedia.org/wiki/The_Theory_of_the_Leisure_Class",
+      "why": "The origin of “conspicuous consumption.”",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Economic Consequences of the Peace",
+      "creator": "John Maynard Keynes",
+      "year": 1919,
+      "url": "https://en.wikipedia.org/wiki/The_Economic_Consequences_of_the_Peace",
+      "why": "A warning about the Treaty of Versailles.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The General Theory of Employment, Interest and Money",
+      "creator": "John Maynard Keynes",
+      "year": 1936,
+      "url": "https://en.wikipedia.org/wiki/The_General_Theory_of_Employment,_Interest_and_Money",
+      "why": "The book that created macroeconomics.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Great Transformation",
+      "creator": "Karl Polanyi",
+      "year": 1944,
+      "url": "https://en.wikipedia.org/wiki/The_Great_Transformation_(book)",
+      "why": "How the market economy was made.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Road to Serfdom",
+      "creator": "Friedrich Hayek",
+      "year": 1944,
+      "url": "https://en.wikipedia.org/wiki/The_Road_to_Serfdom",
+      "why": "A warning against central planning.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Human Action",
+      "creator": "Ludwig von Mises",
+      "year": 1949,
+      "url": "https://en.wikipedia.org/wiki/Human_Action",
+      "why": "A comprehensive Austrian treatise.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Economics in One Lesson",
+      "creator": "Henry Hazlitt",
+      "year": 1946,
+      "url": "https://en.wikipedia.org/wiki/Economics_in_One_Lesson",
+      "why": "Look beyond the seen to the unseen effects.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Capitalism and Freedom",
+      "creator": "Milton Friedman",
+      "year": 1962,
+      "url": "https://en.wikipedia.org/wiki/Capitalism_and_Freedom",
+      "why": "The case for markets and limited government.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Free to Choose",
+      "creator": "Milton and Rose Friedman",
+      "year": 1980,
+      "url": "https://en.wikipedia.org/wiki/Free_to_Choose",
+      "why": "The Friedmans’ popular case for economic freedom.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Affluent Society",
+      "creator": "John Kenneth Galbraith",
+      "year": 1958,
+      "url": "https://en.wikipedia.org/wiki/The_Affluent_Society",
+      "why": "Private wealth and public squalor.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Small Is Beautiful",
+      "creator": "E. F. Schumacher",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/Small_Is_Beautiful",
+      "why": "Economics as if people mattered.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Mystery of Capital",
+      "creator": "Hernando de Soto",
+      "year": 2000,
+      "url": "https://en.wikipedia.org/wiki/The_Mystery_of_Capital",
+      "why": "Why capitalism fails without property rights.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Globalization and Its Discontents",
+      "creator": "Joseph Stiglitz",
+      "year": 2002,
+      "url": "https://en.wikipedia.org/wiki/Globalization_and_Its_Discontents",
+      "why": "A critique of the IMF and global economic policy.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Worldly Philosophers",
+      "creator": "Robert Heilbroner",
+      "year": 1953,
+      "url": "https://en.wikipedia.org/wiki/The_Worldly_Philosophers",
+      "why": "The lives and ideas of the great economists.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Wealth and Poverty of Nations",
+      "creator": "David Landes",
+      "year": 1998,
+      "url": "https://en.wikipedia.org/wiki/The_Wealth_and_Poverty_of_Nations",
+      "why": "Why some nations are rich and others poor.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Why Nations Fail",
+      "creator": "Acemoglu and Robinson",
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/Why_Nations_Fail",
+      "why": "Institutions as the root of prosperity.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Poor Economics",
+      "creator": "Banerjee and Duflo",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Poor_Economics",
+      "why": "What randomized trials teach about fighting poverty.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Freakonomics",
+      "creator": "Levitt and Dubner",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/Freakonomics",
+      "why": "Economic thinking applied to everyday puzzles.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Capital in the Twenty-First Century",
+      "creator": "Thomas Piketty",
+      "year": 2013,
+      "url": "https://en.wikipedia.org/wiki/Capital_in_the_Twenty-First_Century",
+      "why": "Two centuries of data on wealth and inequality.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Doughnut Economics",
+      "creator": "Kate Raworth",
+      "year": 2017,
+      "url": "https://en.wikipedia.org/wiki/Doughnut_(economic_model)",
+      "why": "Economics for a finite planet.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Random Walk Down Wall Street",
+      "creator": "Burton Malkiel",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/A_Random_Walk_Down_Wall_Street",
+      "why": "The case for index funds.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Intelligent Investor",
+      "creator": "Benjamin Graham",
+      "year": 1949,
+      "url": "https://en.wikipedia.org/wiki/The_Intelligent_Investor",
+      "why": "The classic on value investing and temperament.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Manias, Panics, and Crashes",
+      "creator": "Charles Kindleberger",
+      "year": 1978,
+      "url": "https://en.wikipedia.org/wiki/Manias,_Panics,_and_Crashes",
+      "why": "The history of financial crises.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "This Time Is Different",
+      "creator": "Reinhart and Rogoff",
+      "year": 2009,
+      "url": "https://en.wikipedia.org/wiki/This_Time_Is_Different:_Eight_Centuries_of_Financial_Folly",
+      "why": "Eight centuries of financial folly.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Big Short",
+      "creator": "Michael Lewis",
+      "year": 2010,
+      "url": "https://en.wikipedia.org/wiki/The_Big_Short",
+      "why": "The people who bet against the 2008 housing market.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Black Swan",
+      "creator": "Nassim Taleb",
+      "year": 2007,
+      "url": "https://en.wikipedia.org/wiki/The_Black_Swan_(Taleb_book)",
+      "why": "How rare, extreme events dominate.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Antifragile",
+      "creator": "Nassim Taleb",
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/Antifragile_(book)",
+      "why": "Systems that gain from disorder.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Misbehaving",
+      "creator": "Richard Thaler",
+      "year": 2015,
+      "url": "https://en.wikipedia.org/wiki/Misbehaving:_The_Making_of_Behavioral_Economics",
+      "why": "The founding story of behavioral economics.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Nudge",
+      "creator": "Thaler and Sunstein",
+      "year": 2008,
+      "url": "https://en.wikipedia.org/wiki/Nudge_(book)",
+      "why": "How small design choices shape decisions.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Debt: The First 5,000 Years",
+      "creator": "David Graeber",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Debt:_The_First_5,000_Years",
+      "why": "A challenge to the story economists tell about money.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "The Economy",
+      "creator": "CORE Econ",
+      "url": "https://www.core-econ.org/the-economy/",
+      "why": "A free, modern introductory economics textbook.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Principles of Economics 3e",
+      "creator": "OpenStax",
+      "year": 2022,
+      "url": "https://openstax.org/details/books/principles-economics-3e",
+      "why": "A free college economics textbook.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Marginal Revolution",
+      "creator": "Tabarrok and Cowen",
+      "url": "https://marginalrevolution.com/",
+      "why": "Daily links and ideas from two economists.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "FRED",
+      "creator": "Federal Reserve Bank of St. Louis",
+      "url": "https://fred.stlouisfed.org/",
+      "why": "Free data on hundreds of thousands of economic series.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Econlib",
+      "creator": "Liberty Fund",
+      "url": "https://www.econlib.org/",
+      "why": "Essays, books, and the Library of Economics and Liberty.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "NBER",
+      "creator": "National Bureau of Economic Research",
+      "url": "https://www.nber.org/",
+      "why": "Working papers from leading economists.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "SSRN",
+      "creator": "Elsevier",
+      "url": "https://www.ssrn.com/",
+      "why": "A large repository of social science preprints.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "IDEAS/RePEc",
+      "creator": "RePEc",
+      "url": "https://ideas.repec.org/",
+      "why": "The largest bibliography of economics research.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "World Bank Open Data",
+      "creator": "World Bank",
+      "url": "https://data.worldbank.org/",
+      "why": "Free development data for every country.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "International Monetary Fund",
+      "creator": "IMF",
+      "url": "https://www.imf.org/",
+      "why": "Data and analysis on the global economy.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "OECD Data",
+      "creator": "OECD",
+      "url": "https://data.oecd.org/",
+      "why": "Statistics across advanced economies.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Penn World Table",
+      "creator": "University of Groningen",
+      "url": "https://www.rug.nl/ggdc/productivity/pwt/",
+      "why": "Comparable income and productivity data across countries and time.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Bureau of Economic Analysis",
+      "creator": "U.S. Department of Commerce",
+      "url": "https://www.bea.gov/",
+      "why": "U.S. GDP and national accounts.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Bureau of Labor Statistics",
+      "creator": "U.S. Department of Labor",
+      "url": "https://www.bls.gov/",
+      "why": "U.S. employment, prices, and wages.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Federal Reserve",
+      "creator": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/",
+      "why": "Monetary policy and research from the U.S. central bank.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Bank of Canada",
+      "creator": "Bank of Canada",
+      "url": "https://www.bankofcanada.ca/",
+      "why": "Canada’s central bank, with research and data.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Our World in Data: Economic Growth",
+      "creator": "Our World in Data",
+      "url": "https://ourworldindata.org/economic-growth",
+      "why": "Long-run data on growth and living standards.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Noahpinion",
+      "creator": "Noah Smith",
+      "url": "https://www.noahpinion.blog/",
+      "why": "Economics and policy in plain language.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Cafe Hayek",
+      "creator": "Boudreaux and Roberts",
+      "url": "https://cafehayek.com/",
+      "why": "Free-market economists on policy and ideas.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "newsletter",
+      "title": "Grasping Reality",
+      "creator": "Brad DeLong",
+      "url": "https://braddelong.substack.com/",
+      "why": "A historian-economist on the long view.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "VoxEU",
+      "creator": "CEPR",
+      "url": "https://cepr.org/voxeu",
+      "why": "Economists summarize their research for policymakers.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Investopedia",
+      "creator": "Dotdash Meredith",
+      "url": "https://www.investopedia.com/",
+      "why": "Plain explanations of finance and economics terms.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Journal of Economic Perspectives",
+      "creator": "American Economic Association",
+      "url": "https://www.aeaweb.org/journals/jep",
+      "why": "Readable articles by leading economists, free to read.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "American Economic Association",
+      "creator": "AEA",
+      "url": "https://www.aeaweb.org/",
+      "why": "The profession’s main society.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Economics Stack Exchange",
+      "creator": "Stack Exchange",
+      "url": "https://economics.stackexchange.com/",
+      "why": "Questions and answers on economics.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "History of economic thought",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_economic_thought",
+      "why": "From antiquity to modern theory.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Nobel Memorial Prize in Economic Sciences",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nobel_Memorial_Prize_in_Economic_Sciences",
+      "why": "The field’s highest prize and its winners.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Nature of the Firm",
+      "creator": "Ronald Coase",
+      "year": 1937,
+      "url": "https://en.wikipedia.org/wiki/The_Nature_of_the_Firm",
+      "why": "Why companies exist at all.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Problem of Social Cost",
+      "creator": "Ronald Coase",
+      "year": 1960,
+      "url": "https://en.wikipedia.org/wiki/The_Problem_of_Social_Cost",
+      "why": "Property rights and externalities.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Contribution to the Theory of Economic Growth",
+      "creator": "Robert Solow",
+      "year": 1956,
+      "url": "https://en.wikipedia.org/wiki/Solow%E2%80%93Swan_model",
+      "why": "The workhorse model of long-run growth.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Social Choice and Individual Values",
+      "creator": "Kenneth Arrow",
+      "year": 1951,
+      "url": "https://en.wikipedia.org/wiki/Arrow%27s_impossibility_theorem",
+      "why": "No voting system can satisfy all fairness criteria.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Theory of Games and Economic Behavior",
+      "creator": "von Neumann and Morgenstern",
+      "year": 1944,
+      "url": "https://en.wikipedia.org/wiki/Theory_of_Games_and_Economic_Behavior",
+      "why": "The book that founded game theory.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Pure Theory of Public Expenditure",
+      "creator": "Paul Samuelson",
+      "year": 1954,
+      "url": "https://en.wikipedia.org/wiki/Public_good_(economics)",
+      "why": "The theory of public goods.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Rational Expectations and the Theory of Price Movements",
+      "creator": "John Muth",
+      "year": 1961,
+      "url": "https://en.wikipedia.org/wiki/Rational_expectations",
+      "why": "People use all available information in their forecasts.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Efficient Capital Markets",
+      "creator": "Eugene Fama",
+      "year": 1970,
+      "url": "https://en.wikipedia.org/wiki/Efficient-market_hypothesis",
+      "why": "Asset prices reflect available information.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Capital Asset Prices",
+      "creator": "William Sharpe",
+      "year": 1964,
+      "url": "https://en.wikipedia.org/wiki/Capital_asset_pricing_model",
+      "why": "A model of risk and return.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Pricing of Options and Corporate Liabilities",
+      "creator": "Black and Scholes",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/Black%E2%80%93Scholes_model",
+      "why": "The options pricing formula.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Prospect Theory",
+      "creator": "Kahneman and Tversky",
+      "year": 1979,
+      "url": "https://en.wikipedia.org/wiki/Prospect_theory",
+      "why": "How people actually judge risk and loss.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Governing the Commons",
+      "creator": "Elinor Ostrom",
+      "year": 1990,
+      "url": "https://en.wikipedia.org/wiki/Governing_the_Commons",
+      "why": "How communities manage shared resources.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Economic Growth and Income Inequality",
+      "creator": "Simon Kuznets",
+      "year": 1955,
+      "url": "https://en.wikipedia.org/wiki/Kuznets_curve",
+      "why": "Does inequality first rise and then fall with growth?",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Tragedy of the Commons",
+      "creator": "Garrett Hardin",
+      "year": 1968,
+      "url": "https://en.wikipedia.org/wiki/Tragedy_of_the_commons",
+      "why": "Why shared resources get overused.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Comparative advantage",
+      "creator": "David Ricardo",
+      "year": 1817,
+      "url": "https://en.wikipedia.org/wiki/Comparative_advantage",
+      "why": "Why trade benefits both sides.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Phillips curve",
+      "creator": "A. W. Phillips",
+      "year": 1958,
+      "url": "https://en.wikipedia.org/wiki/Phillips_curve",
+      "why": "The relation between unemployment and inflation.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Econometric Policy Evaluation: A Critique",
+      "creator": "Robert Lucas",
+      "year": 1976,
+      "url": "https://en.wikipedia.org/wiki/Lucas_critique",
+      "why": "Why past data can mislead policy.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Gini coefficient",
+      "creator": "Corrado Gini",
+      "year": 1912,
+      "url": "https://en.wikipedia.org/wiki/Gini_coefficient",
+      "why": "The standard measure of inequality.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Coase theorem",
+      "creator": "Ronald Coase",
+      "year": 1960,
+      "url": "https://en.wikipedia.org/wiki/Coase_theorem",
+      "why": "When bargaining solves externalities.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Mechanism design",
+      "creator": "Hurwicz, Maskin, Myerson",
+      "year": 1972,
+      "url": "https://en.wikipedia.org/wiki/Mechanism_design",
+      "why": "Designing rules so that people reveal the truth.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Behavioral economics",
+      "creator": "Kahneman, Tversky, Thaler",
+      "year": 1979,
+      "url": "https://en.wikipedia.org/wiki/Behavioral_economics",
+      "why": "How psychology shapes economic choices.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Pareto efficiency",
+      "creator": "Vilfredo Pareto",
+      "year": 1906,
+      "url": "https://en.wikipedia.org/wiki/Pareto_efficiency",
+      "why": "No one can gain without someone else losing.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The marginal revolution",
+      "creator": "Jevons, Menger, Walras",
+      "year": 1871,
+      "url": "https://en.wikipedia.org/wiki/Marginal_revolution",
+      "why": "The shift to marginal analysis.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Gresham’s law",
+      "creator": "Thomas Gresham",
+      "year": 1558,
+      "url": "https://en.wikipedia.org/wiki/Gresham%27s_law",
+      "why": "Bad money drives out good.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Great Depression",
+      "year": 1929,
+      "url": "https://en.wikipedia.org/wiki/Great_Depression",
+      "why": "The crisis that shaped modern economics.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The 2007–2008 financial crisis",
+      "year": 2008,
+      "url": "https://en.wikipedia.org/wiki/2007%E2%80%932008_financial_crisis",
+      "why": "What went wrong and how policy responded.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Bretton Woods system",
+      "year": 1944,
+      "url": "https://en.wikipedia.org/wiki/Bretton_Woods_system",
+      "why": "The postwar international monetary order.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Tulip mania",
+      "year": 1637,
+      "url": "https://en.wikipedia.org/wiki/Tulip_mania",
+      "why": "An early and much-retold asset bubble.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The South Sea Bubble",
+      "year": 1720,
+      "url": "https://en.wikipedia.org/wiki/South_Sea_Bubble",
+      "why": "A British speculative frenzy.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Conversations with Tyler",
+      "creator": "Tyler Cowen",
+      "url": "https://conversationswithtyler.com/",
+      "why": "Long, curious interviews with unusual thinkers.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "EconTalk",
+      "creator": "Russ Roberts",
+      "url": "https://www.econtalk.org/",
+      "why": "Weekly conversations with economists and writers.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Planet Money",
+      "creator": "NPR",
+      "url": "https://www.npr.org/sections/money/",
+      "why": "Stories that make economics clear and fun.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Freakonomics Radio",
+      "creator": "Stephen Dubner",
+      "url": "https://freakonomics.com/series/freakonomics-radio/",
+      "why": "Economic thinking applied to odd questions.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Economics and Finance",
+      "creator": "Khan Academy",
+      "url": "https://www.khanacademy.org/economics-finance-domain",
+      "why": "Free lessons from basics to macroeconomics.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Marginal Revolution University",
+      "creator": "Cowen and Tabarrok",
+      "url": "https://mru.org/",
+      "why": "Short, free economics courses and videos.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Principles of Microeconomics (14.01)",
+      "creator": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/courses/14-01-principles-of-microeconomics-fall-2018/",
+      "why": "MIT’s intro microeconomics, free.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Game Theory",
+      "creator": "Ben Polak, Yale",
+      "url": "https://oyc.yale.edu/economics/econ-159",
+      "why": "A full Yale course on strategy.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Financial Markets",
+      "creator": "Robert Shiller, Yale",
+      "url": "https://oyc.yale.edu/economics/econ-252-08",
+      "why": "A Nobel laureate on how finance works.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Crash Course Economics",
+      "creator": "Jacob Clifford and Adriene Hill",
+      "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtPNZwz5_o_5uirJ8gQXnhEO",
+      "why": "A fast, friendly introduction.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Inside Job",
+      "creator": "Charles Ferguson",
+      "year": 2010,
+      "url": "https://en.wikipedia.org/wiki/Inside_Job_(2010_film)",
+      "why": "A documentary on the causes of the 2008 crisis.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Commanding Heights",
+      "creator": "Daniel Yergin",
+      "year": 2002,
+      "url": "https://en.wikipedia.org/wiki/Commanding_Heights",
+      "why": "The battle between government and markets.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "The Big Short",
+      "creator": "Adam McKay",
+      "year": 2015,
+      "url": "https://en.wikipedia.org/wiki/The_Big_Short_(film)",
+      "why": "The 2008 crisis, explained with humor.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Margin Call",
+      "creator": "J. C. Chandor",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Margin_Call_(film)",
+      "why": "One night inside a bank at the start of the crisis.",
+      "added": "2026-12-07"
     }
   ]
 }
