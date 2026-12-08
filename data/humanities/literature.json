@@ -72,6 +72,1156 @@
       "url": "https://www.theparisreview.org/interviews",
       "why": "Writers on how they actually work.",
       "added": "2026-11-06"
+    },
+
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Pride and Prejudice",
+      "creator": "Jane Austen",
+      "year": 1813,
+      "url": "https://www.gutenberg.org/ebooks/1342",
+      "why": "Manners, money, and misjudgment, with perfect comic timing.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Emma",
+      "creator": "Jane Austen",
+      "year": 1815,
+      "url": "https://www.gutenberg.org/ebooks/158",
+      "why": "A matchmaker who understands everyone but herself.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Persuasion",
+      "creator": "Jane Austen",
+      "year": 1817,
+      "url": "https://www.gutenberg.org/ebooks/105",
+      "why": "Austen’s quietest and most moving novel.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Jane Eyre",
+      "creator": "Charlotte Brontë",
+      "year": 1847,
+      "url": "https://www.gutenberg.org/ebooks/1260",
+      "why": "A governess claims her own voice and dignity.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Wuthering Heights",
+      "creator": "Emily Brontë",
+      "year": 1847,
+      "url": "https://www.gutenberg.org/ebooks/768",
+      "why": "A savage love story on the Yorkshire moors.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Great Expectations",
+      "creator": "Charles Dickens",
+      "year": 1861,
+      "url": "https://www.gutenberg.org/ebooks/1400",
+      "why": "Pip’s rise, fall, and education in what matters.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Tale of Two Cities",
+      "creator": "Charles Dickens",
+      "year": 1859,
+      "url": "https://www.gutenberg.org/ebooks/98",
+      "why": "London and Paris in the shadow of revolution.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Oliver Twist",
+      "creator": "Charles Dickens",
+      "year": 1838,
+      "url": "https://www.gutenberg.org/ebooks/730",
+      "why": "An orphan in the underworld of Victorian London.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Middlemarch",
+      "creator": "George Eliot",
+      "year": 1871,
+      "url": "https://www.gutenberg.org/ebooks/145",
+      "why": "A panorama of provincial life, often called the best English novel.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Dracula",
+      "creator": "Bram Stoker",
+      "year": 1897,
+      "url": "https://www.gutenberg.org/ebooks/345",
+      "why": "The vampire novel, told through letters and diaries.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Picture of Dorian Gray",
+      "creator": "Oscar Wilde",
+      "year": 1890,
+      "url": "https://www.gutenberg.org/ebooks/174",
+      "why": "A beautiful man and a portrait that ages for him.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Strange Case of Dr Jekyll and Mr Hyde",
+      "creator": "Robert Louis Stevenson",
+      "year": 1886,
+      "url": "https://www.gutenberg.org/ebooks/43",
+      "why": "The divided self in a short, tense novella.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Heart of Darkness",
+      "creator": "Joseph Conrad",
+      "year": 1899,
+      "url": "https://www.gutenberg.org/ebooks/219",
+      "why": "A journey up the Congo into moral darkness.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Treasure Island",
+      "creator": "Robert Louis Stevenson",
+      "year": 1883,
+      "url": "https://www.gutenberg.org/ebooks/120",
+      "why": "The great adventure story of pirates and buried gold.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Scarlet Letter",
+      "creator": "Nathaniel Hawthorne",
+      "year": 1850,
+      "url": "https://www.gutenberg.org/ebooks/33",
+      "why": "Sin, shame, and conscience in Puritan Boston.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Adventures of Huckleberry Finn",
+      "creator": "Mark Twain",
+      "year": 1884,
+      "url": "https://www.gutenberg.org/ebooks/76",
+      "why": "A boy and a runaway slave float down the Mississippi.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Adventures of Tom Sawyer",
+      "creator": "Mark Twain",
+      "year": 1876,
+      "url": "https://www.gutenberg.org/ebooks/74",
+      "why": "A boyhood in a Mississippi town.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Little Women",
+      "creator": "Louisa May Alcott",
+      "year": 1868,
+      "url": "https://www.gutenberg.org/ebooks/514",
+      "why": "Four sisters growing up during the Civil War.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Alice’s Adventures in Wonderland",
+      "creator": "Lewis Carroll",
+      "year": 1865,
+      "url": "https://www.gutenberg.org/ebooks/11",
+      "why": "A logic puzzle disguised as a children’s story.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Through the Looking-Glass",
+      "creator": "Lewis Carroll",
+      "year": 1871,
+      "url": "https://www.gutenberg.org/ebooks/12",
+      "why": "Alice steps through a mirror into a chess game.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Wonderful Wizard of Oz",
+      "creator": "L. Frank Baum",
+      "year": 1900,
+      "url": "https://www.gutenberg.org/ebooks/55",
+      "why": "The American fairy tale.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Anne of Green Gables",
+      "creator": "L. M. Montgomery",
+      "year": 1908,
+      "url": "https://www.gutenberg.org/ebooks/45",
+      "why": "An orphan with a big imagination finds a home.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Crime and Punishment",
+      "creator": "Fyodor Dostoevsky",
+      "year": 1866,
+      "url": "https://www.gutenberg.org/ebooks/2554",
+      "why": "A murder told from inside the murderer’s conscience.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Brothers Karamazov",
+      "creator": "Fyodor Dostoevsky",
+      "year": 1880,
+      "url": "https://www.gutenberg.org/ebooks/28054",
+      "why": "Faith, doubt, and a family destroyed by a murder.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Notes from Underground",
+      "creator": "Fyodor Dostoevsky",
+      "year": 1864,
+      "url": "https://www.gutenberg.org/ebooks/600",
+      "why": "The bitter voice of a man who rejects reason.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "War and Peace",
+      "creator": "Leo Tolstoy",
+      "year": 1869,
+      "url": "https://www.gutenberg.org/ebooks/2600",
+      "why": "Napoleon’s invasion of Russia as seen by hundreds of people.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Anna Karenina",
+      "creator": "Leo Tolstoy",
+      "year": 1878,
+      "url": "https://www.gutenberg.org/ebooks/1399",
+      "why": "A woman’s affair and the society that destroys her.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Madame Bovary",
+      "creator": "Gustave Flaubert",
+      "year": 1857,
+      "url": "https://www.gutenberg.org/ebooks/2413",
+      "why": "A provincial wife’s romantic dreams meet reality.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Les Misérables",
+      "creator": "Victor Hugo",
+      "year": 1862,
+      "url": "https://www.gutenberg.org/ebooks/135",
+      "why": "Redemption, justice, and revolution in France.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Count of Monte Cristo",
+      "creator": "Alexandre Dumas",
+      "year": 1844,
+      "url": "https://www.gutenberg.org/ebooks/1184",
+      "why": "The great story of betrayal and revenge.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Three Musketeers",
+      "creator": "Alexandre Dumas",
+      "year": 1844,
+      "url": "https://www.gutenberg.org/ebooks/1257",
+      "why": "Swordplay and friendship in Louis XIII’s France.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Don Quixote",
+      "creator": "Miguel de Cervantes",
+      "year": 1605,
+      "url": "https://www.gutenberg.org/ebooks/996",
+      "why": "The first modern novel, about a man who lives by his books.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Divine Comedy",
+      "creator": "Dante Alighieri",
+      "year": 1320,
+      "url": "https://www.gutenberg.org/ebooks/8800",
+      "why": "A journey through Hell, Purgatory, and Paradise.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Odyssey",
+      "creator": "Homer",
+      "year": -700,
+      "url": "https://www.gutenberg.org/ebooks/1727",
+      "why": "Odysseus’ ten-year journey home.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Iliad",
+      "creator": "Homer",
+      "year": -750,
+      "url": "https://www.gutenberg.org/ebooks/6130",
+      "why": "The wrath of Achilles in the Trojan War.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Aeneid",
+      "creator": "Virgil",
+      "year": -19,
+      "url": "https://www.gutenberg.org/ebooks/228",
+      "why": "Rome’s founding epic.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Beowulf",
+      "creator": "Anonymous",
+      "year": 1000,
+      "url": "https://www.gutenberg.org/ebooks/16328",
+      "why": "The oldest great poem in English.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Canterbury Tales",
+      "creator": "Geoffrey Chaucer",
+      "year": 1400,
+      "url": "https://www.gutenberg.org/ebooks/2383",
+      "why": "Pilgrims tell stories on the road to Canterbury.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Hamlet",
+      "creator": "William Shakespeare",
+      "year": 1603,
+      "url": "https://www.gutenberg.org/ebooks/1524",
+      "why": "A prince, a ghost, and the problem of action.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Macbeth",
+      "creator": "William Shakespeare",
+      "year": 1606,
+      "url": "https://www.gutenberg.org/ebooks/1533",
+      "why": "Ambition and its consequences.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "King Lear",
+      "creator": "William Shakespeare",
+      "year": 1606,
+      "url": "https://www.gutenberg.org/ebooks/1532",
+      "why": "An aging king and his daughters.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Othello",
+      "creator": "William Shakespeare",
+      "year": 1603,
+      "url": "https://www.gutenberg.org/ebooks/1531",
+      "why": "Jealousy and manipulation.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Romeo and Juliet",
+      "creator": "William Shakespeare",
+      "year": 1597,
+      "url": "https://www.gutenberg.org/ebooks/1513",
+      "why": "The most famous love story in English.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Midsummer Night’s Dream",
+      "creator": "William Shakespeare",
+      "year": 1600,
+      "url": "https://www.gutenberg.org/ebooks/1514",
+      "why": "Lovers, fairies, and a play within a play.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Tempest",
+      "creator": "William Shakespeare",
+      "year": 1611,
+      "url": "https://www.gutenberg.org/ebooks/23042",
+      "why": "Magic, forgiveness, and a farewell to the stage.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Faust",
+      "creator": "Johann Wolfgang von Goethe",
+      "year": 1808,
+      "url": "https://www.gutenberg.org/ebooks/14591",
+      "why": "A scholar bargains with the devil.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Trial",
+      "creator": "Franz Kafka",
+      "year": 1925,
+      "url": "https://www.gutenberg.org/ebooks/7849",
+      "why": "A man prosecuted for a crime no one names.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Ulysses",
+      "creator": "James Joyce",
+      "year": 1922,
+      "url": "https://www.gutenberg.org/ebooks/4300",
+      "why": "One day in Dublin, told in many styles.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Dubliners",
+      "creator": "James Joyce",
+      "year": 1914,
+      "url": "https://www.gutenberg.org/ebooks/2814",
+      "why": "Fifteen stories of ordinary lives in Dublin.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Portrait of the Artist as a Young Man",
+      "creator": "James Joyce",
+      "year": 1916,
+      "url": "https://www.gutenberg.org/ebooks/4217",
+      "why": "The making of a writer.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Great Gatsby",
+      "creator": "F. Scott Fitzgerald",
+      "year": 1925,
+      "url": "https://www.gutenberg.org/ebooks/64317",
+      "why": "The American dream, and its hollow center.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Mrs Dalloway",
+      "creator": "Virginia Woolf",
+      "year": 1925,
+      "url": "https://www.gutenberg.org/ebooks/63107",
+      "why": "One day in post-war London, told from the inside.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Turn of the Screw",
+      "creator": "Henry James",
+      "year": 1898,
+      "url": "https://www.gutenberg.org/ebooks/209",
+      "why": "A ghost story you cannot quite pin down.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Christmas Carol",
+      "creator": "Charles Dickens",
+      "year": 1843,
+      "url": "https://www.gutenberg.org/ebooks/46",
+      "why": "The ghost story of redemption.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Candide",
+      "creator": "Voltaire",
+      "year": 1759,
+      "url": "https://www.gutenberg.org/ebooks/19942",
+      "why": "A satire of optimism.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Gulliver’s Travels",
+      "creator": "Jonathan Swift",
+      "year": 1726,
+      "url": "https://www.gutenberg.org/ebooks/829",
+      "why": "A satire of mankind disguised as an adventure.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Robinson Crusoe",
+      "creator": "Daniel Defoe",
+      "year": 1719,
+      "url": "https://www.gutenberg.org/ebooks/521",
+      "why": "The castaway novel.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Tristram Shandy",
+      "creator": "Laurence Sterne",
+      "year": 1759,
+      "url": "https://www.gutenberg.org/ebooks/1079",
+      "why": "A novel that digresses its way through a life.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Decameron",
+      "creator": "Giovanni Boccaccio",
+      "year": 1353,
+      "url": "https://www.gutenberg.org/ebooks/23700",
+      "why": "A hundred tales told during the plague.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Ficciones",
+      "creator": "Jorge Luis Borges",
+      "year": 1944,
+      "url": "https://en.wikipedia.org/wiki/Ficciones",
+      "why": "Stories of labyrinths, mirrors, and infinite books.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Tale of Genji",
+      "creator": "Murasaki Shikibu",
+      "year": 1010,
+      "url": "https://en.wikipedia.org/wiki/The_Tale_of_Genji",
+      "why": "Often called the world’s first novel.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Journey to the West",
+      "creator": "Wu Cheng’en",
+      "year": 1592,
+      "url": "https://en.wikipedia.org/wiki/Journey_to_the_West",
+      "why": "The Monkey King on a pilgrimage to India.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Dream of the Red Chamber",
+      "creator": "Cao Xueqin",
+      "year": 1791,
+      "url": "https://en.wikipedia.org/wiki/Dream_of_the_Red_Chamber",
+      "why": "A family’s decline in Qing China.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "One Hundred Years of Solitude",
+      "creator": "Gabriel García Márquez",
+      "year": 1967,
+      "url": "https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude",
+      "why": "A family saga and a landmark of magical realism.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Things Fall Apart",
+      "creator": "Chinua Achebe",
+      "year": 1958,
+      "url": "https://en.wikipedia.org/wiki/Things_Fall_Apart",
+      "why": "Igbo life before and after colonial rule.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Beloved",
+      "creator": "Toni Morrison",
+      "year": 1987,
+      "url": "https://en.wikipedia.org/wiki/Beloved_(novel)",
+      "why": "The haunting legacy of slavery.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Invisible Man",
+      "creator": "Ralph Ellison",
+      "year": 1952,
+      "url": "https://en.wikipedia.org/wiki/Invisible_Man",
+      "why": "Identity and race in mid-century America.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Nineteen Eighty-Four",
+      "creator": "George Orwell",
+      "year": 1949,
+      "url": "https://en.wikipedia.org/wiki/Nineteen_Eighty-Four",
+      "why": "The classic novel of surveillance and truth.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Brave New World",
+      "creator": "Aldous Huxley",
+      "year": 1932,
+      "url": "https://en.wikipedia.org/wiki/Brave_New_World",
+      "why": "A society engineered for comfort.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "To Kill a Mockingbird",
+      "creator": "Harper Lee",
+      "year": 1960,
+      "url": "https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird",
+      "why": "Justice and prejudice in a Southern town.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Catch-22",
+      "creator": "Joseph Heller",
+      "year": 1961,
+      "url": "https://en.wikipedia.org/wiki/Catch-22",
+      "why": "A dark comedy about the absurdity of war.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Their Eyes Were Watching God",
+      "creator": "Zora Neale Hurston",
+      "year": 1937,
+      "url": "https://en.wikipedia.org/wiki/Their_Eyes_Were_Watching_God",
+      "why": "A woman’s search for her own voice.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Midnight’s Children",
+      "creator": "Salman Rushdie",
+      "year": 1981,
+      "url": "https://en.wikipedia.org/wiki/Midnight%27s_Children",
+      "why": "India’s independence, told through one family.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Pedro Páramo",
+      "creator": "Juan Rulfo",
+      "year": 1955,
+      "url": "https://en.wikipedia.org/wiki/Pedro_P%C3%A1ramo",
+      "why": "A ghost town and a forerunner of magical realism.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Master and Margarita",
+      "creator": "Mikhail Bulgakov",
+      "year": 1967,
+      "url": "https://en.wikipedia.org/wiki/The_Master_and_Margarita",
+      "why": "The devil visits Soviet Moscow.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "In Search of Lost Time",
+      "creator": "Marcel Proust",
+      "year": 1913,
+      "url": "https://en.wikipedia.org/wiki/In_Search_of_Lost_Time",
+      "why": "Memory and time in a vast modern novel.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Stranger",
+      "creator": "Albert Camus",
+      "year": 1942,
+      "url": "https://en.wikipedia.org/wiki/The_Stranger_(Camus_novel)",
+      "why": "A man indifferent to the world and to his own trial.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Waiting for Godot",
+      "creator": "Samuel Beckett",
+      "year": 1953,
+      "url": "https://en.wikipedia.org/wiki/Waiting_for_Godot",
+      "why": "Two men wait for someone who never comes.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Doll’s House",
+      "creator": "Henrik Ibsen",
+      "year": 1879,
+      "url": "https://www.gutenberg.org/ebooks/2542",
+      "why": "A wife leaves her husband, and the stage shakes.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Oedipus Rex",
+      "creator": "Sophocles",
+      "year": -429,
+      "url": "https://en.wikipedia.org/wiki/Oedipus_Rex",
+      "why": "The tragedy of a king who seeks the truth.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Antigone",
+      "creator": "Sophocles",
+      "year": -441,
+      "url": "https://en.wikipedia.org/wiki/Antigone_(Sophocles_play)",
+      "why": "Law against conscience.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Oresteia",
+      "creator": "Aeschylus",
+      "year": -458,
+      "url": "https://en.wikipedia.org/wiki/Oresteia",
+      "why": "The cycle of vengeance ends in a court of law.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Medea",
+      "creator": "Euripides",
+      "year": -431,
+      "url": "https://en.wikipedia.org/wiki/Medea_(play)",
+      "why": "A woman’s revenge on her husband.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Literary Hub",
+      "creator": "Literary Hub",
+      "url": "https://lithub.com/",
+      "why": "Essays and excerpts from the world of books.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "The New York Review of Books",
+      "creator": "NYRB",
+      "url": "https://www.nybooks.com/",
+      "why": "Long reviews and essays on books and ideas.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "London Review of Books",
+      "creator": "LRB",
+      "url": "https://www.lrb.co.uk/",
+      "why": "Essays and reviews with a distinctive voice.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Millions",
+      "creator": "The Millions",
+      "url": "https://themillions.com/",
+      "why": "Essays and criticism for readers.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Electric Literature",
+      "creator": "Electric Literature",
+      "url": "https://electricliterature.com/",
+      "why": "Fiction, essays, and book recommendations.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Project Gutenberg",
+      "creator": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/",
+      "why": "Over 70,000 free ebooks.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Standard Ebooks",
+      "creator": "Standard Ebooks",
+      "url": "https://standardebooks.org/",
+      "why": "Carefully produced public-domain ebooks.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Open Library",
+      "creator": "Internet Archive",
+      "url": "https://openlibrary.org/",
+      "why": "A catalog of every book, with many to borrow.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "The Nobel Prize in Literature",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nobel_Prize_in_Literature",
+      "why": "A century of laureates and what they wrote.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "The Western canon",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Western_canon",
+      "why": "The books long considered essential.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Poetics",
+      "creator": "Aristotle",
+      "year": -335,
+      "url": "https://en.wikipedia.org/wiki/Poetics_(Aristotle)",
+      "why": "The first great work of literary theory.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "On the Sublime",
+      "creator": "Longinus",
+      "year": 100,
+      "url": "https://en.wikipedia.org/wiki/On_the_Sublime",
+      "why": "What makes writing soar.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Defence of Poesy",
+      "creator": "Philip Sidney",
+      "year": 1595,
+      "url": "https://en.wikipedia.org/wiki/The_Defence_of_Poesy",
+      "why": "A defense of poetry against its critics.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Tradition and the Individual Talent",
+      "creator": "T. S. Eliot",
+      "year": 1919,
+      "url": "https://en.wikipedia.org/wiki/Tradition_and_the_Individual_Talent",
+      "why": "How a writer relates to the past.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "The Death of the Author",
+      "creator": "Roland Barthes",
+      "year": 1967,
+      "url": "https://en.wikipedia.org/wiki/The_Death_of_the_Author",
+      "why": "Why the reader, not the writer, completes a text.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Room of One’s Own",
+      "creator": "Virginia Woolf",
+      "year": 1929,
+      "url": "https://en.wikipedia.org/wiki/A_Room_of_One%27s_Own",
+      "why": "Money, space, and women’s writing.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Art as Technique",
+      "creator": "Viktor Shklovsky",
+      "year": 1917,
+      "url": "https://en.wikipedia.org/wiki/Defamiliarization",
+      "why": "Art makes the familiar strange.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "book",
+      "title": "Mimesis",
+      "creator": "Erich Auerbach",
+      "year": 1946,
+      "url": "https://en.wikipedia.org/wiki/Mimesis:_The_Representation_of_Reality_in_Western_Literature",
+      "why": "How Western literature represents reality.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "book",
+      "title": "Anatomy of Criticism",
+      "creator": "Northrop Frye",
+      "year": 1957,
+      "url": "https://en.wikipedia.org/wiki/Anatomy_of_Criticism",
+      "why": "A systematic theory of literature.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "book",
+      "title": "The Anxiety of Influence",
+      "creator": "Harold Bloom",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/The_Anxiety_of_Influence",
+      "why": "How poets struggle with their predecessors.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "book",
+      "title": "The Western Canon",
+      "creator": "Harold Bloom",
+      "year": 1994,
+      "url": "https://en.wikipedia.org/wiki/The_Western_Canon",
+      "why": "A defense of the great books.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Dead Poets Society",
+      "creator": "Peter Weir",
+      "year": 1989,
+      "url": "https://en.wikipedia.org/wiki/Dead_Poets_Society",
+      "why": "A teacher who makes poetry matter.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Bright Star",
+      "creator": "Jane Campion",
+      "year": 2009,
+      "url": "https://en.wikipedia.org/wiki/Bright_Star_(film)",
+      "why": "The love story of John Keats and Fanny Brawne.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Shakespeare in Love",
+      "creator": "John Madden",
+      "year": 1998,
+      "url": "https://en.wikipedia.org/wiki/Shakespeare_in_Love",
+      "why": "A comic imagining of Romeo and Juliet’s writing.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Stranger than Fiction",
+      "creator": "Marc Forster",
+      "year": 2006,
+      "url": "https://en.wikipedia.org/wiki/Stranger_than_Fiction_(2006_film)",
+      "why": "A man learns he is a character in a novel.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Adaptation",
+      "creator": "Spike Jonze",
+      "year": 2002,
+      "url": "https://en.wikipedia.org/wiki/Adaptation_(film)",
+      "why": "A screenwriter struggles to adapt a book.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "The Hours",
+      "creator": "Stephen Daldry",
+      "year": 2002,
+      "url": "https://en.wikipedia.org/wiki/The_Hours_(film)",
+      "why": "Three women linked by Mrs Dalloway.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Ran",
+      "creator": "Akira Kurosawa",
+      "year": 1985,
+      "url": "https://en.wikipedia.org/wiki/Ran_(film)",
+      "why": "King Lear in feudal Japan.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Throne of Blood",
+      "creator": "Akira Kurosawa",
+      "year": 1957,
+      "url": "https://en.wikipedia.org/wiki/Throne_of_Blood",
+      "why": "Macbeth in feudal Japan.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Hamlet",
+      "creator": "Kenneth Branagh",
+      "year": 1996,
+      "url": "https://en.wikipedia.org/wiki/Hamlet_(1996_film)",
+      "why": "The full text of Hamlet on screen.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Pride and Prejudice",
+      "creator": "BBC",
+      "year": 1995,
+      "url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice_(1995_TV_series)",
+      "why": "The beloved BBC adaptation.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Crash Course Literature",
+      "creator": "John Green",
+      "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtOeEc9ME62zTfqc0h6Pe8vb",
+      "why": "Quick, funny looks at classic books.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "archive",
+      "title": "LibriVox",
+      "creator": "LibriVox",
+      "url": "https://librivox.org/",
+      "why": "Free public-domain audiobooks read by volunteers.",
+      "added": "2026-12-07"
     }
+
   ]
 }

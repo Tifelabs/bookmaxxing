@@ -63,6 +63,985 @@
       "url": "https://en.wikipedia.org/wiki/Famine,_Affluence,_and_Morality",
       "why": "If you can prevent suffering at small cost, must you?",
       "added": "2026-11-05"
+    },
+
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Apology",
+      "creator": "Plato",
+      "year": -399,
+      "url": "https://www.gutenberg.org/ebooks/1656",
+      "why": "Socrates defends himself at his trial.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Symposium",
+      "creator": "Plato",
+      "year": -385,
+      "url": "https://en.wikipedia.org/wiki/Symposium_(Plato)",
+      "why": "A dinner party and speeches on the nature of love.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Phaedo",
+      "creator": "Plato",
+      "year": -360,
+      "url": "https://en.wikipedia.org/wiki/Phaedo",
+      "why": "Socrates’ last hours and arguments for the soul’s immortality.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Meno",
+      "creator": "Plato",
+      "year": -380,
+      "url": "https://en.wikipedia.org/wiki/Meno",
+      "why": "Can virtue be taught?",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Nicomachean Ethics",
+      "creator": "Aristotle",
+      "year": -340,
+      "url": "https://en.wikipedia.org/wiki/Nicomachean_Ethics",
+      "why": "Happiness as a life of virtue.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Politics",
+      "creator": "Aristotle",
+      "year": -330,
+      "url": "https://en.wikipedia.org/wiki/Politics_(Aristotle)",
+      "why": "Man as a political animal and the best constitution.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Metaphysics",
+      "creator": "Aristotle",
+      "year": -350,
+      "url": "https://en.wikipedia.org/wiki/Metaphysics_(Aristotle)",
+      "why": "The study of being as being.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Letters from a Stoic",
+      "creator": "Seneca",
+      "year": 65,
+      "url": "https://en.wikipedia.org/wiki/Moral_letters_to_Lucilius",
+      "why": "Practical advice on living well.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Confessions",
+      "creator": "Augustine",
+      "year": 400,
+      "url": "https://en.wikipedia.org/wiki/Confessions_(Augustine)",
+      "why": "An early autobiography and a work of philosophy.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Consolation of Philosophy",
+      "creator": "Boethius",
+      "year": 524,
+      "url": "https://en.wikipedia.org/wiki/The_Consolation_of_Philosophy",
+      "why": "Written in prison, waiting for execution.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Summa Theologiae",
+      "creator": "Thomas Aquinas",
+      "year": 1274,
+      "url": "https://en.wikipedia.org/wiki/Summa_Theologiae",
+      "why": "The medieval synthesis of faith and reason.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Leviathan",
+      "creator": "Thomas Hobbes",
+      "year": 1651,
+      "url": "https://www.gutenberg.org/ebooks/3207",
+      "why": "Why people accept a sovereign to escape the war of all against all.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Discourse on Method",
+      "creator": "René Descartes",
+      "year": 1637,
+      "url": "https://www.gutenberg.org/ebooks/59",
+      "why": "Where “I think, therefore I am” comes from.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Meditations on First Philosophy",
+      "creator": "René Descartes",
+      "year": 1641,
+      "url": "https://en.wikipedia.org/wiki/Meditations_on_First_Philosophy",
+      "why": "Doubting everything to find certainty.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Ethics",
+      "creator": "Baruch Spinoza",
+      "year": 1677,
+      "url": "https://www.gutenberg.org/ebooks/3800",
+      "why": "A geometric argument that God and Nature are one.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "An Essay Concerning Human Understanding",
+      "creator": "John Locke",
+      "year": 1689,
+      "url": "https://en.wikipedia.org/wiki/An_Essay_Concerning_Human_Understanding",
+      "why": "The mind as a blank slate.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Two Treatises of Government",
+      "creator": "John Locke",
+      "year": 1689,
+      "url": "https://en.wikipedia.org/wiki/Two_Treatises_of_Government",
+      "why": "The case for natural rights and consent.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Treatise of Human Nature",
+      "creator": "David Hume",
+      "year": 1739,
+      "url": "https://en.wikipedia.org/wiki/A_Treatise_of_Human_Nature",
+      "why": "An attempt to found a science of man.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "An Enquiry Concerning Human Understanding",
+      "creator": "David Hume",
+      "year": 1748,
+      "url": "https://en.wikipedia.org/wiki/An_Enquiry_Concerning_Human_Understanding",
+      "why": "A clearer statement of Hume’s skepticism.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Social Contract",
+      "creator": "Jean-Jacques Rousseau",
+      "year": 1762,
+      "url": "https://en.wikipedia.org/wiki/The_Social_Contract",
+      "why": "“Man is born free, and everywhere he is in chains.”",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Critique of Pure Reason",
+      "creator": "Immanuel Kant",
+      "year": 1781,
+      "url": "https://www.gutenberg.org/ebooks/4280",
+      "why": "What can reason know, and what are its limits?",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Groundwork of the Metaphysics of Morals",
+      "creator": "Immanuel Kant",
+      "year": 1785,
+      "url": "https://en.wikipedia.org/wiki/Groundwork_of_the_Metaphysics_of_Morals",
+      "why": "The categorical imperative.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Phenomenology of Spirit",
+      "creator": "G. W. F. Hegel",
+      "year": 1807,
+      "url": "https://en.wikipedia.org/wiki/Phenomenology_of_Spirit",
+      "why": "Consciousness developing through history.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The World as Will and Representation",
+      "creator": "Arthur Schopenhauer",
+      "year": 1818,
+      "url": "https://en.wikipedia.org/wiki/The_World_as_Will_and_Representation",
+      "why": "A pessimistic philosophy of striving.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "On Liberty",
+      "creator": "John Stuart Mill",
+      "year": 1859,
+      "url": "https://www.gutenberg.org/ebooks/34901",
+      "why": "The classic defense of free expression and individuality.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Utilitarianism",
+      "creator": "John Stuart Mill",
+      "year": 1863,
+      "url": "https://en.wikipedia.org/wiki/Utilitarianism_(book)",
+      "why": "The greatest happiness principle.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Fear and Trembling",
+      "creator": "Søren Kierkegaard",
+      "year": 1843,
+      "url": "https://en.wikipedia.org/wiki/Fear_and_Trembling",
+      "why": "Faith and the story of Abraham.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Beyond Good and Evil",
+      "creator": "Friedrich Nietzsche",
+      "year": 1886,
+      "url": "https://www.gutenberg.org/ebooks/4363",
+      "why": "A challenge to inherited moral assumptions.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Thus Spoke Zarathustra",
+      "creator": "Friedrich Nietzsche",
+      "year": 1883,
+      "url": "https://www.gutenberg.org/ebooks/1998",
+      "why": "A philosophical epic about the overman.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "On the Genealogy of Morality",
+      "creator": "Friedrich Nietzsche",
+      "year": 1887,
+      "url": "https://en.wikipedia.org/wiki/On_the_Genealogy_of_Morality",
+      "why": "Where our moral ideas came from.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Problems of Philosophy",
+      "creator": "Bertrand Russell",
+      "year": 1912,
+      "url": "https://www.gutenberg.org/ebooks/5827",
+      "why": "A short, clear introduction to the big questions.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Philosophical Investigations",
+      "creator": "Ludwig Wittgenstein",
+      "year": 1953,
+      "url": "https://en.wikipedia.org/wiki/Philosophical_Investigations",
+      "why": "Meaning as use, and a break with the Tractatus.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Being and Time",
+      "creator": "Martin Heidegger",
+      "year": 1927,
+      "url": "https://en.wikipedia.org/wiki/Being_and_Time",
+      "why": "The question of what it is to be.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Being and Nothingness",
+      "creator": "Jean-Paul Sartre",
+      "year": 1943,
+      "url": "https://en.wikipedia.org/wiki/Being_and_Nothingness",
+      "why": "Freedom and consciousness in existentialism.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Myth of Sisyphus",
+      "creator": "Albert Camus",
+      "year": 1942,
+      "url": "https://en.wikipedia.org/wiki/The_Myth_of_Sisyphus",
+      "why": "Is life worth living in an absurd world?",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Second Sex",
+      "creator": "Simone de Beauvoir",
+      "year": 1949,
+      "url": "https://en.wikipedia.org/wiki/The_Second_Sex",
+      "why": "“One is not born, but rather becomes, a woman.”",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Logic of Scientific Discovery",
+      "creator": "Karl Popper",
+      "year": 1934,
+      "url": "https://en.wikipedia.org/wiki/The_Logic_of_Scientific_Discovery",
+      "why": "Falsifiability as the mark of science.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Open Society and Its Enemies",
+      "creator": "Karl Popper",
+      "year": 1945,
+      "url": "https://en.wikipedia.org/wiki/The_Open_Society_and_Its_Enemies",
+      "why": "A defense of liberal democracy against totalitarianism.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Structure of Scientific Revolutions",
+      "creator": "Thomas Kuhn",
+      "year": 1962,
+      "url": "https://en.wikipedia.org/wiki/The_Structure_of_Scientific_Revolutions",
+      "why": "Paradigm shifts in science.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Theory of Justice",
+      "creator": "John Rawls",
+      "year": 1971,
+      "url": "https://en.wikipedia.org/wiki/A_Theory_of_Justice",
+      "why": "Justice as fairness, behind a veil of ignorance.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Anarchy, State, and Utopia",
+      "creator": "Robert Nozick",
+      "year": 1974,
+      "url": "https://en.wikipedia.org/wiki/Anarchy,_State,_and_Utopia",
+      "why": "The case for a minimal state.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Naming and Necessity",
+      "creator": "Saul Kripke",
+      "year": 1980,
+      "url": "https://en.wikipedia.org/wiki/Naming_and_Necessity",
+      "why": "A revolution in the philosophy of language.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Reasons and Persons",
+      "creator": "Derek Parfit",
+      "year": 1984,
+      "url": "https://en.wikipedia.org/wiki/Reasons_and_Persons",
+      "why": "Personal identity and what matters.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A History of Western Philosophy",
+      "creator": "Bertrand Russell",
+      "year": 1945,
+      "url": "https://en.wikipedia.org/wiki/A_History_of_Western_Philosophy",
+      "why": "A lively, opinionated survey.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Sophie’s World",
+      "creator": "Jostein Gaarder",
+      "year": 1991,
+      "url": "https://en.wikipedia.org/wiki/Sophie%27s_World",
+      "why": "A novel that teaches the history of philosophy.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "On Bullshit",
+      "creator": "Harry Frankfurt",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/On_Bullshit",
+      "why": "A short philosophical essay on a common phenomenon.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Analects",
+      "creator": "Confucius",
+      "year": -479,
+      "url": "https://en.wikipedia.org/wiki/Analects",
+      "why": "The sayings of Confucius.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Zhuangzi",
+      "creator": "Zhuang Zhou",
+      "year": -300,
+      "url": "https://en.wikipedia.org/wiki/Zhuangzi_(book)",
+      "why": "Daoist stories on freedom and perspective.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Internet Encyclopedia of Philosophy",
+      "creator": "IEP",
+      "url": "https://iep.utm.edu/",
+      "why": "Peer-reviewed articles at a more accessible level.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "PhilPapers",
+      "creator": "PhilPapers",
+      "url": "https://philpapers.org/",
+      "why": "The index of philosophy research.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Daily Nous",
+      "creator": "Justin Weinberg",
+      "url": "https://dailynous.com/",
+      "why": "News and discussion from academic philosophy.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "newsletter",
+      "title": "Astral Codex Ten",
+      "creator": "Scott Alexander",
+      "url": "https://www.astralcodexten.com/",
+      "why": "Long, curious essays on reason, science, and society.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Philosophy Now",
+      "creator": "Philosophy Now",
+      "url": "https://philosophynow.org/",
+      "why": "Articles for general readers.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Aeon: Philosophy",
+      "creator": "Aeon",
+      "url": "https://aeon.co/philosophy",
+      "why": "Long-form essays on philosophy.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Crooked Timber",
+      "creator": "Academic contributors",
+      "url": "https://crookedtimber.org/",
+      "why": "Academics on politics, theory, and culture.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Early Modern Texts",
+      "creator": "Jonathan Bennett",
+      "url": "https://www.earlymoderntexts.com/",
+      "why": "Descartes to Kant in clear modern English.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Hume Texts Online",
+      "creator": "Hume Society",
+      "url": "https://davidhume.org/",
+      "why": "Hume’s works, free online.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Nietzsche Source",
+      "creator": "Paolo D’Iorio",
+      "url": "http://www.nietzschesource.org/",
+      "why": "The works and letters of Nietzsche.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Outline of philosophy",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Outline_of_philosophy",
+      "why": "A map of philosophy and its branches.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Timeline of Western philosophers",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Timeline_of_Western_philosophers",
+      "why": "A chronology from antiquity to now.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Allegory of the cave",
+      "creator": "Plato",
+      "year": -375,
+      "url": "https://en.wikipedia.org/wiki/Allegory_of_the_cave",
+      "why": "A parable about illusion and knowledge.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The trolley problem",
+      "creator": "Philippa Foot",
+      "year": 1967,
+      "url": "https://en.wikipedia.org/wiki/Trolley_problem",
+      "why": "A thought experiment on the ethics of harm.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The Ship of Theseus",
+      "creator": "Plutarch",
+      "year": 100,
+      "url": "https://en.wikipedia.org/wiki/Ship_of_Theseus",
+      "why": "If every part is replaced, is it the same thing?",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Brain in a vat",
+      "creator": "Hilary Putnam",
+      "year": 1981,
+      "url": "https://en.wikipedia.org/wiki/Brain_in_a_vat",
+      "why": "A modern version of skeptical doubt.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The Gettier problem",
+      "creator": "Edmund Gettier",
+      "year": 1963,
+      "url": "https://en.wikipedia.org/wiki/Gettier_problem",
+      "why": "Why justified true belief is not enough for knowledge.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The experience machine",
+      "creator": "Robert Nozick",
+      "year": 1974,
+      "url": "https://en.wikipedia.org/wiki/Experience_machine",
+      "why": "Would you plug into perfect happiness?",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The veil of ignorance",
+      "creator": "John Rawls",
+      "year": 1971,
+      "url": "https://en.wikipedia.org/wiki/Original_position",
+      "why": "Choosing society’s rules without knowing your place.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Two Dogmas of Empiricism",
+      "creator": "W. V. O. Quine",
+      "year": 1951,
+      "url": "https://en.wikipedia.org/wiki/Two_Dogmas_of_Empiricism",
+      "why": "An attack on the analytic-synthetic distinction.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "On Denoting",
+      "creator": "Bertrand Russell",
+      "year": 1905,
+      "url": "https://en.wikipedia.org/wiki/On_Denoting",
+      "why": "A theory of how descriptions refer.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "On Sense and Reference",
+      "creator": "Gottlob Frege",
+      "year": 1892,
+      "url": "https://en.wikipedia.org/wiki/Sense_and_reference",
+      "why": "Why “Morning Star” and “Evening Star” differ in meaning.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "A Defense of Abortion",
+      "creator": "Judith Jarvis Thomson",
+      "year": 1971,
+      "url": "https://en.wikipedia.org/wiki/A_Defense_of_Abortion",
+      "why": "A famous thought-experiment argument in applied ethics.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Freedom and Resentment",
+      "creator": "P. F. Strawson",
+      "year": 1962,
+      "url": "https://en.wikipedia.org/wiki/Freedom_and_Resentment",
+      "why": "Reactive attitudes and moral responsibility.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "What Is Enlightenment?",
+      "creator": "Immanuel Kant",
+      "year": 1784,
+      "url": "https://en.wikipedia.org/wiki/What_Is_Enlightenment%3F",
+      "why": "“Dare to know.”",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Two Concepts of Liberty",
+      "creator": "Isaiah Berlin",
+      "year": 1958,
+      "url": "https://en.wikipedia.org/wiki/Two_Concepts_of_Liberty",
+      "why": "Negative and positive freedom.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Moral Luck",
+      "creator": "Bernard Williams",
+      "year": 1976,
+      "url": "https://en.wikipedia.org/wiki/Moral_luck",
+      "why": "Can luck affect how blameworthy we are?",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Existentialism Is a Humanism",
+      "creator": "Jean-Paul Sartre",
+      "year": 1946,
+      "url": "https://en.wikipedia.org/wiki/Existentialism_Is_a_Humanism",
+      "why": "Sartre’s defense of his philosophy.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The problem of evil",
+      "year": -300,
+      "url": "https://en.wikipedia.org/wiki/Problem_of_evil",
+      "why": "Why does a good God allow suffering?",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Pascal’s wager",
+      "creator": "Blaise Pascal",
+      "year": 1670,
+      "url": "https://en.wikipedia.org/wiki/Pascal%27s_wager",
+      "why": "A bet on belief in God.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Are You Living in a Computer Simulation?",
+      "creator": "Nick Bostrom",
+      "year": 2003,
+      "url": "https://en.wikipedia.org/wiki/Simulation_hypothesis",
+      "why": "An argument that we may be simulated.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Newcomb’s problem",
+      "creator": "William Newcomb",
+      "year": 1960,
+      "url": "https://en.wikipedia.org/wiki/Newcomb%27s_paradox",
+      "why": "A paradox about prediction and choice.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The sorites paradox",
+      "creator": "Eubulides",
+      "year": -350,
+      "url": "https://en.wikipedia.org/wiki/Sorites_paradox",
+      "why": "When does a heap stop being a heap?",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Zeno’s paradoxes",
+      "creator": "Zeno of Elea",
+      "year": -450,
+      "url": "https://en.wikipedia.org/wiki/Zeno%27s_paradoxes",
+      "why": "Arguments that motion is impossible.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The is–ought problem",
+      "creator": "David Hume",
+      "year": 1739,
+      "url": "https://en.wikipedia.org/wiki/Is%E2%80%93ought_problem",
+      "why": "You cannot derive what ought to be from what is.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Occam’s razor",
+      "creator": "William of Ockham",
+      "year": 1320,
+      "url": "https://en.wikipedia.org/wiki/Occam%27s_razor",
+      "why": "Do not multiply entities without need.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The categorical imperative",
+      "creator": "Immanuel Kant",
+      "year": 1785,
+      "url": "https://en.wikipedia.org/wiki/Categorical_imperative",
+      "why": "Act only on rules you could will as universal law.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The philosophical zombie",
+      "creator": "David Chalmers",
+      "year": 1996,
+      "url": "https://en.wikipedia.org/wiki/Philosophical_zombie",
+      "why": "A being just like us but with no inner experience.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Mary’s room",
+      "creator": "Frank Jackson",
+      "year": 1982,
+      "url": "https://en.wikipedia.org/wiki/Knowledge_argument",
+      "why": "Does knowing all the physics tell you what red is like?",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Free will",
+      "year": -400,
+      "url": "https://en.wikipedia.org/wiki/Free_will",
+      "why": "Are our choices free, or determined?",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Death",
+      "creator": "Shelly Kagan, Yale",
+      "url": "https://oyc.yale.edu/philosophy/phil-176",
+      "why": "A full Yale course on mortality and meaning.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Justice",
+      "creator": "Michael Sandel, Harvard",
+      "url": "https://justiceharvard.org/",
+      "why": "Harvard’s famous course on moral and political philosophy.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Philosophize This!",
+      "creator": "Stephen West",
+      "url": "https://www.philosophizethis.org/",
+      "why": "The history of philosophy, in order.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "History of Philosophy Without Any Gaps",
+      "creator": "Peter Adamson",
+      "url": "https://historyofphilosophy.net/",
+      "why": "A thorough podcast history, from the Greeks onward.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Philosophy Bites",
+      "creator": "Warburton and Edmonds",
+      "url": "https://philosophybites.com/",
+      "why": "Short interviews with leading philosophers.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Crash Course Philosophy",
+      "creator": "Hank Green",
+      "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtNgK6MZucdYldNkMybYIHKR",
+      "why": "A quick, friendly introduction.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Closer to Truth",
+      "creator": "Robert Lawrence Kuhn",
+      "url": "https://www.closertotruth.com/",
+      "why": "Interviews on consciousness, cosmos, and meaning.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Wireless Philosophy",
+      "creator": "Yale and MIT",
+      "url": "https://www.wi-phi.com/",
+      "why": "Short video lessons from professors.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "The Seventh Seal",
+      "creator": "Ingmar Bergman",
+      "year": 1957,
+      "url": "https://en.wikipedia.org/wiki/The_Seventh_Seal",
+      "why": "A knight plays chess with Death.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Waking Life",
+      "creator": "Richard Linklater",
+      "year": 2001,
+      "url": "https://en.wikipedia.org/wiki/Waking_Life",
+      "why": "An animated film of dreams and philosophical talk.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Examined Life",
+      "creator": "Astra Taylor",
+      "year": 2008,
+      "url": "https://en.wikipedia.org/wiki/Examined_Life_(film)",
+      "why": "Philosophers discuss ideas while walking through cities.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "The Matrix",
+      "creator": "The Wachowskis",
+      "year": 1999,
+      "url": "https://en.wikipedia.org/wiki/The_Matrix",
+      "why": "A film built on Plato, Descartes, and Baudrillard.",
+      "added": "2026-12-07"
     }
   ]
 }

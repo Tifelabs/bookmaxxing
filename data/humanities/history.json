@@ -41,6 +41,969 @@
       "url": "https://www.loc.gov/collections/",
       "why": "Photographs, maps, manuscripts, and newspapers.",
       "added": "2026-11-08"
+    },
+
+    {
+      "section": "books",
+      "type": "book",
+      "title": "History of the Peloponnesian War",
+      "creator": "Thucydides",
+      "year": -411,
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Peloponnesian_War",
+      "why": "The model of sober, analytical history.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Anabasis",
+      "creator": "Xenophon",
+      "year": -370,
+      "url": "https://en.wikipedia.org/wiki/Anabasis_(Xenophon)",
+      "why": "Greek mercenaries fight their way home through Persia.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Parallel Lives",
+      "creator": "Plutarch",
+      "year": 100,
+      "url": "https://en.wikipedia.org/wiki/Parallel_Lives",
+      "why": "Paired biographies of Greeks and Romans.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Annals",
+      "creator": "Tacitus",
+      "year": 116,
+      "url": "https://en.wikipedia.org/wiki/Annals_(Tacitus)",
+      "why": "Rome under the early emperors, in biting prose.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Commentarii de Bello Gallico",
+      "creator": "Julius Caesar",
+      "year": -50,
+      "url": "https://en.wikipedia.org/wiki/Commentarii_de_Bello_Gallico",
+      "why": "Caesar’s own account of conquering Gaul.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Res Gestae Divi Augusti",
+      "creator": "Augustus",
+      "year": 14,
+      "url": "https://en.wikipedia.org/wiki/Res_Gestae_Divi_Augusti",
+      "why": "The first Roman emperor’s account of his achievements.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Jewish War",
+      "creator": "Josephus",
+      "year": 75,
+      "url": "https://en.wikipedia.org/wiki/The_Jewish_War",
+      "why": "An eyewitness account of the revolt against Rome.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Records of the Grand Historian",
+      "creator": "Sima Qian",
+      "year": -94,
+      "url": "https://en.wikipedia.org/wiki/Records_of_the_Grand_Historian",
+      "why": "The foundation of Chinese historical writing.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Travels of Marco Polo",
+      "creator": "Marco Polo",
+      "year": 1300,
+      "url": "https://en.wikipedia.org/wiki/The_Travels_of_Marco_Polo",
+      "why": "A Venetian’s account of Asia in the 13th century.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Muqaddimah",
+      "creator": "Ibn Khaldun",
+      "year": 1377,
+      "url": "https://en.wikipedia.org/wiki/Muqaddimah",
+      "why": "An early theory of how societies rise and fall.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Guns, Germs, and Steel",
+      "creator": "Jared Diamond",
+      "year": 1997,
+      "url": "https://en.wikipedia.org/wiki/Guns,_Germs,_and_Steel",
+      "why": "Why some societies came to dominate others.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Art of War",
+      "creator": "Sun Tzu",
+      "year": -500,
+      "url": "https://www.gutenberg.org/ebooks/132",
+      "why": "Strategy as avoiding the fight.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Rise and Fall of the Third Reich",
+      "creator": "William L. Shirer",
+      "year": 1960,
+      "url": "https://en.wikipedia.org/wiki/The_Rise_and_Fall_of_the_Third_Reich",
+      "why": "A journalist’s history of Nazi Germany.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Guns of August",
+      "creator": "Barbara Tuchman",
+      "year": 1962,
+      "url": "https://en.wikipedia.org/wiki/The_Guns_of_August",
+      "why": "The first month of the First World War.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Distant Mirror",
+      "creator": "Barbara Tuchman",
+      "year": 1978,
+      "url": "https://en.wikipedia.org/wiki/A_Distant_Mirror",
+      "why": "The calamitous fourteenth century.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Making of the English Working Class",
+      "creator": "E. P. Thompson",
+      "year": 1963,
+      "url": "https://en.wikipedia.org/wiki/The_Making_of_the_English_Working_Class",
+      "why": "History from below, and a landmark of social history.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Orientalism",
+      "creator": "Edward Said",
+      "year": 1978,
+      "url": "https://en.wikipedia.org/wiki/Orientalism_(book)",
+      "why": "How the West imagined the East.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Black Jacobins",
+      "creator": "C. L. R. James",
+      "year": 1938,
+      "url": "https://en.wikipedia.org/wiki/The_Black_Jacobins",
+      "why": "The Haitian Revolution and Toussaint Louverture.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Capitalism and Slavery",
+      "creator": "Eric Williams",
+      "year": 1944,
+      "url": "https://en.wikipedia.org/wiki/Capitalism_and_Slavery",
+      "why": "Slavery’s role in building British capitalism.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Silk Roads",
+      "creator": "Peter Frankopan",
+      "year": 2015,
+      "url": "https://en.wikipedia.org/wiki/The_Silk_Roads",
+      "why": "World history told from the crossroads of Asia.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "SPQR",
+      "creator": "Mary Beard",
+      "year": 2015,
+      "url": "https://en.wikipedia.org/wiki/SPQR:_A_History_of_Ancient_Rome",
+      "why": "A fresh history of Rome by a leading classicist.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Postwar",
+      "creator": "Tony Judt",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/Postwar:_A_History_of_Europe_Since_1945",
+      "why": "The history of Europe after the Second World War.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Warmth of Other Suns",
+      "creator": "Isabel Wilkerson",
+      "year": 2010,
+      "url": "https://en.wikipedia.org/wiki/The_Warmth_of_Other_Suns",
+      "why": "The Great Migration of Black Americans.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Battle Cry of Freedom",
+      "creator": "James McPherson",
+      "year": 1988,
+      "url": "https://en.wikipedia.org/wiki/Battle_Cry_of_Freedom_(book)",
+      "why": "A one-volume history of the American Civil War.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Cheese and the Worms",
+      "creator": "Carlo Ginzburg",
+      "year": 1976,
+      "url": "https://en.wikipedia.org/wiki/The_Cheese_and_the_Worms",
+      "why": "A miller’s heretical world in the sixteenth century.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Montaillou",
+      "creator": "Emmanuel Le Roy Ladurie",
+      "year": 1975,
+      "url": "https://en.wikipedia.org/wiki/Montaillou_(book)",
+      "why": "Daily life in a medieval village, from inquisition records.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Mediterranean and the Mediterranean World in the Age of Philip II",
+      "creator": "Fernand Braudel",
+      "year": 1949,
+      "url": "https://en.wikipedia.org/wiki/The_Mediterranean_and_the_Mediterranean_World_in_the_Age_of_Philip_II",
+      "why": "The long view of geography and time.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "1491",
+      "creator": "Charles C. Mann",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/1491:_New_Revelations_of_the_Americas_Before_Columbus",
+      "why": "The Americas before Columbus.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "What Is History?",
+      "creator": "E. H. Carr",
+      "year": 1961,
+      "url": "https://en.wikipedia.org/wiki/What_Is_History%3F",
+      "why": "A classic on how historians work.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Idea of History",
+      "creator": "R. G. Collingwood",
+      "year": 1946,
+      "url": "https://en.wikipedia.org/wiki/The_Idea_of_History",
+      "why": "A philosopher’s account of historical thinking.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Imagined Communities",
+      "creator": "Benedict Anderson",
+      "year": 1983,
+      "url": "https://en.wikipedia.org/wiki/Imagined_Communities",
+      "why": "How nations come to be felt as real.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Old Regime and the Revolution",
+      "creator": "Alexis de Tocqueville",
+      "year": 1856,
+      "url": "https://en.wikipedia.org/wiki/The_Old_Regime_and_the_Revolution",
+      "why": "Why the French Revolution happened.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Reflections on the Revolution in France",
+      "creator": "Edmund Burke",
+      "year": 1790,
+      "url": "https://en.wikipedia.org/wiki/Reflections_on_the_Revolution_in_France",
+      "why": "The founding text of modern conservatism.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Historian’s Craft",
+      "creator": "Marc Bloch",
+      "year": 1949,
+      "url": "https://en.wikipedia.org/wiki/The_Historian%27s_Craft",
+      "why": "A founder of the Annales school on method.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Sapiens",
+      "creator": "Yuval Noah Harari",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Sapiens:_A_Brief_History_of_Humankind",
+      "why": "A sweeping, much-debated history of our species.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "A Collection of Unmitigated Pedantry",
+      "creator": "Bret Devereaux",
+      "url": "https://acoup.blog/",
+      "why": "A military historian on how ancient societies worked.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Our World in Data",
+      "creator": "Max Roser and others",
+      "url": "https://ourworldindata.org/",
+      "why": "Long-run charts of health, poverty, and the environment.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Perseus Digital Library",
+      "creator": "Tufts University",
+      "url": "https://www.perseus.tufts.edu/hopper/",
+      "why": "Classical texts in Greek, Latin, and English.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Internet History Sourcebooks",
+      "creator": "Fordham University",
+      "url": "https://sourcebooks.fordham.edu/",
+      "why": "Primary sources from ancient to modern history.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "The Avalon Project",
+      "creator": "Yale Law School",
+      "url": "https://avalon.law.yale.edu/",
+      "why": "Documents in law, history, and diplomacy.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Founders Online",
+      "creator": "National Archives",
+      "url": "https://founders.archives.gov/",
+      "why": "The papers of the American founders.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Europeana",
+      "creator": "Europeana Foundation",
+      "url": "https://www.europeana.eu/",
+      "why": "Millions of items from European archives and museums.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Digital Public Library of America",
+      "creator": "DPLA",
+      "url": "https://dp.la/",
+      "why": "Collections from U.S. libraries and archives.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Gallica",
+      "creator": "Bibliothèque nationale de France",
+      "url": "https://gallica.bnf.fr/",
+      "why": "The French national library’s digital collection.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Chronicling America",
+      "creator": "Library of Congress",
+      "url": "https://chroniclingamerica.loc.gov/",
+      "why": "Historic American newspapers, free to search.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "HathiTrust Digital Library",
+      "creator": "HathiTrust",
+      "url": "https://www.hathitrust.org/",
+      "why": "Millions of digitized books from research libraries.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Wikisource",
+      "creator": "Wikimedia",
+      "url": "https://wikisource.org/",
+      "why": "A free library of source texts.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Project Gutenberg",
+      "creator": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/",
+      "why": "Over 70,000 free ebooks.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "World History Encyclopedia",
+      "creator": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/",
+      "why": "Free, well-sourced articles on world history.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "JSTOR Daily",
+      "creator": "JSTOR",
+      "url": "https://daily.jstor.org/",
+      "why": "Essays that connect scholarship to the news.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "History Today",
+      "creator": "History Today",
+      "url": "https://www.historytoday.com/",
+      "why": "Popular history written by historians.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Heilbrunn Timeline of Art History",
+      "creator": "Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/",
+      "why": "World history through art.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Old Maps Online",
+      "creator": "Klokan Technologies",
+      "url": "https://www.oldmapsonline.org/",
+      "why": "A search engine for historical maps.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "David Rumsey Map Collection",
+      "creator": "David Rumsey",
+      "url": "https://www.davidrumsey.com/",
+      "why": "Over 100,000 historical maps, free to browse.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Timeline of world history",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Timeline_of_world_history",
+      "why": "A chronological map of the past.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Periodization",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Periodization",
+      "why": "How historians divide the past into eras.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Thucydides Trap",
+      "creator": "Graham Allison",
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/Thucydides_Trap",
+      "why": "When a rising power meets an established one.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Annales school",
+      "creator": "Bloch and Febvre",
+      "year": 1929,
+      "url": "https://en.wikipedia.org/wiki/Annales_school",
+      "why": "History of structures and the long term.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Whig history",
+      "creator": "Herbert Butterfield",
+      "year": 1931,
+      "url": "https://en.wikipedia.org/wiki/Whig_history",
+      "why": "The error of reading the past as progress toward us.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The great man theory",
+      "creator": "Thomas Carlyle",
+      "year": 1840,
+      "url": "https://en.wikipedia.org/wiki/Great_man_theory",
+      "why": "Do individuals drive history, or conditions?",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Cliodynamics",
+      "creator": "Peter Turchin",
+      "year": 2003,
+      "url": "https://en.wikipedia.org/wiki/Cliodynamics",
+      "why": "Mathematical models of historical dynamics.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Columbian exchange",
+      "creator": "Alfred Crosby",
+      "year": 1972,
+      "url": "https://en.wikipedia.org/wiki/Columbian_exchange",
+      "why": "The transfer of plants, animals, and diseases between worlds.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Axial Age",
+      "creator": "Karl Jaspers",
+      "year": 1949,
+      "url": "https://en.wikipedia.org/wiki/Axial_Age",
+      "why": "The era when major philosophies and religions arose.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Great Divergence",
+      "creator": "Kenneth Pomeranz",
+      "year": 2000,
+      "url": "https://en.wikipedia.org/wiki/Great_Divergence",
+      "why": "Why Europe pulled ahead economically.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Bronze Age collapse",
+      "year": -1177,
+      "url": "https://en.wikipedia.org/wiki/Bronze_Age_collapse",
+      "why": "The sudden unraveling of Mediterranean civilizations.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The fall of the Western Roman Empire",
+      "year": 476,
+      "url": "https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire",
+      "why": "Why Rome fell, and whether it did.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Renaissance",
+      "year": 1400,
+      "url": "https://en.wikipedia.org/wiki/Renaissance",
+      "why": "Art, learning, and humanism in Europe.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The printing press",
+      "creator": "Johannes Gutenberg",
+      "year": 1450,
+      "url": "https://en.wikipedia.org/wiki/Printing_press",
+      "why": "The technology that changed how knowledge spreads.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Scientific Revolution",
+      "year": 1543,
+      "url": "https://en.wikipedia.org/wiki/Scientific_Revolution",
+      "why": "The birth of modern science.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Enlightenment",
+      "year": 1715,
+      "url": "https://en.wikipedia.org/wiki/Age_of_Enlightenment",
+      "why": "The age of reason and its legacy.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Industrial Revolution",
+      "year": 1760,
+      "url": "https://en.wikipedia.org/wiki/Industrial_Revolution",
+      "why": "The shift from farm to factory.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The French Revolution",
+      "year": 1789,
+      "url": "https://en.wikipedia.org/wiki/French_Revolution",
+      "why": "Liberty, terror, and a new political order.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Haitian Revolution",
+      "year": 1791,
+      "url": "https://en.wikipedia.org/wiki/Haitian_Revolution",
+      "why": "The only successful slave revolt to found a state.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The American Civil War",
+      "year": 1861,
+      "url": "https://en.wikipedia.org/wiki/American_Civil_War",
+      "why": "The war over slavery and the Union.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "World War I",
+      "year": 1914,
+      "url": "https://en.wikipedia.org/wiki/World_War_I",
+      "why": "The war that remade the twentieth century.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "World War II",
+      "year": 1939,
+      "url": "https://en.wikipedia.org/wiki/World_War_II",
+      "why": "The deadliest conflict in history.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Cold War",
+      "year": 1947,
+      "url": "https://en.wikipedia.org/wiki/Cold_War",
+      "why": "Superpower rivalry without direct war.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Atlantic slave trade",
+      "year": 1500,
+      "url": "https://en.wikipedia.org/wiki/Atlantic_slave_trade",
+      "why": "The forced movement of millions of Africans.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Decolonization",
+      "year": 1945,
+      "url": "https://en.wikipedia.org/wiki/Decolonization",
+      "why": "The end of European empires.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Magna Carta",
+      "year": 1215,
+      "url": "https://en.wikipedia.org/wiki/Magna_Carta",
+      "why": "A medieval charter that limited royal power.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Peace of Westphalia",
+      "year": 1648,
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Westphalia",
+      "why": "The treaties that shaped the modern state system.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Rosetta Stone",
+      "year": -196,
+      "url": "https://en.wikipedia.org/wiki/Rosetta_Stone",
+      "why": "The key to reading Egyptian hieroglyphs.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Dead Sea Scrolls",
+      "year": -200,
+      "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls",
+      "why": "Ancient Jewish manuscripts found in caves.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Domesday Book",
+      "year": 1086,
+      "url": "https://en.wikipedia.org/wiki/Domesday_Book",
+      "why": "A survey of England ordered by William the Conqueror.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Code of Hammurabi",
+      "creator": "Hammurabi",
+      "year": -1754,
+      "url": "https://en.wikipedia.org/wiki/Code_of_Hammurabi",
+      "why": "One of the oldest written legal codes.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Cyrus Cylinder",
+      "year": -539,
+      "url": "https://en.wikipedia.org/wiki/Cyrus_Cylinder",
+      "why": "A Persian royal proclamation, often called an early charter.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "In Our Time",
+      "creator": "BBC Radio 4",
+      "url": "https://www.bbc.co.uk/programmes/b006qykl",
+      "why": "Academics discuss one idea or event per episode.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Hardcore History",
+      "creator": "Dan Carlin",
+      "url": "https://www.dancarlin.com/hardcore-history-series/",
+      "why": "Long, gripping narrative episodes on wars and empires.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "The History of Rome",
+      "creator": "Mike Duncan",
+      "url": "https://thehistoryofrome.typepad.com/",
+      "why": "Rome from founding to fall, in 179 episodes.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Revolutions",
+      "creator": "Mike Duncan",
+      "url": "https://thehistoryofrome.typepad.com/revolutions_podcast/",
+      "why": "The great revolutions, told in sequence.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Civilisation",
+      "creator": "Kenneth Clark",
+      "year": 1969,
+      "url": "https://en.wikipedia.org/wiki/Civilisation_(TV_series)",
+      "why": "A personal view of Western art and thought.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The Ascent of Man",
+      "creator": "Jacob Bronowski",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/The_Ascent_of_Man",
+      "why": "Human progress through science and invention.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Connections",
+      "creator": "James Burke",
+      "year": 1978,
+      "url": "https://en.wikipedia.org/wiki/Connections_(TV_series)",
+      "why": "How inventions connect in surprising chains.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The World at War",
+      "creator": "Thames Television",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/The_World_at_War_(TV_series)",
+      "why": "The definitive documentary series on World War II.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The Civil War",
+      "creator": "Ken Burns",
+      "year": 1990,
+      "url": "https://en.wikipedia.org/wiki/The_Civil_War_(miniseries)",
+      "why": "A landmark documentary on the American Civil War.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The Vietnam War",
+      "creator": "Burns and Novick",
+      "year": 2017,
+      "url": "https://en.wikipedia.org/wiki/The_Vietnam_War_(miniseries)",
+      "why": "A ten-part look at the war from many sides.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Shoah",
+      "creator": "Claude Lanzmann",
+      "year": 1985,
+      "url": "https://en.wikipedia.org/wiki/Shoah_(film)",
+      "why": "Nine hours of testimony about the Holocaust.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The Fog of War",
+      "creator": "Errol Morris",
+      "year": 2003,
+      "url": "https://en.wikipedia.org/wiki/The_Fog_of_War",
+      "why": "Robert McNamara reflects on war.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Crash Course World History",
+      "creator": "John Green",
+      "url": "https://www.youtube.com/playlist?list=PLBDA2E52FB1EF80C9",
+      "why": "A fast survey of world history.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Kings and Generals",
+      "creator": "Kings and Generals",
+      "url": "https://www.youtube.com/@KingsandGenerals",
+      "why": "Animated military history.",
+      "added": "2026-12-07"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "European Civilization, 1648–1945",
+      "creator": "John Merriman, Yale",
+      "url": "https://oyc.yale.edu/history/hist-202",
+      "why": "A full Yale lecture course.",
+      "added": "2026-12-07"
     }
   ]
 }
