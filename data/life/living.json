@@ -54,6 +54,941 @@
       "url": "https://calteches.library.caltech.edu/51/2/CargoCult.htm",
       "why": "You must not fool yourself, and you are the easiest person to fool.",
       "added": "2026-11-02"
+    },
+
+     {
+      "section": "books",
+      "type": "book",
+      "title": "Meditations",
+      "creator": "Marcus Aurelius",
+      "year": 170,
+      "url": "https://www.gutenberg.org/ebooks/2680",
+      "why": "A Roman emperor’s private notes on being decent.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Letters from a Stoic",
+      "creator": "Seneca",
+      "year": 65,
+      "url": "https://en.wikipedia.org/wiki/Moral_letters_to_Lucilius",
+      "why": "Practical advice on living well.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Discourses",
+      "creator": "Epictetus",
+      "year": 108,
+      "url": "https://en.wikipedia.org/wiki/Discourses_of_Epictetus",
+      "why": "The talks of a former slave turned teacher.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Walden",
+      "creator": "Henry David Thoreau",
+      "year": 1854,
+      "url": "https://www.gutenberg.org/ebooks/205",
+      "why": "Two years of living simply beside a pond.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Essays",
+      "creator": "Michel de Montaigne",
+      "year": 1580,
+      "url": "https://en.wikipedia.org/wiki/Essays_(Montaigne)",
+      "why": "The first essays, an honest search for how to live.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Essays",
+      "creator": "Ralph Waldo Emerson",
+      "year": 1841,
+      "url": "https://www.gutenberg.org/ebooks/2944",
+      "why": "Self-reliance, compensation, friendship.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Pensées",
+      "creator": "Blaise Pascal",
+      "year": 1670,
+      "url": "https://en.wikipedia.org/wiki/Pens%C3%A9es",
+      "why": "Notes on faith, reason, and the human condition.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Ecclesiastes",
+      "creator": "Qoheleth",
+      "year": -300,
+      "url": "https://en.wikipedia.org/wiki/Ecclesiastes",
+      "why": "A weary, wise book on vanity and meaning.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Book of Proverbs",
+      "creator": "Solomon and others",
+      "year": -700,
+      "url": "https://en.wikipedia.org/wiki/Book_of_Proverbs",
+      "why": "Short sayings on wisdom and daily life.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Tao Te Ching",
+      "creator": "Laozi",
+      "year": -400,
+      "url": "https://en.wikipedia.org/wiki/Tao_Te_Ching",
+      "why": "Eighty-one short chapters on acting without forcing.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Dhammapada",
+      "creator": "Buddhist tradition",
+      "year": -300,
+      "url": "https://en.wikipedia.org/wiki/Dhammapada",
+      "why": "Verses on the mind, conduct, and freedom from suffering.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Bhagavad Gita",
+      "creator": "Anonymous",
+      "year": -200,
+      "url": "https://en.wikipedia.org/wiki/Bhagavad_Gita",
+      "why": "A battlefield dialogue on duty and action.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Imitation of Christ",
+      "creator": "Thomas à Kempis",
+      "year": 1420,
+      "url": "https://en.wikipedia.org/wiki/The_Imitation_of_Christ",
+      "why": "A classic of Christian devotion.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Book of Tea",
+      "creator": "Okakura Kakuzō",
+      "year": 1906,
+      "url": "https://www.gutenberg.org/ebooks/769",
+      "why": "Tea, beauty, and a way of life.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Book of Five Rings",
+      "creator": "Miyamoto Musashi",
+      "year": 1645,
+      "url": "https://en.wikipedia.org/wiki/The_Book_of_Five_Rings",
+      "why": "A swordsman’s lessons on strategy and mastery.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Prophet",
+      "creator": "Kahlil Gibran",
+      "year": 1923,
+      "url": "https://en.wikipedia.org/wiki/The_Prophet_(book)",
+      "why": "Poetic essays on love, work, and death.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Siddhartha",
+      "creator": "Hermann Hesse",
+      "year": 1922,
+      "url": "https://en.wikipedia.org/wiki/Siddhartha_(novel)",
+      "why": "A young man’s search for enlightenment.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Little Prince",
+      "creator": "Antoine de Saint-Exupéry",
+      "year": 1943,
+      "url": "https://en.wikipedia.org/wiki/The_Little_Prince",
+      "why": "A fable about what matters.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Alchemist",
+      "creator": "Paulo Coelho",
+      "year": 1988,
+      "url": "https://en.wikipedia.org/wiki/The_Alchemist_(novel)",
+      "why": "A parable about following your path.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Autobiography of Benjamin Franklin",
+      "creator": "Benjamin Franklin",
+      "year": 1791,
+      "url": "https://www.gutenberg.org/ebooks/148",
+      "why": "A practical guide to self-improvement.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Poor Richard’s Almanack",
+      "creator": "Benjamin Franklin",
+      "year": 1732,
+      "url": "https://en.wikipedia.org/wiki/Poor_Richard%27s_Almanack",
+      "why": "Proverbs on thrift, industry, and prudence.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Conquest of Happiness",
+      "creator": "Bertrand Russell",
+      "year": 1930,
+      "url": "https://en.wikipedia.org/wiki/The_Conquest_of_Happiness",
+      "why": "Practical, humane advice on being happy.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "In Praise of Idleness",
+      "creator": "Bertrand Russell",
+      "year": 1935,
+      "url": "https://en.wikipedia.org/wiki/In_Praise_of_Idleness",
+      "why": "The case for working less.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Wisdom of Insecurity",
+      "creator": "Alan Watts",
+      "year": 1951,
+      "url": "https://en.wikipedia.org/wiki/The_Wisdom_of_Insecurity",
+      "why": "Anxiety and the present moment.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Way of Zen",
+      "creator": "Alan Watts",
+      "year": 1957,
+      "url": "https://en.wikipedia.org/wiki/The_Way_of_Zen",
+      "why": "A Western introduction to Zen.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Zen Mind, Beginner’s Mind",
+      "creator": "Shunryu Suzuki",
+      "year": 1970,
+      "url": "https://en.wikipedia.org/wiki/Zen_Mind,_Beginner%27s_Mind",
+      "why": "Talks on meditation and practice.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "When Things Fall Apart",
+      "creator": "Pema Chödrön",
+      "year": 1997,
+      "url": "https://en.wikipedia.org/wiki/When_Things_Fall_Apart",
+      "why": "Buddhist advice for hard times.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Art of Happiness",
+      "creator": "Dalai Lama and Howard Cutler",
+      "year": 1998,
+      "url": "https://en.wikipedia.org/wiki/The_Art_of_Happiness",
+      "why": "Conversations on a good and calm life.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Book of Joy",
+      "creator": "Dalai Lama and Desmond Tutu",
+      "year": 2016,
+      "url": "https://en.wikipedia.org/wiki/The_Book_of_Joy",
+      "why": "Two spiritual leaders on lasting happiness.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Tuesdays with Morrie",
+      "creator": "Mitch Albom",
+      "year": 1997,
+      "url": "https://en.wikipedia.org/wiki/Tuesdays_with_Morrie",
+      "why": "A dying professor’s last lessons.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Last Lecture",
+      "creator": "Randy Pausch",
+      "year": 2008,
+      "url": "https://en.wikipedia.org/wiki/The_Last_Lecture",
+      "why": "A professor’s last words on living well.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Guide to the Good Life",
+      "creator": "William Irvine",
+      "year": 2008,
+      "url": "https://en.wikipedia.org/wiki/A_Guide_to_the_Good_Life",
+      "why": "Stoicism as a practical philosophy.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Daily Stoic",
+      "creator": "Holiday and Hanselman",
+      "year": 2016,
+      "url": "https://en.wikipedia.org/wiki/The_Daily_Stoic",
+      "why": "A year of Stoic readings.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Obstacle Is the Way",
+      "creator": "Ryan Holiday",
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/The_Obstacle_Is_the_Way",
+      "why": "Stoic ideas applied to setbacks.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Four Thousand Weeks",
+      "creator": "Oliver Burkeman",
+      "year": 2021,
+      "url": "https://en.wikipedia.org/wiki/Four_Thousand_Weeks",
+      "why": "Time management for mortals.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Atomic Habits",
+      "creator": "James Clear",
+      "year": 2018,
+      "url": "https://en.wikipedia.org/wiki/Atomic_Habits",
+      "why": "Small, repeatable habits that compound.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Deep Work",
+      "creator": "Cal Newport",
+      "year": 2016,
+      "url": "https://en.wikipedia.org/wiki/Deep_Work",
+      "why": "Focus as a rare and valuable skill.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Essentialism",
+      "creator": "Greg McKeown",
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/Essentialism:_The_Disciplined_Pursuit_of_Less",
+      "why": "The disciplined pursuit of less.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The 7 Habits of Highly Effective People",
+      "creator": "Stephen Covey",
+      "year": 1989,
+      "url": "https://en.wikipedia.org/wiki/The_Seven_Habits_of_Highly_Effective_People",
+      "why": "A principle-centered approach to effectiveness.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "How to Win Friends and Influence People",
+      "creator": "Dale Carnegie",
+      "year": 1936,
+      "url": "https://en.wikipedia.org/wiki/How_to_Win_Friends_and_Influence_People",
+      "why": "The classic on getting along with people.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Power of Now",
+      "creator": "Eckhart Tolle",
+      "year": 1997,
+      "url": "https://en.wikipedia.org/wiki/The_Power_of_Now",
+      "why": "A guide to living in the present.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Life-Changing Magic of Tidying Up",
+      "creator": "Marie Kondo",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/The_Life-Changing_Magic_of_Tidying_Up",
+      "why": "Keep only what sparks joy.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "The Marginalian",
+      "creator": "Maria Popova",
+      "url": "https://www.themarginalian.org/",
+      "why": "Essays on creativity, meaning, and a good life.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Farnam Street",
+      "creator": "Shane Parrish",
+      "url": "https://fs.blog/",
+      "why": "Mental models and lessons on thinking and decisions.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Wait But Why",
+      "creator": "Tim Urban",
+      "url": "https://waitbutwhy.com/",
+      "why": "Long, funny, illustrated explanations of big topics.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Life Is Short",
+      "creator": "Paul Graham",
+      "year": 2016,
+      "url": "https://paulgraham.com/vb.html",
+      "why": "Why you should spend time on what matters.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Self-Reliance",
+      "creator": "Ralph Waldo Emerson",
+      "year": 1841,
+      "url": "https://en.wikipedia.org/wiki/Self-Reliance",
+      "why": "Trust your own mind over received opinion.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "This Is Water",
+      "creator": "David Foster Wallace",
+      "year": 2005,
+      "url": "https://fs.blog/david-foster-wallace-this-is-water/",
+      "why": "A commencement talk on attention and choice.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Commencement address at Stanford",
+      "creator": "Steve Jobs",
+      "year": 2005,
+      "url": "https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says",
+      "why": "Love, loss, and death, in three stories.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "If—",
+      "creator": "Rudyard Kipling",
+      "year": 1910,
+      "url": "https://en.wikipedia.org/wiki/If%E2%80%94",
+      "why": "Advice to a son, in one long sentence.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Desiderata",
+      "creator": "Max Ehrmann",
+      "year": 1927,
+      "url": "https://en.wikipedia.org/wiki/Desiderata",
+      "why": "A short prose poem on living with grace.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Derek Sivers",
+      "creator": "Derek Sivers",
+      "url": "https://sive.rs/",
+      "why": "Short, practical thoughts on life and work.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "James Clear",
+      "creator": "James Clear",
+      "url": "https://jamesclear.com/",
+      "why": "Essays on habits and decision making.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Study Hacks",
+      "creator": "Cal Newport",
+      "url": "https://calnewport.com/",
+      "why": "On focus, craft, and a deliberate life.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Seth’s Blog",
+      "creator": "Seth Godin",
+      "url": "https://seths.blog/",
+      "why": "A short daily post on work and ideas.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Zen Habits",
+      "creator": "Leo Babauta",
+      "url": "https://zenhabits.net/",
+      "why": "Simplicity and mindfulness in daily life.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Ribbonfarm",
+      "creator": "Venkatesh Rao",
+      "url": "https://www.ribbonfarm.com/",
+      "why": "Long essays on how to live and think.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Scott H. Young",
+      "creator": "Scott H. Young",
+      "url": "https://www.scotthyoung.com/",
+      "why": "Learning and self-improvement.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Daily Stoic",
+      "creator": "Ryan Holiday",
+      "url": "https://dailystoic.com/",
+      "why": "Stoic ideas for everyday life.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Modern Stoicism",
+      "creator": "Modern Stoicism",
+      "url": "https://modernstoicism.com/",
+      "why": "A community and annual event for practicing Stoics.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Harvard Study of Adult Development",
+      "creator": "Harvard",
+      "url": "https://www.adultdevelopmentstudy.org/",
+      "why": "The longest study of what makes a good life.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Memento mori",
+      "year": -100,
+      "url": "https://en.wikipedia.org/wiki/Memento_mori",
+      "why": "Remember that you will die.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Amor fati",
+      "creator": "Friedrich Nietzsche",
+      "year": 1882,
+      "url": "https://en.wikipedia.org/wiki/Amor_fati",
+      "why": "Love of one’s fate.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Ikigai",
+      "year": 1700,
+      "url": "https://en.wikipedia.org/wiki/Ikigai",
+      "why": "A reason for being, in Japanese.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Wabi-sabi",
+      "year": 1500,
+      "url": "https://en.wikipedia.org/wiki/Wabi-sabi",
+      "why": "Finding beauty in imperfection and impermanence.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Hygge",
+      "year": 1800,
+      "url": "https://en.wikipedia.org/wiki/Hygge",
+      "why": "Danish coziness and contentment.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Kintsugi",
+      "year": 1500,
+      "url": "https://en.wikipedia.org/wiki/Kintsugi",
+      "why": "Repairing broken pottery with gold.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Mindfulness",
+      "year": -500,
+      "url": "https://en.wikipedia.org/wiki/Mindfulness",
+      "why": "Paying attention to the present on purpose.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Stoicism",
+      "creator": "Zeno of Citium",
+      "year": -300,
+      "url": "https://en.wikipedia.org/wiki/Stoicism",
+      "why": "A philosophy of virtue and self-control.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Epicureanism",
+      "creator": "Epicurus",
+      "year": -300,
+      "url": "https://en.wikipedia.org/wiki/Epicureanism",
+      "why": "Pleasure, modestly understood, as the good.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Cynicism",
+      "creator": "Diogenes",
+      "year": -400,
+      "url": "https://en.wikipedia.org/wiki/Cynicism_(philosophy)",
+      "why": "Living simply, according to nature.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The Sabbath",
+      "year": -1000,
+      "url": "https://en.wikipedia.org/wiki/Sabbath",
+      "why": "A weekly day of rest.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Dunbar’s number",
+      "creator": "Robin Dunbar",
+      "year": 1992,
+      "url": "https://en.wikipedia.org/wiki/Dunbar%27s_number",
+      "why": "How many relationships we can keep up.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Carpe diem",
+      "creator": "Horace",
+      "year": -23,
+      "url": "https://en.wikipedia.org/wiki/Carpe_diem",
+      "why": "Seize the day.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Eudaimonia",
+      "creator": "Aristotle",
+      "year": -340,
+      "url": "https://en.wikipedia.org/wiki/Eudaimonia",
+      "why": "Flourishing as the aim of life.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Ataraxia",
+      "creator": "Epicurus",
+      "year": -300,
+      "url": "https://en.wikipedia.org/wiki/Ataraxia",
+      "why": "Tranquility of mind.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Philosophy as a way of life",
+      "creator": "Pierre Hadot",
+      "year": 1981,
+      "url": "https://en.wikipedia.org/wiki/Pierre_Hadot",
+      "why": "Ancient philosophy as spiritual exercise.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Lagom",
+      "year": 1800,
+      "url": "https://en.wikipedia.org/wiki/Lagom",
+      "why": "The Swedish idea of just enough.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Ubuntu",
+      "year": 1900,
+      "url": "https://en.wikipedia.org/wiki/Ubuntu_(philosophy)",
+      "why": "“I am because we are.”",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video",
+      "title": "The Last Lecture: Really Achieving Your Childhood Dreams",
+      "creator": "Randy Pausch",
+      "year": 2007,
+      "url": "https://www.youtube.com/watch?v=ji5_MqicxSo",
+      "why": "A professor’s joyful last talk.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video",
+      "title": "Stanford Commencement Address",
+      "creator": "Steve Jobs",
+      "year": 2005,
+      "url": "https://www.youtube.com/watch?v=UF8uR6Z6KLc",
+      "why": "Connecting the dots, love and loss, and death.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "lecture",
+      "title": "What Makes a Good Life?",
+      "creator": "Robert Waldinger",
+      "year": 2015,
+      "url": "https://www.ted.com/talks/robert_waldinger_what_makes_a_good_life_lessons_from_the_longest_study_on_happiness",
+      "why": "Lessons from the longest study of happiness.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "The Daily Stoic Podcast",
+      "creator": "Ryan Holiday",
+      "url": "https://dailystoic.com/podcast/",
+      "why": "Stoic wisdom for modern problems.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "On Being",
+      "creator": "Krista Tippett",
+      "url": "https://onbeing.org/series/podcast/",
+      "why": "Conversations about meaning and the examined life.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "The Happiness Lab",
+      "creator": "Laurie Santos",
+      "url": "https://www.happinesslab.fm/",
+      "why": "A psychologist on the science of living well.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "The Tim Ferriss Show",
+      "creator": "Tim Ferriss",
+      "url": "https://tim.blog/podcast/",
+      "why": "Long conversations about how people live and work.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Groundhog Day",
+      "creator": "Harold Ramis",
+      "year": 1993,
+      "url": "https://en.wikipedia.org/wiki/Groundhog_Day_(film)",
+      "why": "A man relives one day until he becomes better.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "It’s a Wonderful Life",
+      "creator": "Frank Capra",
+      "year": 1946,
+      "url": "https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life",
+      "why": "A man learns what his life has meant.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Ikiru",
+      "creator": "Akira Kurosawa",
+      "year": 1952,
+      "url": "https://en.wikipedia.org/wiki/Ikiru",
+      "why": "A dying bureaucrat finds purpose.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Jiro Dreams of Sushi",
+      "creator": "David Gelb",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Jiro_Dreams_of_Sushi",
+      "why": "Craft and devotion in a tiny restaurant.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Perfect Days",
+      "creator": "Wim Wenders",
+      "year": 2023,
+      "url": "https://en.wikipedia.org/wiki/Perfect_Days",
+      "why": "A quiet life of small, daily joys.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Tokyo Story",
+      "creator": "Yasujirō Ozu",
+      "year": 1953,
+      "url": "https://en.wikipedia.org/wiki/Tokyo_Story",
+      "why": "A quiet film about family, aging, and time.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Harold and Maude",
+      "creator": "Hal Ashby",
+      "year": 1971,
+      "url": "https://en.wikipedia.org/wiki/Harold_and_Maude",
+      "why": "A young man learns to love life from an older woman.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "The Straight Story",
+      "creator": "David Lynch",
+      "year": 1999,
+      "url": "https://en.wikipedia.org/wiki/The_Straight_Story",
+      "why": "An old man crosses Iowa on a lawn mower.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Soul",
+      "creator": "Pete Docter",
+      "year": 2020,
+      "url": "https://en.wikipedia.org/wiki/Soul_(2020_film)",
+      "why": "What makes life worth living.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Into the Wild",
+      "creator": "Sean Penn",
+      "year": 2007,
+      "url": "https://en.wikipedia.org/wiki/Into_the_Wild_(film)",
+      "why": "A young man leaves society, with a harsh lesson.",
+      "added": "2026-12-09"
     }
   ]
 }

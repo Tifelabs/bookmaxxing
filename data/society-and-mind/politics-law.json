@@ -44,6 +44,1014 @@
       "url": "https://www.oyez.org/",
       "why": "Audio and summaries of US Supreme Court cases.",
       "added": "2026-10-26"
+    },
+
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Prince",
+      "creator": "Niccolò Machiavelli",
+      "year": 1532,
+      "url": "https://www.gutenberg.org/ebooks/1232",
+      "why": "A cold-eyed manual of political power.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Common Sense",
+      "creator": "Thomas Paine",
+      "year": 1776,
+      "url": "https://www.gutenberg.org/ebooks/147",
+      "why": "The pamphlet that made the case for American independence.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Democracy in America",
+      "creator": "Alexis de Tocqueville",
+      "year": 1835,
+      "url": "https://en.wikipedia.org/wiki/Democracy_in_America",
+      "why": "A French observer on what is distinctive about American democracy.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Politics",
+      "creator": "Aristotle",
+      "year": -330,
+      "url": "https://en.wikipedia.org/wiki/Politics_(Aristotle)",
+      "why": "Man as a political animal and the best constitution.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Spirit of the Laws",
+      "creator": "Montesquieu",
+      "year": 1748,
+      "url": "https://en.wikipedia.org/wiki/The_Spirit_of_Laws",
+      "why": "The argument for separating powers.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Rights of Man",
+      "creator": "Thomas Paine",
+      "year": 1791,
+      "url": "https://en.wikipedia.org/wiki/Rights_of_Man",
+      "why": "A defense of the French Revolution and natural rights.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Vindication of the Rights of Woman",
+      "creator": "Mary Wollstonecraft",
+      "year": 1792,
+      "url": "https://en.wikipedia.org/wiki/A_Vindication_of_the_Rights_of_Woman",
+      "why": "An early case for women’s education and equality.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Subjection of Women",
+      "creator": "John Stuart Mill",
+      "year": 1869,
+      "url": "https://en.wikipedia.org/wiki/The_Subjection_of_Women",
+      "why": "Mill’s argument for equality between the sexes.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Communist Manifesto",
+      "creator": "Marx and Engels",
+      "year": 1848,
+      "url": "https://www.gutenberg.org/ebooks/61",
+      "why": "The short founding document of communism.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Resistance to Civil Government",
+      "creator": "Henry David Thoreau",
+      "year": 1849,
+      "url": "https://en.wikipedia.org/wiki/Resistance_to_Civil_Government",
+      "why": "The essay on civil disobedience.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Law",
+      "creator": "Frédéric Bastiat",
+      "year": 1850,
+      "url": "https://en.wikipedia.org/wiki/The_Law_(Bastiat_book)",
+      "why": "A classical-liberal view of what law is for.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Souls of Black Folk",
+      "creator": "W. E. B. Du Bois",
+      "year": 1903,
+      "url": "https://www.gutenberg.org/ebooks/408",
+      "why": "Essays on race and America, with the idea of double consciousness.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Narrative of the Life of Frederick Douglass",
+      "creator": "Frederick Douglass",
+      "year": 1845,
+      "url": "https://www.gutenberg.org/ebooks/23",
+      "why": "A formerly enslaved man’s own account.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Origins of Totalitarianism",
+      "creator": "Hannah Arendt",
+      "year": 1951,
+      "url": "https://en.wikipedia.org/wiki/The_Origins_of_Totalitarianism",
+      "why": "How totalitarian regimes arise.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Eichmann in Jerusalem",
+      "creator": "Hannah Arendt",
+      "year": 1963,
+      "url": "https://en.wikipedia.org/wiki/Eichmann_in_Jerusalem",
+      "why": "The trial and the banality of evil.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Human Condition",
+      "creator": "Hannah Arendt",
+      "year": 1958,
+      "url": "https://en.wikipedia.org/wiki/The_Human_Condition",
+      "why": "Labor, work, and action in political life.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The End of History and the Last Man",
+      "creator": "Francis Fukuyama",
+      "year": 1992,
+      "url": "https://en.wikipedia.org/wiki/The_End_of_History_and_the_Last_Man",
+      "why": "Whether liberal democracy is the final political form.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Clash of Civilizations",
+      "creator": "Samuel Huntington",
+      "year": 1996,
+      "url": "https://en.wikipedia.org/wiki/The_Clash_of_Civilizations",
+      "why": "A controversial theory of post-Cold War conflict.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Origins of Political Order",
+      "creator": "Francis Fukuyama",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/The_Origins_of_Political_Order",
+      "why": "The state, rule of law, and accountability through history.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Bowling Alone",
+      "creator": "Robert Putnam",
+      "year": 2000,
+      "url": "https://en.wikipedia.org/wiki/Bowling_Alone",
+      "why": "The decline of civic life in America.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Logic of Collective Action",
+      "creator": "Mancur Olson",
+      "year": 1965,
+      "url": "https://en.wikipedia.org/wiki/The_Logic_of_Collective_Action",
+      "why": "Why groups fail to act in their shared interest.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Seeing Like a State",
+      "creator": "James C. Scott",
+      "year": 1998,
+      "url": "https://en.wikipedia.org/wiki/Seeing_Like_a_State",
+      "why": "Why large schemes to improve the human condition fail.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Dictator’s Handbook",
+      "creator": "Bueno de Mesquita and Smith",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/The_Dictator%27s_Handbook",
+      "why": "Why bad behavior is almost always good politics.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Narrow Corridor",
+      "creator": "Acemoglu and Robinson",
+      "year": 2019,
+      "url": "https://en.wikipedia.org/wiki/The_Narrow_Corridor",
+      "why": "How liberty depends on a balance of state and society.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "How Democracies Die",
+      "creator": "Levitsky and Ziblatt",
+      "year": 2018,
+      "url": "https://en.wikipedia.org/wiki/How_Democracies_Die",
+      "why": "How elected leaders can erode democracy from within.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Concept of Law",
+      "creator": "H. L. A. Hart",
+      "year": 1961,
+      "url": "https://en.wikipedia.org/wiki/The_Concept_of_Law",
+      "why": "A foundational work of legal philosophy.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Law’s Empire",
+      "creator": "Ronald Dworkin",
+      "year": 1986,
+      "url": "https://en.wikipedia.org/wiki/Law%27s_Empire",
+      "why": "Law as an interpretive practice.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Path of the Law",
+      "creator": "Oliver Wendell Holmes Jr.",
+      "year": 1897,
+      "url": "https://en.wikipedia.org/wiki/The_Path_of_the_Law",
+      "why": "The law as a prediction of what courts will do.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Common Law",
+      "creator": "Oliver Wendell Holmes Jr.",
+      "year": 1881,
+      "url": "https://en.wikipedia.org/wiki/The_Common_Law_(book)",
+      "why": "How common law develops from experience.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Commentaries on the Laws of England",
+      "creator": "William Blackstone",
+      "year": 1765,
+      "url": "https://en.wikipedia.org/wiki/Commentaries_on_the_Laws_of_England",
+      "why": "The most influential treatise on English law.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Gideon’s Trumpet",
+      "creator": "Anthony Lewis",
+      "year": 1964,
+      "url": "https://en.wikipedia.org/wiki/Gideon%27s_Trumpet",
+      "why": "A prisoner’s handwritten petition changes American law.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Just Mercy",
+      "creator": "Bryan Stevenson",
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/Just_Mercy",
+      "why": "A lawyer’s fight against unjust sentences.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Nine",
+      "creator": "Jeffrey Toobin",
+      "year": 2007,
+      "url": "https://en.wikipedia.org/wiki/The_Nine:_Inside_the_Secret_World_of_the_Supreme_Court",
+      "why": "Inside the U.S. Supreme Court.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "One L",
+      "creator": "Scott Turow",
+      "year": 1977,
+      "url": "https://en.wikipedia.org/wiki/One_L",
+      "why": "A first-year law student’s diary.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "American Government 3e",
+      "creator": "OpenStax",
+      "year": 2023,
+      "url": "https://openstax.org/details/books/american-government-3e",
+      "why": "A free college American government textbook.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "The Volokh Conspiracy",
+      "creator": "Eugene Volokh and others",
+      "url": "https://reason.com/volokh/",
+      "why": "Law professors on legal news and constitutional questions.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Congress.gov",
+      "creator": "Library of Congress",
+      "url": "https://www.congress.gov/",
+      "why": "Bills, laws, and records of the U.S. Congress.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Constitution Annotated",
+      "creator": "Library of Congress",
+      "url": "https://constitution.congress.gov/",
+      "why": "The Constitution with analysis of each clause.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Constitute",
+      "creator": "Constitute Project",
+      "url": "https://www.constituteproject.org/",
+      "why": "The world’s constitutions, searchable and comparable.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Legal Information Institute",
+      "creator": "Cornell Law School",
+      "url": "https://www.law.cornell.edu/",
+      "why": "Free U.S. law, with the Constitution and the U.S. Code.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "SCOTUSblog",
+      "creator": "SCOTUSblog",
+      "url": "https://www.scotusblog.com/",
+      "why": "Plain coverage of the U.S. Supreme Court.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "CourtListener",
+      "creator": "Free Law Project",
+      "url": "https://www.courtlistener.com/",
+      "why": "Free opinions from U.S. courts.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Justia",
+      "creator": "Justia",
+      "url": "https://www.justia.com/",
+      "why": "Free case law and legal information.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "CanLII",
+      "creator": "Federation of Law Societies of Canada",
+      "url": "https://www.canlii.org/",
+      "why": "Free Canadian court decisions and legislation.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Supreme Court of Canada",
+      "creator": "SCC",
+      "url": "https://www.scc-csc.ca/",
+      "why": "Decisions and information from Canada’s top court.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "legislation.gov.uk",
+      "creator": "The National Archives",
+      "url": "https://www.legislation.gov.uk/",
+      "why": "UK law, free to search.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "EUR-Lex",
+      "creator": "European Union",
+      "url": "https://eur-lex.europa.eu/",
+      "why": "European Union law and documents.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Charter of the United Nations",
+      "creator": "United Nations",
+      "url": "https://www.un.org/en/about-us/un-charter",
+      "why": "The founding treaty of the UN.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Universal Declaration of Human Rights",
+      "creator": "United Nations",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+      "why": "Thirty articles on basic rights.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Council on Foreign Relations",
+      "creator": "CFR",
+      "url": "https://www.cfr.org/",
+      "why": "Background and analysis on world affairs.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Foreign Affairs",
+      "creator": "Council on Foreign Relations",
+      "url": "https://www.foreignaffairs.com/",
+      "why": "Essays on international relations.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Brookings Institution",
+      "creator": "Brookings",
+      "url": "https://www.brookings.edu/",
+      "why": "Research on policy and governance.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Cato Institute",
+      "creator": "Cato",
+      "url": "https://www.cato.org/",
+      "why": "Libertarian policy research.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "American Enterprise Institute",
+      "creator": "AEI",
+      "url": "https://www.aei.org/",
+      "why": "Center-right policy research.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Pew Research Center",
+      "creator": "Pew",
+      "url": "https://www.pewresearch.org/",
+      "why": "Public opinion and demographic research.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Freedom House",
+      "creator": "Freedom House",
+      "url": "https://freedomhouse.org/",
+      "why": "Yearly scores on political rights and civil liberties.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Varieties of Democracy",
+      "creator": "V-Dem Institute",
+      "url": "https://www.v-dem.net/",
+      "why": "Detailed data on democracy worldwide.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Lawfare",
+      "creator": "Lawfare Institute",
+      "url": "https://www.lawfaremedia.org/",
+      "why": "Analysis of national security and law.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Outline of politics",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Outline_of_politics",
+      "why": "A map of political science and its subfields.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Outline of law",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Outline_of_law",
+      "why": "A map of legal systems and fields.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Federalist No. 10",
+      "creator": "James Madison",
+      "year": 1787,
+      "url": "https://avalon.law.yale.edu/18th_century/fed10.asp",
+      "why": "Why a large republic can control factions.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Federalist No. 51",
+      "creator": "James Madison",
+      "year": 1788,
+      "url": "https://avalon.law.yale.edu/18th_century/fed51.asp",
+      "why": "Ambition counteracting ambition.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Farewell Address",
+      "creator": "George Washington",
+      "year": 1796,
+      "url": "https://avalon.law.yale.edu/18th_century/washing.asp",
+      "why": "A warning against faction and foreign entanglements.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Magna Carta",
+      "year": 1215,
+      "url": "https://en.wikipedia.org/wiki/Magna_Carta",
+      "why": "A medieval charter that limited royal power.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The English Bill of Rights",
+      "year": 1689,
+      "url": "https://en.wikipedia.org/wiki/Bill_of_Rights_1689",
+      "why": "A cornerstone of constitutional monarchy.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Declaration of Independence",
+      "creator": "Thomas Jefferson",
+      "year": 1776,
+      "url": "https://www.archives.gov/founding-docs/declaration-transcript",
+      "why": "The founding statement of American ideals.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The U.S. Constitution",
+      "creator": "Constitutional Convention",
+      "year": 1787,
+      "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+      "why": "The text of the founding charter.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Bill of Rights",
+      "creator": "James Madison",
+      "year": 1791,
+      "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+      "why": "The first ten amendments.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Declaration of the Rights of Man and of the Citizen",
+      "creator": "French National Assembly",
+      "year": 1789,
+      "url": "https://en.wikipedia.org/wiki/Declaration_of_the_Rights_of_Man_and_of_the_Citizen",
+      "why": "A founding text of the French Revolution.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Gettysburg Address",
+      "creator": "Abraham Lincoln",
+      "year": 1863,
+      "url": "https://en.wikipedia.org/wiki/Gettysburg_Address",
+      "why": "Two minutes that redefined the nation.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Emancipation Proclamation",
+      "creator": "Abraham Lincoln",
+      "year": 1863,
+      "url": "https://en.wikipedia.org/wiki/Emancipation_Proclamation",
+      "why": "The order freeing slaves in rebelling states.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Marbury v. Madison",
+      "creator": "U.S. Supreme Court",
+      "year": 1803,
+      "url": "https://en.wikipedia.org/wiki/Marbury_v._Madison",
+      "why": "The case that established judicial review.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "McCulloch v. Maryland",
+      "creator": "U.S. Supreme Court",
+      "year": 1819,
+      "url": "https://en.wikipedia.org/wiki/McCulloch_v._Maryland",
+      "why": "Federal power and the implied powers doctrine.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Brown v. Board of Education",
+      "creator": "U.S. Supreme Court",
+      "year": 1954,
+      "url": "https://en.wikipedia.org/wiki/Brown_v._Board_of_Education",
+      "why": "School segregation ruled unconstitutional.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Miranda v. Arizona",
+      "creator": "U.S. Supreme Court",
+      "year": 1966,
+      "url": "https://en.wikipedia.org/wiki/Miranda_v._Arizona",
+      "why": "The right to be warned before questioning.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Gideon v. Wainwright",
+      "creator": "U.S. Supreme Court",
+      "year": 1963,
+      "url": "https://en.wikipedia.org/wiki/Gideon_v._Wainwright",
+      "why": "The right to a lawyer for those who cannot pay.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "New York Times Co. v. Sullivan",
+      "creator": "U.S. Supreme Court",
+      "year": 1964,
+      "url": "https://en.wikipedia.org/wiki/New_York_Times_Co._v._Sullivan",
+      "why": "A high bar for defaming public officials.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Canadian Charter of Rights and Freedoms",
+      "creator": "Canada",
+      "year": 1982,
+      "url": "https://en.wikipedia.org/wiki/Canadian_Charter_of_Rights_and_Freedoms",
+      "why": "Canada’s guarantee of fundamental rights.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Nuremberg trials",
+      "creator": "Allied powers",
+      "year": 1945,
+      "url": "https://en.wikipedia.org/wiki/Nuremberg_trials",
+      "why": "The start of modern international criminal law.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The social contract",
+      "creator": "Hobbes, Locke, Rousseau",
+      "year": 1651,
+      "url": "https://en.wikipedia.org/wiki/Social_contract",
+      "why": "Why people consent to be governed.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Separation of powers",
+      "creator": "Montesquieu",
+      "year": 1748,
+      "url": "https://en.wikipedia.org/wiki/Separation_of_powers",
+      "why": "Dividing government to prevent tyranny.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The rule of law",
+      "year": 1885,
+      "url": "https://en.wikipedia.org/wiki/Rule_of_law",
+      "why": "No one is above the law.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Judicial review",
+      "year": 1803,
+      "url": "https://en.wikipedia.org/wiki/Judicial_review",
+      "why": "Courts checking laws and government acts.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Habeas corpus",
+      "year": 1679,
+      "url": "https://en.wikipedia.org/wiki/Habeas_corpus",
+      "why": "The right to challenge unlawful detention.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Duverger’s law",
+      "creator": "Maurice Duverger",
+      "year": 1951,
+      "url": "https://en.wikipedia.org/wiki/Duverger%27s_law",
+      "why": "Why plurality voting tends toward two parties.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The median voter theorem",
+      "creator": "Duncan Black",
+      "year": 1948,
+      "url": "https://en.wikipedia.org/wiki/Median_voter_theorem",
+      "why": "Why parties converge toward the middle.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The iron law of oligarchy",
+      "creator": "Robert Michels",
+      "year": 1911,
+      "url": "https://en.wikipedia.org/wiki/Iron_law_of_oligarchy",
+      "why": "Why organizations drift toward rule by a few.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Overton window",
+      "creator": "Joseph Overton",
+      "year": 1990,
+      "url": "https://en.wikipedia.org/wiki/Overton_window",
+      "why": "The range of ideas the public will accept.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Second Inaugural Address",
+      "creator": "Abraham Lincoln",
+      "year": 1865,
+      "url": "https://en.wikipedia.org/wiki/Lincoln%27s_second_inaugural_address",
+      "why": "“With malice toward none.”",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "I Have a Dream",
+      "creator": "Martin Luther King Jr.",
+      "year": 1963,
+      "url": "https://en.wikipedia.org/wiki/I_Have_a_Dream",
+      "why": "A speech that defined the civil rights movement.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Farewell Address",
+      "creator": "Dwight Eisenhower",
+      "year": 1961,
+      "url": "https://en.wikipedia.org/wiki/Eisenhower%27s_farewell_address",
+      "why": "The warning about the military-industrial complex.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Four Freedoms",
+      "creator": "Franklin D. Roosevelt",
+      "year": 1941,
+      "url": "https://en.wikipedia.org/wiki/Four_Freedoms",
+      "why": "A vision of rights for all people.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Introduction to Political Philosophy",
+      "creator": "Steven Smith, Yale",
+      "url": "https://oyc.yale.edu/political-science/plsc-114",
+      "why": "A full Yale course on the great political thinkers.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Crash Course Government and Politics",
+      "creator": "Craig Benzine",
+      "url": "https://www.youtube.com/playlist?list=PL8dPuuaLjXtOfse2ncvffeelTrqvhrz8H",
+      "why": "A fast survey of how U.S. government works.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Strict Scrutiny",
+      "creator": "Crooked Media",
+      "url": "https://crooked.com/podcast-series/strict-scrutiny/",
+      "why": "Law professors discuss the Supreme Court.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "12 Angry Men",
+      "creator": "Sidney Lumet",
+      "year": 1957,
+      "url": "https://en.wikipedia.org/wiki/12_Angry_Men_(1957_film)",
+      "why": "A jury room drama about reasonable doubt.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Lincoln",
+      "creator": "Steven Spielberg",
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/Lincoln_(film)",
+      "why": "The fight to pass the Thirteenth Amendment.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Dr. Strangelove",
+      "creator": "Stanley Kubrick",
+      "year": 1964,
+      "url": "https://en.wikipedia.org/wiki/Dr._Strangelove",
+      "why": "A dark comedy about nuclear deterrence.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Mr. Smith Goes to Washington",
+      "creator": "Frank Capra",
+      "year": 1939,
+      "url": "https://en.wikipedia.org/wiki/Mr._Smith_Goes_to_Washington",
+      "why": "An idealist confronts a corrupt Senate.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Selma",
+      "creator": "Ava DuVernay",
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/Selma_(film)",
+      "why": "The 1965 voting rights marches.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "13th",
+      "creator": "Ava DuVernay",
+      "year": 2016,
+      "url": "https://en.wikipedia.org/wiki/13th_(film)",
+      "why": "The link between slavery and mass incarceration.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Gideon’s Trumpet",
+      "creator": "Robert Collins",
+      "year": 1980,
+      "url": "https://en.wikipedia.org/wiki/Gideon%27s_Trumpet_(film)",
+      "why": "The film of the Gideon case.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "The West Wing",
+      "creator": "Aaron Sorkin",
+      "year": 1999,
+      "url": "https://en.wikipedia.org/wiki/The_West_Wing_(TV_series)",
+      "why": "An idealized look at a presidency.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Yes Minister",
+      "creator": "Jonathan Lynn and Antony Jay",
+      "year": 1980,
+      "url": "https://en.wikipedia.org/wiki/Yes_Minister",
+      "why": "A comedy about how bureaucracy really works.",
+      "added": "2026-12-09"
     }
   ]
 }

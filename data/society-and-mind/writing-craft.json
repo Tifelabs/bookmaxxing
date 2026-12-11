@@ -44,6 +44,940 @@
       "url": "https://en.wikipedia.org/wiki/Why_I_Write",
       "why": "Orwell on his four motives for writing.",
       "added": "2026-10-25"
+    },
+
+     {
+      "section": "books",
+      "type": "book",
+      "title": "On Writing Well",
+      "creator": "William Zinsser",
+      "year": 1976,
+      "url": "https://en.wikipedia.org/wiki/On_Writing_Well",
+      "why": "The best short guide to nonfiction writing.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "On Writing",
+      "creator": "Stephen King",
+      "year": 2000,
+      "url": "https://en.wikipedia.org/wiki/On_Writing:_A_Memoir_of_the_Craft",
+      "why": "A memoir and a workshop in one.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Bird by Bird",
+      "creator": "Anne Lamott",
+      "year": 1994,
+      "url": "https://en.wikipedia.org/wiki/Bird_by_Bird",
+      "why": "Advice on writing and getting through a first draft.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The War of Art",
+      "creator": "Steven Pressfield",
+      "year": 2002,
+      "url": "https://en.wikipedia.org/wiki/The_War_of_Art",
+      "why": "On resistance, and how to push through it.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Writing Down the Bones",
+      "creator": "Natalie Goldberg",
+      "year": 1986,
+      "url": "https://en.wikipedia.org/wiki/Writing_Down_the_Bones",
+      "why": "Freeing the writer within, through practice.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Writing Life",
+      "creator": "Annie Dillard",
+      "year": 1989,
+      "url": "https://en.wikipedia.org/wiki/The_Writing_Life",
+      "why": "A meditation on the daily work of writing.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Reading Like a Writer",
+      "creator": "Francine Prose",
+      "year": 2006,
+      "url": "https://en.wikipedia.org/wiki/Reading_Like_a_Writer",
+      "why": "What great sentences can teach you.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Eats, Shoots & Leaves",
+      "creator": "Lynne Truss",
+      "year": 2003,
+      "url": "https://en.wikipedia.org/wiki/Eats,_Shoots_%26_Leaves",
+      "why": "A funny guide to punctuation.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Sense of Style",
+      "creator": "Steven Pinker",
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/The_Sense_of_Style",
+      "why": "A thinking person’s guide to writing in the 21st century.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Style: Lessons in Clarity and Grace",
+      "creator": "Joseph Williams",
+      "year": 1981,
+      "url": "https://en.wikipedia.org/wiki/Style:_Lessons_in_Clarity_and_Grace",
+      "why": "Why some sentences are hard to read, and how to fix them.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Dreyer’s English",
+      "creator": "Benjamin Dreyer",
+      "year": 2019,
+      "url": "https://en.wikipedia.org/wiki/Dreyer%27s_English",
+      "why": "A copy chief’s witty guide to usage.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Garner’s Modern English Usage",
+      "creator": "Bryan Garner",
+      "year": 1998,
+      "url": "https://en.wikipedia.org/wiki/Garner%27s_Modern_English_Usage",
+      "why": "A leading modern usage dictionary.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Dictionary of Modern English Usage",
+      "creator": "H. W. Fowler",
+      "year": 1926,
+      "url": "https://en.wikipedia.org/wiki/A_Dictionary_of_Modern_English_Usage",
+      "why": "The classic guide, still opinionated and fun.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Aspects of the Novel",
+      "creator": "E. M. Forster",
+      "year": 1927,
+      "url": "https://en.wikipedia.org/wiki/Aspects_of_the_Novel",
+      "why": "Story, character, and plot, from a great novelist.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Story",
+      "creator": "Robert McKee",
+      "year": 1997,
+      "url": "https://en.wikipedia.org/wiki/Story:_Substance,_Structure,_Style_and_the_Principles_of_Screenwriting",
+      "why": "The most influential book on screenplay structure.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Save the Cat!",
+      "creator": "Blake Snyder",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/Save_the_Cat!",
+      "why": "A popular beat sheet for screenplays.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Hero with a Thousand Faces",
+      "creator": "Joseph Campbell",
+      "year": 1949,
+      "url": "https://en.wikipedia.org/wiki/The_Hero_with_a_Thousand_Faces",
+      "why": "One story pattern found in myths around the world.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Writer’s Journey",
+      "creator": "Christopher Vogler",
+      "year": 1992,
+      "url": "https://en.wikipedia.org/wiki/The_Writer%27s_Journey:_Mythic_Structure_for_Writers",
+      "why": "Campbell’s monomyth, for storytellers.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Zen in the Art of Writing",
+      "creator": "Ray Bradbury",
+      "year": 1990,
+      "url": "https://en.wikipedia.org/wiki/Zen_in_the_Art_of_Writing",
+      "why": "Essays on joy, work, and creativity.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Swim in a Pond in the Rain",
+      "creator": "George Saunders",
+      "year": 2021,
+      "url": "https://en.wikipedia.org/wiki/A_Swim_in_a_Pond_in_the_Rain",
+      "why": "A master class in the Russian short story.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Draft No. 4",
+      "creator": "John McPhee",
+      "year": 2017,
+      "url": "https://en.wikipedia.org/wiki/Draft_No._4",
+      "why": "A great nonfiction writer on how he works.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Craft of Research",
+      "creator": "Booth, Colomb, Williams",
+      "year": 1995,
+      "url": "https://en.wikipedia.org/wiki/The_Craft_of_Research",
+      "why": "How to ask a question and build an argument.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "How to Read a Book",
+      "creator": "Mortimer Adler",
+      "year": 1940,
+      "url": "https://en.wikipedia.org/wiki/How_to_Read_a_Book",
+      "why": "A guide to serious reading.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Artist’s Way",
+      "creator": "Julia Cameron",
+      "year": 1992,
+      "url": "https://en.wikipedia.org/wiki/The_Artist%27s_Way",
+      "why": "A twelve-week course in creative recovery.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Writers at Work",
+      "creator": "The Paris Review",
+      "year": 1958,
+      "url": "https://en.wikipedia.org/wiki/Writers_at_Work",
+      "why": "Interviews with great writers about their craft.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Moveable Feast",
+      "creator": "Ernest Hemingway",
+      "year": 1964,
+      "url": "https://en.wikipedia.org/wiki/A_Moveable_Feast",
+      "why": "Paris in the 1920s, and a young writer learning.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Ex Libris",
+      "creator": "Anne Fadiman",
+      "year": 1998,
+      "url": "https://en.wikipedia.org/wiki/Ex_Libris:_Confessions_of_a_Common_Reader",
+      "why": "Essays on loving books.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Poetics",
+      "creator": "Aristotle",
+      "year": -335,
+      "url": "https://en.wikipedia.org/wiki/Poetics_(Aristotle)",
+      "why": "The first great work on how stories work.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Rhetoric",
+      "creator": "Aristotle",
+      "year": -335,
+      "url": "https://en.wikipedia.org/wiki/Rhetoric_(Aristotle)",
+      "why": "The art of persuasion.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "De Oratore",
+      "creator": "Cicero",
+      "year": -55,
+      "url": "https://en.wikipedia.org/wiki/De_Oratore",
+      "why": "A dialogue on the ideal speaker.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Institutio Oratoria",
+      "creator": "Quintilian",
+      "year": 95,
+      "url": "https://en.wikipedia.org/wiki/Institutio_Oratoria",
+      "why": "The education of an orator.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A Room of One’s Own",
+      "creator": "Virginia Woolf",
+      "year": 1929,
+      "url": "https://en.wikipedia.org/wiki/A_Room_of_One%27s_Own",
+      "why": "Money, space, and women’s writing.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Letters to a Young Poet",
+      "creator": "Rainer Maria Rilke",
+      "year": 1929,
+      "url": "https://en.wikipedia.org/wiki/Letters_to_a_Young_Poet",
+      "why": "Advice on solitude, patience, and the inner life.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Putting Ideas into Words",
+      "creator": "Paul Graham",
+      "year": 2022,
+      "url": "https://paulgraham.com/words.html",
+      "why": "Writing as a way to find out what you think.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Writing, Briefly",
+      "creator": "Paul Graham",
+      "year": 2005,
+      "url": "https://paulgraham.com/writing44.html",
+      "why": "Forty-four tips in a few lines.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "The Age of the Essay",
+      "creator": "Paul Graham",
+      "year": 2004,
+      "url": "https://paulgraham.com/essay.html",
+      "why": "What the essay form is, and was.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Write Like You Talk",
+      "creator": "Paul Graham",
+      "year": 2015,
+      "url": "https://paulgraham.com/talk.html",
+      "why": "Why spoken style makes better prose.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Purdue Online Writing Lab",
+      "creator": "Purdue University",
+      "url": "https://owl.purdue.edu/",
+      "why": "The standard free reference for writing and citation.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "The Chicago Manual of Style Online",
+      "creator": "University of Chicago Press",
+      "url": "https://www.chicagomanualofstyle.org/",
+      "why": "The standard style guide for books and journals.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Merriam-Webster",
+      "creator": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/",
+      "why": "Free dictionary and thesaurus.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Oxford English Dictionary",
+      "creator": "Oxford University Press",
+      "url": "https://www.oed.com/",
+      "why": "The historical record of the English language.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Online Etymology Dictionary",
+      "creator": "Douglas Harper",
+      "url": "https://www.etymonline.com/",
+      "why": "Where words come from.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Wiktionary",
+      "creator": "Wikimedia",
+      "url": "https://www.wiktionary.org/",
+      "why": "A free multilingual dictionary.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "tool",
+      "title": "Google Books Ngram Viewer",
+      "creator": "Google",
+      "url": "https://books.google.com/ngrams",
+      "why": "Chart the use of words across centuries of books.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Corpus of Contemporary American English",
+      "creator": "Mark Davies",
+      "url": "https://www.english-corpora.org/coca/",
+      "why": "See how words are actually used.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Grammar Girl",
+      "creator": "Mignon Fogarty",
+      "url": "https://www.quickanddirtytips.com/grammar-girl",
+      "why": "Short answers to grammar questions.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Plain Language",
+      "creator": "U.S. government",
+      "url": "https://www.plainlanguage.gov/",
+      "why": "Guidelines for writing clearly.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Longform",
+      "creator": "Longform",
+      "url": "https://longform.org/",
+      "why": "The best long-form nonfiction, curated daily.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Nieman Storyboard",
+      "creator": "Nieman Foundation",
+      "url": "https://niemanstoryboard.org/",
+      "why": "Annotated narrative journalism.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Poynter",
+      "creator": "Poynter Institute",
+      "url": "https://www.poynter.org/",
+      "why": "Resources on journalism and writing.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Writer’s Digest",
+      "creator": "Writer’s Digest",
+      "url": "https://www.writersdigest.com/",
+      "why": "Craft advice and market information.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Reedsy Blog",
+      "creator": "Reedsy",
+      "url": "https://reedsy.com/blog",
+      "why": "Practical guides on writing and publishing.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Words Without Borders",
+      "creator": "Words Without Borders",
+      "url": "https://wordswithoutborders.org/",
+      "why": "Translated literature from around the world.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Harvard College Writing Center",
+      "creator": "Harvard University",
+      "url": "https://writingcenter.fas.harvard.edu/",
+      "why": "Guides on thesis, structure, and revision.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "tool",
+      "title": "Hemingway Editor",
+      "creator": "Hemingway App",
+      "url": "https://hemingwayapp.com/",
+      "why": "Highlights hard-to-read sentences.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "tool",
+      "title": "Visual Thesaurus",
+      "creator": "Thinkmap",
+      "url": "https://www.visualthesaurus.com/",
+      "why": "An interactive map of word meanings.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Style guides",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Style_guide",
+      "why": "A survey of major style guides.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Aristotle’s modes of persuasion",
+      "creator": "Aristotle",
+      "year": -335,
+      "url": "https://en.wikipedia.org/wiki/Modes_of_persuasion",
+      "why": "Ethos, pathos, and logos.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The hero’s journey",
+      "creator": "Joseph Campbell",
+      "year": 1949,
+      "url": "https://en.wikipedia.org/wiki/Hero%27s_journey",
+      "why": "A common narrative pattern.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Freytag’s pyramid",
+      "creator": "Gustav Freytag",
+      "year": 1863,
+      "url": "https://en.wikipedia.org/wiki/Freytag%27s_pyramid",
+      "why": "The five parts of a dramatic structure.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Three-act structure",
+      "year": 1979,
+      "url": "https://en.wikipedia.org/wiki/Three-act_structure",
+      "why": "Setup, confrontation, resolution.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Show, don’t tell",
+      "year": 1884,
+      "url": "https://en.wikipedia.org/wiki/Show,_don%27t_tell",
+      "why": "Letting readers draw conclusions from detail.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Chekhov’s gun",
+      "creator": "Anton Chekhov",
+      "year": 1889,
+      "url": "https://en.wikipedia.org/wiki/Chekhov%27s_gun",
+      "why": "Every element should earn its place.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The iceberg theory",
+      "creator": "Ernest Hemingway",
+      "year": 1932,
+      "url": "https://en.wikipedia.org/wiki/Iceberg_theory",
+      "why": "What is omitted gives writing its force.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Stream of consciousness",
+      "creator": "William James",
+      "year": 1890,
+      "url": "https://en.wikipedia.org/wiki/Stream_of_consciousness",
+      "why": "Writing that follows the flow of thought.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The unreliable narrator",
+      "creator": "Wayne Booth",
+      "year": 1961,
+      "url": "https://en.wikipedia.org/wiki/Unreliable_narrator",
+      "why": "A narrator whose account cannot be trusted.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The inverted pyramid",
+      "year": 1890,
+      "url": "https://en.wikipedia.org/wiki/Inverted_pyramid_(journalism)",
+      "why": "Put the most important facts first.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "New Journalism",
+      "creator": "Tom Wolfe",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/New_Journalism",
+      "why": "Literary techniques applied to reporting.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Flesch–Kincaid readability tests",
+      "creator": "Rudolf Flesch",
+      "year": 1948,
+      "url": "https://en.wikipedia.org/wiki/Flesch%E2%80%93Kincaid_readability_tests",
+      "why": "A formula for how hard text is to read.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Plain language",
+      "year": 1940,
+      "url": "https://en.wikipedia.org/wiki/Plain_language",
+      "why": "Writing that readers can understand the first time.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Oulipo",
+      "creator": "Queneau and Le Lionnais",
+      "year": 1960,
+      "url": "https://en.wikipedia.org/wiki/Oulipo",
+      "why": "Writing with self-imposed constraints.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The cut-up technique",
+      "creator": "Brion Gysin and William Burroughs",
+      "year": 1959,
+      "url": "https://en.wikipedia.org/wiki/Cut-up_technique",
+      "why": "Cutting and rearranging text to find new meaning.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Freewriting",
+      "creator": "Peter Elbow",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/Freewriting",
+      "why": "Writing without stopping to edit.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The passive voice",
+      "year": 1918,
+      "url": "https://en.wikipedia.org/wiki/Passive_voice",
+      "why": "When the passive voice helps, and when it hurts.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Brandon Sanderson",
+      "creator": "Brandon Sanderson",
+      "url": "https://www.youtube.com/@BrandonSanderson",
+      "why": "A fantasy author’s university lectures on writing.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Writing Excuses",
+      "creator": "Sanderson, Taylor, Wells and others",
+      "url": "https://www.writingexcuses.com/",
+      "why": "Short, practical episodes on craft.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video",
+      "title": "Kurt Vonnegut on the Shapes of Stories",
+      "creator": "Kurt Vonnegut",
+      "url": "https://www.youtube.com/watch?v=oP3c1h8v2ZQ",
+      "why": "A funny lecture on plotting a story on a graph.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Writing in the Sciences",
+      "creator": "Kristin Sainani, Stanford",
+      "url": "https://www.coursera.org/learn/sciwrite",
+      "why": "A free course on clear scientific writing.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Joan Didion: The Center Will Not Hold",
+      "creator": "Griffin Dunne",
+      "year": 2017,
+      "url": "https://en.wikipedia.org/wiki/Joan_Didion:_The_Center_Will_Not_Hold",
+      "why": "A portrait of the writer by her nephew.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Finding Forrester",
+      "creator": "Gus Van Sant",
+      "year": 2000,
+      "url": "https://en.wikipedia.org/wiki/Finding_Forrester",
+      "why": "A reclusive novelist mentors a young writer.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Midnight in Paris",
+      "creator": "Woody Allen",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Midnight_in_Paris",
+      "why": "A writer meets his heroes in 1920s Paris.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Capote",
+      "creator": "Bennett Miller",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/Capote_(film)",
+      "why": "The writing of In Cold Blood.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Misery",
+      "creator": "Rob Reiner",
+      "year": 1990,
+      "url": "https://en.wikipedia.org/wiki/Misery_(film)",
+      "why": "A writer and his number one fan.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Steering the Craft",
+      "creator": "Ursula K. Le Guin",
+      "year": 1998,
+      "url": "https://en.wikipedia.org/wiki/Steering_the_Craft",
+      "why": "Exercises in the elements of narrative.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "How Fiction Works",
+      "creator": "James Wood",
+      "year": 2008,
+      "url": "https://en.wikipedia.org/wiki/How_Fiction_Works",
+      "why": "A critic on narration, character, and detail.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Writing Without Teachers",
+      "creator": "Peter Elbow",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/Writing_Without_Teachers",
+      "why": "Freewriting and the habits of a working writer.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Revising Prose",
+      "creator": "Richard Lanham",
+      "year": 1979,
+      "url": "https://en.wikipedia.org/wiki/Revising_Prose",
+      "why": "A method for cutting flab from sentences.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Complete Plain Words",
+      "creator": "Ernest Gowers",
+      "year": 1954,
+      "url": "https://en.wikipedia.org/wiki/The_Complete_Plain_Words",
+      "why": "A British civil servant’s guide to clear writing.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Mystery and Manners",
+      "creator": "Flannery O’Connor",
+      "year": 1969,
+      "url": "https://en.wikipedia.org/wiki/Mystery_and_Manners",
+      "why": "Occasional prose on writing and the South.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Google Developer Documentation Style Guide",
+      "creator": "Google",
+      "url": "https://developers.google.com/style",
+      "why": "A modern guide to clear technical writing.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Microsoft Writing Style Guide",
+      "creator": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/style-guide/welcome/",
+      "why": "A guide to a clear, warm, and concise voice.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Mailchimp Content Style Guide",
+      "creator": "Mailchimp",
+      "url": "https://styleguide.mailchimp.com/",
+      "why": "A friendly guide to plain, human writing.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Writing for GOV.UK",
+      "creator": "UK Government Digital Service",
+      "url": "https://www.gov.uk/guidance/content-design/writing-for-gov-uk",
+      "why": "Writing that serves readers first.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Copyblogger",
+      "creator": "Copyblogger",
+      "url": "https://copyblogger.com/",
+      "why": "Practical advice on writing that persuades.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Letters of Note",
+      "creator": "Shaun Usher",
+      "url": "https://lettersofnote.com/",
+      "why": "Remarkable letters, as models of voice.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "The Paris Review: The Art of Fiction",
+      "creator": "The Paris Review",
+      "url": "https://www.theparisreview.org/interviews",
+      "why": "Interviews in which writers explain how they work.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Granta",
+      "creator": "Granta",
+      "url": "https://granta.com/",
+      "why": "Fiction, essays, and reportage of high quality.",
+      "added": "2026-12-09"
     }
   ]
 }

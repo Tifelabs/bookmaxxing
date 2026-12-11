@@ -42,6 +42,1032 @@
       "url": "https://www.poetryfoundation.org/poetrymagazine",
       "why": "A century of new poems and essays on them.",
       "added": "2026-11-04"
+    },
+
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Leaves of Grass",
+      "creator": "Walt Whitman",
+      "year": 1855,
+      "url": "https://www.gutenberg.org/ebooks/1322",
+      "why": "The great American book of poems.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Poems",
+      "creator": "Emily Dickinson",
+      "year": 1890,
+      "url": "https://www.gutenberg.org/ebooks/12242",
+      "why": "Short, strange, compressed poems about death and the mind.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Sonnets",
+      "creator": "William Shakespeare",
+      "year": 1609,
+      "url": "https://www.gutenberg.org/ebooks/1041",
+      "why": "154 sonnets on love, time, and rivalry.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Paradise Lost",
+      "creator": "John Milton",
+      "year": 1667,
+      "url": "https://www.gutenberg.org/ebooks/26",
+      "why": "The English epic of the Fall.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "The Rime of the Ancient Mariner",
+      "creator": "Samuel Taylor Coleridge",
+      "year": 1798,
+      "url": "https://en.wikipedia.org/wiki/The_Rime_of_the_Ancient_Mariner",
+      "why": "A sailor’s guilt after killing an albatross.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Kubla Khan",
+      "creator": "Samuel Taylor Coleridge",
+      "year": 1816,
+      "url": "https://en.wikipedia.org/wiki/Kubla_Khan",
+      "why": "A dream vision, left unfinished.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Ode to a Nightingale",
+      "creator": "John Keats",
+      "year": 1819,
+      "url": "https://en.wikipedia.org/wiki/Ode_to_a_Nightingale",
+      "why": "Longing to escape into a bird’s song.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Ode on a Grecian Urn",
+      "creator": "John Keats",
+      "year": 1819,
+      "url": "https://en.wikipedia.org/wiki/Ode_on_a_Grecian_Urn",
+      "why": "Beauty, truth, and a frozen moment.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "To Autumn",
+      "creator": "John Keats",
+      "year": 1820,
+      "url": "https://en.wikipedia.org/wiki/To_Autumn",
+      "why": "A perfect poem of ripeness and decline.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "She Walks in Beauty",
+      "creator": "Lord Byron",
+      "year": 1814,
+      "url": "https://en.wikipedia.org/wiki/She_Walks_in_Beauty",
+      "why": "A short lyric of admiration.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Lyrical Ballads",
+      "creator": "Wordsworth and Coleridge",
+      "year": 1798,
+      "url": "https://en.wikipedia.org/wiki/Lyrical_Ballads",
+      "why": "The collection that launched English Romanticism.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Tintern Abbey",
+      "creator": "William Wordsworth",
+      "year": 1798,
+      "url": "https://en.wikipedia.org/wiki/Tintern_Abbey",
+      "why": "Nature and memory on the banks of the Wye.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "The Prelude",
+      "creator": "William Wordsworth",
+      "year": 1850,
+      "url": "https://en.wikipedia.org/wiki/The_Prelude",
+      "why": "An autobiographical poem on the growth of a poet’s mind.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Songs of Innocence and of Experience",
+      "creator": "William Blake",
+      "year": 1794,
+      "url": "https://en.wikipedia.org/wiki/Songs_of_Innocence_and_of_Experience",
+      "why": "Two views of the human soul.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "The Tyger",
+      "creator": "William Blake",
+      "year": 1794,
+      "url": "https://en.wikipedia.org/wiki/The_Tyger",
+      "why": "Who could make both the lamb and the tiger?",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Sir Gawain and the Green Knight",
+      "creator": "Anonymous",
+      "year": 1390,
+      "url": "https://en.wikipedia.org/wiki/Sir_Gawain_and_the_Green_Knight",
+      "why": "A medieval Arthurian romance of a beheading game.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "The Faerie Queene",
+      "creator": "Edmund Spenser",
+      "year": 1590,
+      "url": "https://en.wikipedia.org/wiki/The_Faerie_Queene",
+      "why": "An allegorical epic of knights and virtues.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Holy Sonnets",
+      "creator": "John Donne",
+      "year": 1633,
+      "url": "https://en.wikipedia.org/wiki/Holy_Sonnets",
+      "why": "Wrestling with death and God.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "To His Coy Mistress",
+      "creator": "Andrew Marvell",
+      "year": 1681,
+      "url": "https://en.wikipedia.org/wiki/To_His_Coy_Mistress",
+      "why": "A witty argument for seizing the day.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "An Essay on Man",
+      "creator": "Alexander Pope",
+      "year": 1734,
+      "url": "https://en.wikipedia.org/wiki/An_Essay_on_Man",
+      "why": "A verse argument about humanity’s place in the universe.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Elegy Written in a Country Churchyard",
+      "creator": "Thomas Gray",
+      "year": 1751,
+      "url": "https://en.wikipedia.org/wiki/Elegy_Written_in_a_Country_Churchyard",
+      "why": "A meditation on the lives of the forgotten.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "In Memoriam A.H.H.",
+      "creator": "Alfred, Lord Tennyson",
+      "year": 1850,
+      "url": "https://en.wikipedia.org/wiki/In_Memoriam_A.H.H.",
+      "why": "A long elegy on grief and faith.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Ulysses",
+      "creator": "Alfred, Lord Tennyson",
+      "year": 1842,
+      "url": "https://en.wikipedia.org/wiki/Ulysses_(poem)",
+      "why": "An old hero refuses to stop exploring.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "My Last Duchess",
+      "creator": "Robert Browning",
+      "year": 1842,
+      "url": "https://en.wikipedia.org/wiki/My_Last_Duchess",
+      "why": "A duke reveals more than he means to.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Dover Beach",
+      "creator": "Matthew Arnold",
+      "year": 1867,
+      "url": "https://en.wikipedia.org/wiki/Dover_Beach",
+      "why": "Faith retreating like the tide.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Goblin Market",
+      "creator": "Christina Rossetti",
+      "year": 1862,
+      "url": "https://en.wikipedia.org/wiki/Goblin_Market",
+      "why": "Sisters, fruit, and temptation.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "A Shropshire Lad",
+      "creator": "A. E. Housman",
+      "year": 1896,
+      "url": "https://en.wikipedia.org/wiki/A_Shropshire_Lad",
+      "why": "Spare, bittersweet verses about youth and loss.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "The Second Coming",
+      "creator": "W. B. Yeats",
+      "year": 1919,
+      "url": "https://en.wikipedia.org/wiki/The_Second_Coming_(poem)",
+      "why": "“Things fall apart; the centre cannot hold.”",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "The Love Song of J. Alfred Prufrock",
+      "creator": "T. S. Eliot",
+      "year": 1915,
+      "url": "https://en.wikipedia.org/wiki/The_Love_Song_of_J._Alfred_Prufrock",
+      "why": "A timid man at the edge of the moment.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Four Quartets",
+      "creator": "T. S. Eliot",
+      "year": 1943,
+      "url": "https://en.wikipedia.org/wiki/Four_Quartets",
+      "why": "Four meditations on time and the divine.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "The Road Not Taken",
+      "creator": "Robert Frost",
+      "year": 1916,
+      "url": "https://en.wikipedia.org/wiki/The_Road_Not_Taken",
+      "why": "The most misread poem in America.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Stopping by Woods on a Snowy Evening",
+      "creator": "Robert Frost",
+      "year": 1923,
+      "url": "https://en.wikipedia.org/wiki/Stopping_by_Woods_on_a_Snowy_Evening",
+      "why": "Quiet, with a darker undertow.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "The Emperor of Ice-Cream",
+      "creator": "Wallace Stevens",
+      "year": 1923,
+      "url": "https://en.wikipedia.org/wiki/The_Emperor_of_Ice-Cream",
+      "why": "A funeral poem of sensual defiance.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "The Red Wheelbarrow",
+      "creator": "William Carlos Williams",
+      "year": 1923,
+      "url": "https://en.wikipedia.org/wiki/The_Red_Wheelbarrow",
+      "why": "Sixteen words about how much depends on the ordinary.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Funeral Blues",
+      "creator": "W. H. Auden",
+      "year": 1936,
+      "url": "https://en.wikipedia.org/wiki/Funeral_Blues",
+      "why": "“Stop all the clocks.”",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Do Not Go Gentle into That Good Night",
+      "creator": "Dylan Thomas",
+      "year": 1951,
+      "url": "https://en.wikipedia.org/wiki/Do_not_go_gentle_into_that_good_night",
+      "why": "A son’s plea to his dying father.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Ariel",
+      "creator": "Sylvia Plath",
+      "year": 1965,
+      "url": "https://en.wikipedia.org/wiki/Ariel_(poetry_collection)",
+      "why": "Intense, controlled poems written near the end of her life.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Howl",
+      "creator": "Allen Ginsberg",
+      "year": 1956,
+      "url": "https://en.wikipedia.org/wiki/Howl_(poem)",
+      "why": "The Beat generation’s long cry.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "One Art",
+      "creator": "Elizabeth Bishop",
+      "year": 1976,
+      "url": "https://en.wikipedia.org/wiki/One_Art",
+      "why": "A villanelle about the art of losing.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Twenty Love Poems and a Song of Despair",
+      "creator": "Pablo Neruda",
+      "year": 1924,
+      "url": "https://en.wikipedia.org/wiki/Twenty_Love_Poems_and_a_Song_of_Despair",
+      "why": "Love and loss in Neruda’s early poems.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Duino Elegies",
+      "creator": "Rainer Maria Rilke",
+      "year": 1923,
+      "url": "https://en.wikipedia.org/wiki/Duino_Elegies",
+      "why": "Ten meditations on angels, death, and being.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Letters to a Young Poet",
+      "creator": "Rainer Maria Rilke",
+      "year": 1929,
+      "url": "https://en.wikipedia.org/wiki/Letters_to_a_Young_Poet",
+      "why": "Advice on solitude, patience, and the inner life.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Masnavi",
+      "creator": "Rumi",
+      "year": 1273,
+      "url": "https://en.wikipedia.org/wiki/Masnavi",
+      "why": "A Sufi spiritual epic of stories and teachings.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Divan",
+      "creator": "Hafez",
+      "year": 1390,
+      "url": "https://en.wikipedia.org/wiki/Hafez",
+      "why": "Persian lyrics that people still consult for guidance.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Gitanjali",
+      "creator": "Rabindranath Tagore",
+      "year": 1910,
+      "url": "https://en.wikipedia.org/wiki/Gitanjali",
+      "why": "Offerings of song, and a Nobel Prize.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Three Hundred Tang Poems",
+      "creator": "Various",
+      "year": 1763,
+      "url": "https://en.wikipedia.org/wiki/Three_Hundred_Tang_Poems",
+      "why": "The classic anthology of Chinese poetry.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "The Narrow Road to the Deep North",
+      "creator": "Matsuo Bashō",
+      "year": 1702,
+      "url": "https://en.wikipedia.org/wiki/Oku_no_Hosomichi",
+      "why": "A travel diary of prose and haiku.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "The Weary Blues",
+      "creator": "Langston Hughes",
+      "year": 1926,
+      "url": "https://en.wikipedia.org/wiki/The_Weary_Blues",
+      "why": "Jazz and blues rhythms in verse.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Still I Rise",
+      "creator": "Maya Angelou",
+      "year": 1978,
+      "url": "https://en.wikipedia.org/wiki/Still_I_Rise",
+      "why": "A poem of defiant dignity.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Death Fugue",
+      "creator": "Paul Celan",
+      "year": 1948,
+      "url": "https://en.wikipedia.org/wiki/Death_Fugue",
+      "why": "A harrowing poem of the Holocaust.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Requiem",
+      "creator": "Anna Akhmatova",
+      "year": 1963,
+      "url": "https://en.wikipedia.org/wiki/Requiem_(Akhmatova)",
+      "why": "A cycle on the Stalinist terror and a mother’s grief.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Poems and fragments",
+      "creator": "Sappho",
+      "year": -600,
+      "url": "https://en.wikipedia.org/wiki/Sappho",
+      "why": "What remains of the great lyric poet of Lesbos.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Metamorphoses",
+      "creator": "Ovid",
+      "year": 8,
+      "url": "https://en.wikipedia.org/wiki/Metamorphoses",
+      "why": "Stories of transformation from Roman myth.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "De rerum natura",
+      "creator": "Lucretius",
+      "year": -55,
+      "url": "https://en.wikipedia.org/wiki/De_rerum_natura",
+      "why": "A Roman poem that teaches atomic physics.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "The Raven",
+      "creator": "Edgar Allan Poe",
+      "year": 1845,
+      "url": "https://en.wikipedia.org/wiki/The_Raven",
+      "why": "A midnight visitor and a word that never changes.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Annabel Lee",
+      "creator": "Edgar Allan Poe",
+      "year": 1849,
+      "url": "https://en.wikipedia.org/wiki/Annabel_Lee",
+      "why": "A ballad of love beyond death.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Dulce et Decorum Est",
+      "creator": "Wilfred Owen",
+      "year": 1920,
+      "url": "https://en.wikipedia.org/wiki/Dulce_et_Decorum_est",
+      "why": "The ugliness of war, from a soldier.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "In Flanders Fields",
+      "creator": "John McCrae",
+      "year": 1915,
+      "url": "https://en.wikipedia.org/wiki/In_Flanders_Fields",
+      "why": "The most famous poem of the First World War.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "This Be the Verse",
+      "creator": "Philip Larkin",
+      "year": 1971,
+      "url": "https://en.wikipedia.org/wiki/This_Be_the_Verse",
+      "why": "A bleakly funny poem about parents.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Poetry Foundation",
+      "creator": "Poetry Foundation",
+      "url": "https://www.poetryfoundation.org/",
+      "why": "A huge free library of poems and essays.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Poets.org",
+      "creator": "Academy of American Poets",
+      "url": "https://poets.org/",
+      "why": "Poems, poets, and a daily poem.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "newsletter",
+      "title": "Poem-a-Day",
+      "creator": "Academy of American Poets",
+      "url": "https://poets.org/poem-a-day",
+      "why": "A new poem every day.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Poetry Archive",
+      "creator": "Poetry Archive",
+      "url": "https://poetryarchive.org/",
+      "why": "Poets reading their own work.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "PennSound",
+      "creator": "University of Pennsylvania",
+      "url": "https://writing.upenn.edu/pennsound/",
+      "why": "The largest collection of poetry audio.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Poetry and Literature at the Library of Congress",
+      "creator": "Library of Congress",
+      "url": "https://www.loc.gov/programs/poetry-and-literature/",
+      "why": "Readings and resources from the Poet Laureate’s office.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Representative Poetry Online",
+      "creator": "University of Toronto",
+      "url": "https://rpo.library.utoronto.ca/",
+      "why": "A large collection of English-language poetry.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Glossary of Poetic Terms",
+      "creator": "Academy of American Poets",
+      "url": "https://poets.org/glossary",
+      "why": "Short definitions of forms and devices.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Poetry Foundation Learning Lab",
+      "creator": "Poetry Foundation",
+      "url": "https://www.poetryfoundation.org/learn",
+      "why": "Guides for reading and teaching poems.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Poets & Writers",
+      "creator": "Poets & Writers",
+      "url": "https://www.pw.org/",
+      "why": "News and resources for writers.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Rattle",
+      "creator": "Rattle",
+      "url": "https://www.rattle.com/",
+      "why": "A long-running poetry magazine.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Outline of poetry",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Outline_of_poetry",
+      "why": "A map of the forms and traditions.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Glossary of poetry terms",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_poetry_terms",
+      "why": "Quick definitions.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Poetic form",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Poetic_form",
+      "why": "Sonnets, villanelles, and the rest.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "The sonnet",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sonnet",
+      "why": "A short history of the form.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Haiku",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Haiku",
+      "why": "The Japanese form and its spread.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "A Defence of Poetry",
+      "creator": "Percy Bysshe Shelley",
+      "year": 1821,
+      "url": "https://en.wikipedia.org/wiki/A_Defence_of_Poetry",
+      "why": "“Poets are the unacknowledged legislators of the world.”",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Preface to Lyrical Ballads",
+      "creator": "William Wordsworth",
+      "year": 1800,
+      "url": "https://en.wikipedia.org/wiki/Preface_to_Lyrical_Ballads",
+      "why": "The manifesto of English Romanticism.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "The Poetic Principle",
+      "creator": "Edgar Allan Poe",
+      "year": 1850,
+      "url": "https://en.wikipedia.org/wiki/The_Poetic_Principle",
+      "why": "Poe on why poems should be short.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "book",
+      "title": "ABC of Reading",
+      "creator": "Ezra Pound",
+      "year": 1934,
+      "url": "https://en.wikipedia.org/wiki/ABC_of_Reading",
+      "why": "A short, opinionated guide to reading poetry.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "site",
+      "title": "Poetry Out Loud",
+      "creator": "National Endowment for the Arts",
+      "url": "https://www.poetryoutloud.org/",
+      "why": "A national recitation contest, with a free poem anthology.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Poetry in America",
+      "creator": "Harvard and PBS",
+      "url": "https://poetryinamerica.org/",
+      "why": "Courses and films on American poems.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Poetry Unbound",
+      "creator": "On Being Studios",
+      "url": "https://onbeing.org/poetry-unbound/",
+      "why": "A short, close reading of one poem per episode.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Modern Poetry",
+      "creator": "Langdon Hammer, Yale",
+      "url": "https://oyc.yale.edu/english/engl-310",
+      "why": "A full Yale course from Frost to Plath.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Il Postino",
+      "creator": "Michael Radford",
+      "year": 1994,
+      "url": "https://en.wikipedia.org/wiki/Il_Postino:_The_Postman",
+      "why": "A postman learns poetry from Pablo Neruda.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Paterson",
+      "creator": "Jim Jarmusch",
+      "year": 2016,
+      "url": "https://en.wikipedia.org/wiki/Paterson_(film)",
+      "why": "A bus driver writes poems in his notebook.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Dead Poets Society",
+      "creator": "Peter Weir",
+      "year": 1989,
+      "url": "https://en.wikipedia.org/wiki/Dead_Poets_Society",
+      "why": "A teacher who makes poetry matter.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "I Wandered Lonely as a Cloud",
+      "creator": "William Wordsworth",
+      "year": 1807,
+      "url": "https://en.wikipedia.org/wiki/I_Wandered_Lonely_as_a_Cloud",
+      "why": "The daffodils poem.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "The Charge of the Light Brigade",
+      "creator": "Alfred, Lord Tennyson",
+      "year": 1854,
+      "url": "https://en.wikipedia.org/wiki/The_Charge_of_the_Light_Brigade",
+      "why": "A poem of duty and a disastrous battle.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Invictus",
+      "creator": "William Ernest Henley",
+      "year": 1888,
+      "url": "https://en.wikipedia.org/wiki/Invictus",
+      "why": "“I am the master of my fate.”",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "If—",
+      "creator": "Rudyard Kipling",
+      "year": 1910,
+      "url": "https://en.wikipedia.org/wiki/If%E2%80%94",
+      "why": "Advice to a son, in one long sentence.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Jabberwocky",
+      "creator": "Lewis Carroll",
+      "year": 1871,
+      "url": "https://en.wikipedia.org/wiki/Jabberwocky",
+      "why": "A nonsense poem that still makes sense.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Sailing to Byzantium",
+      "creator": "W. B. Yeats",
+      "year": 1928,
+      "url": "https://en.wikipedia.org/wiki/Sailing_to_Byzantium",
+      "why": "Old age and the longing for art that lasts.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "The Hollow Men",
+      "creator": "T. S. Eliot",
+      "year": 1925,
+      "url": "https://en.wikipedia.org/wiki/The_Hollow_Men",
+      "why": "“This is the way the world ends.”",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Daddy",
+      "creator": "Sylvia Plath",
+      "year": 1962,
+      "url": "https://en.wikipedia.org/wiki/Daddy_(poem)",
+      "why": "A furious, ambiguous poem about a father.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Lady Lazarus",
+      "creator": "Sylvia Plath",
+      "year": 1962,
+      "url": "https://en.wikipedia.org/wiki/Lady_Lazarus",
+      "why": "Death and rebirth, in sharp, ironic verse.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "The Lady of Shalott",
+      "creator": "Alfred, Lord Tennyson",
+      "year": 1832,
+      "url": "https://en.wikipedia.org/wiki/The_Lady_of_Shalott",
+      "why": "A woman under a curse looks out at the world.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Sonnet 18",
+      "creator": "William Shakespeare",
+      "year": 1609,
+      "url": "https://en.wikipedia.org/wiki/Sonnet_18",
+      "why": "“Shall I compare thee to a summer’s day?”",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Sonnets from the Portuguese",
+      "creator": "Elizabeth Barrett Browning",
+      "year": 1850,
+      "url": "https://en.wikipedia.org/wiki/Sonnets_from_the_Portuguese",
+      "why": "Love sonnets, including “How do I love thee?”",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "Because I Could Not Stop for Death",
+      "creator": "Emily Dickinson",
+      "year": 1890,
+      "url": "https://en.wikipedia.org/wiki/Because_I_could_not_stop_for_Death",
+      "why": "A carriage ride with Death.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "poem",
+      "title": "O Captain! My Captain!",
+      "creator": "Walt Whitman",
+      "year": 1865,
+      "url": "https://en.wikipedia.org/wiki/O_Captain!_My_Captain!",
+      "why": "An elegy for Abraham Lincoln.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "newsletter",
+      "title": "Poem of the Day",
+      "creator": "Poetry Foundation",
+      "url": "https://www.poetryfoundation.org/poems/poem-of-the-day",
+      "why": "A new poem each day.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Poetry Society of America",
+      "creator": "PSA",
+      "url": "https://poetrysociety.org/",
+      "why": "The oldest poetry organization in the U.S.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Best American Poetry",
+      "creator": "Best American Poetry",
+      "url": "https://www.bestamericanpoetry.com/",
+      "why": "The yearly anthology, with a free online companion.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "newsletter",
+      "title": "Poetry Daily",
+      "creator": "Poetry Daily",
+      "url": "https://poems.com/",
+      "why": "One poem each day from new books.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Button Poetry",
+      "creator": "Button Poetry",
+      "url": "https://www.youtube.com/@ButtonPoetry",
+      "why": "Spoken-word and slam poetry performances.",
+      "added": "2026-12-09"
     }
   ]
 }
