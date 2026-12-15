@@ -472,6 +472,8 @@ const X_FILE_CANDIDATES = [
   path.join(ROOT, "data", "_x-bangers.json")
 ];
 
+
+
 function loadXCollection() {
   const file = X_FILE_CANDIDATES.find(candidate => fs.existsSync(candidate));
 
@@ -521,26 +523,71 @@ function loadXCollection() {
     const kind = item.kind || "article";
 
     if (!author) errors.push(`${at}: missing "author"`);
-    if (!title && kind === "article") errors.push(`${at}: missing "title"`);
+    if (!title && kind === "article") {
+      errors.push(`${at}: missing "title"`);
+    }
 
     let url = "";
     let handle = "";
 
     try {
       const parsed = new URL(link);
-      const match = parsed.pathname.match(
-        /^\/([A-Za-z0-9_]{1,15})\/status\/(\d+)\/?$/u
-      );
 
-      if (!hosts.has(parsed.hostname) || !match) throw new Error("bad link");
+      if (!["https:", "http:"].includes(parsed.protocol)) {
+        throw new Error("invalid protocol");
+      }
 
-      // Drop tracking parameters such as ?s=20&a=...
-      handle = match[1];
-      url = `https://x.com/${match[1]}/status/${match[2]}`;
+      if (parsed.username || parsed.password) {
+        throw new Error("credentials are not allowed");
+      }
+
+      if (hosts.has(parsed.hostname.toLowerCase())) {
+        const match = parsed.pathname.match(
+          /^\/([A-Za-z0-9_]{1,15})\/status\/(\d+)\/?$/u
+        );
+
+        if (!match) throw new Error("invalid X post URL");
+
+        handle = match[1];
+        url = `https://x.com/${match[1]}/status/${match[2]}`;
+      } else {
+        // Accept external articles and personal websites.
+        url = parsed.href;
+      }
     } catch {
       errors.push(
-        `${at}: "url" must be a link to a post, like https://x.com/name/status/123`
+        `${at}: "url" must be a valid HTTP(S) article or X post URL`
       );
+    }
+
+    let profile = String(item.profile || "").trim();
+
+    if (profile) {
+      try {
+        const parsed = new URL(profile);
+        const profileHosts = new Set([
+          "x.com",
+          "www.x.com",
+          "twitter.com",
+          "www.twitter.com",
+          "mobile.twitter.com"
+        ]);
+
+        if (
+          !["https:", "http:"].includes(parsed.protocol) ||
+          !profileHosts.has(parsed.hostname.toLowerCase()) ||
+          !/^\/[A-Za-z0-9_]{1,15}\/?$/u.test(parsed.pathname) ||
+          parsed.username ||
+          parsed.password
+        ) {
+          throw new Error("invalid profile");
+        }
+
+        profile = `https://x.com/${parsed.pathname.split("/").filter(Boolean)[0]}`;
+      } catch {
+        errors.push(`${at}: "profile" must link to an X profile`);
+        profile = "";
+      }
     }
 
     if (!["article", "screenshot"].includes(kind)) {
@@ -564,7 +611,9 @@ function loadXCollection() {
     }
 
     if (url) {
-      if (seen.has(url)) errors.push(`${at}: duplicate of an earlier entry`);
+      if (seen.has(url)) {
+        errors.push(`${at}: duplicate of an earlier entry`);
+      }
       seen.add(url);
     }
 
@@ -573,6 +622,7 @@ function loadXCollection() {
       title,
       url,
       handle,
+      profile,
       kind,
       image,
       alt: String(item.alt || ""),
@@ -580,7 +630,9 @@ function loadXCollection() {
     };
 
     if (kind === "screenshot" && !entry.alt) {
-      entry.alt = `Screenshot of a post by ${author} (@${handle}) on X`;
+      entry.alt = handle
+        ? `Screenshot of a post by ${author} (@${handle}) on X`
+        : `Screenshot of content by ${author}`;
     }
 
     (item.draft ? drafts : entries).push(entry);
@@ -611,20 +663,45 @@ function loadXCollection() {
   };
 }
 
+
+function renderXAuthor(entry) {
+  const profile = entry.profile ||
+    (entry.handle ? `https://x.com/${entry.handle}` : "");
+
+  const author = escape(entry.author);
+
+  if (!profile) return author;
+
+  return `<a class="x-author"
+    href="${escape(profile)}"
+    target="_blank"
+    rel="noopener noreferrer">${author}</a>`;
+}
+
+
 function renderXItem(entry) {
+  const author = renderXAuthor(entry);
+
   return `
-        <li class="x-item" id="${escape(entry.anchor)}">
-          <a href="${escape(entry.url)}" rel="noopener">${escape(entry.title)}</a>
-          <span class="meta">by ${escape(entry.author)} (@${escape(entry.handle)})</span>${
-            entry.why ? `<span class="resource-why">${escape(entry.why)}</span>` : ""
-          }
-        </li>`;
+    <li class="x-item" id="${escape(entry.anchor)}">
+      <a href="${escape(entry.url)}"
+        target="_blank"
+        rel="noopener noreferrer">${escape(entry.title)}</a>
+
+      <span class="meta">by ${author}</span>${
+        entry.why
+          ? `<span class="resource-why">${escape(entry.why)}</span>`
+          : ""
+      }
+    </li>`;
 }
 
 
 function renderXCard(entry, hidden = false) {
-  const credit = `by ${entry.author} (@${entry.handle})`;
-  const caption = [entry.title, credit].filter(Boolean).join(" \u2014 ");
+  const caption = [
+    entry.title,
+    `by ${entry.author}`
+  ].filter(Boolean).join(" — ");
 
   return `
     <figure class="x-card" id="${escape(entry.anchor)}"
@@ -635,15 +712,19 @@ function renderXCard(entry, hidden = false) {
         href="${escape(entry.url)}"
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Open the post by ${escape(entry.author)} on X (opens in a new tab)">
+        aria-label="Open the original content by ${escape(entry.author)}">
+
         <img src="${escape(entry.image)}"
           alt="${escape(entry.alt)}"
-          loading="lazy">
+          loading="lazy"
+          decoding="async">
       </a>
 
-      <figcaption>${entry.title ? escape(entry.title) : ""}
+      <figcaption>
+        ${escape(entry.title)}
+
         <span class="meta">
-          ${escape(credit)} &middot;
+          by ${renderXAuthor(entry)} &middot;
           <a href="${escape(entry.url)}"
             target="_blank"
             rel="noopener noreferrer">view original</a>
@@ -651,7 +732,6 @@ function renderXCard(entry, hidden = false) {
       </figcaption>
     </figure>`;
 }
-
 
 function renderXTeaser(collection) {
   if (!collection || !collection.entries.length) return "";
