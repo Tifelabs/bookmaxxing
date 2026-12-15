@@ -976,6 +976,16 @@
       "url": "https://en.wikipedia.org/wiki/The_Machine_That_Changed_the_World",
       "why": "A five-part history of computing.",
       "added": "2026-12-04"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Constant-Time Dynamic Dictionaries Need Randomness",
+      "creator": "Sorrachai Yingchareonthawornchai, Goran Zuzic",
+      "year": 2026,
+      "url": "https://arxiv.org/pdf/2612.15100",
+      "why": "Can we derandomize hash tables? ",
+      "added": "2026-12-15"
     }
   ]
 }
