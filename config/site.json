@@ -32,9 +32,13 @@
       "version": "KJV"
     }
   ],
-  "verseIntervalSeconds": 8
+  "verseIntervalSeconds": 8,
+    "email": "tifelabs@gmail.com",
+    "badges": {
+    "new": true,
+    "canada": true,
+    "mail": true,
+    "rss": true
+  }
 }
-
-
-
 

@@ -53,7 +53,23 @@
   let index = 0;
   let opener = null;
 
+  function make(tag, className, text) {
+    const node = document.createElement(tag);
 
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+
+    return node;
+  }
+
+  function control(className, label, text) {
+    const button = make("button", className, text);
+
+    button.type = "button";
+    if (label) button.setAttribute("aria-label", label);
+
+    return button;
+  }
   function build() {
     dialog = document.createElement("dialog");
     dialog.className = "x-lightbox";
@@ -108,6 +124,8 @@
     original.rel = "noopener noreferrer";
     original.textContent = "View the original post on X";
 
+    bar.append(count, close);
+    stage.append(previous, image, next);
     inner.append(bar, stage, caption, original);
     dialog.append(inner);
     document.body.append(dialog);
@@ -137,7 +155,6 @@
       if (opener) opener.focus();
     });
   }
-
 
   function show(position) {
     if (!group.length) return;

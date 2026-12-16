@@ -162,6 +162,14 @@ function readSite() {
     );
   }
 
+  const email = String(site.email || "").trim();
+
+  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/u.test(email)) {
+    throw new Error('config/site.json: "email" is not a valid email address.');
+  }
+
+  const badgeFlags = isObject(site.badges) ? site.badges : {};
+
   const author = isObject(site.author) ? site.author : {};
 
   if (author.url && !isHttpUrl(author.url)) {
@@ -174,6 +182,14 @@ function readSite() {
     ...site,
     base: base.href,
     submit: github ? `${github}/issues/new` : "",
+    source: github,
+    email,
+    badges: {
+      new: badgeFlags.new !== false,
+      canada: badgeFlags.canada !== false,
+      mail: badgeFlags.mail !== false,
+      rss: badgeFlags.rss !== false
+    },
     support: site.support || site.kofi || "",
     verses,
     verseInterval: seconds * 1000,
@@ -189,6 +205,17 @@ function readSite() {
       url: author.url || ""
     }
   };
+}
+
+// Animated badges. People who prefer reduced motion get a still image.
+function renderBadge(name, alt, width, height) {
+  return `<picture class="badge"><source srcset="images/badges/${name}-static.png" media="(prefers-reduced-motion: reduce)"><img src="images/badges/${name}.gif" alt="${escape(alt)}" width="${width}" height="${height}"></picture>`;
+}
+
+function renderRssIcon(enabled) {
+  return enabled
+    ? '<img class="rss-icon" src="images/badges/rss.svg" alt="" width="16" height="16"> '
+    : "";
 }
 
 function renderVerse(site) {
@@ -287,7 +314,7 @@ function renderDonate(site) {
     </section>`;
 }
 
-function renderEntry(entry) {
+function renderEntry(entry, newBadge = "") {
   const metadata = [
     entry.creator,
     entry.year,
@@ -319,7 +346,7 @@ function renderEntry(entry) {
       class="resource"
       data-format="${escape(entry.format)}"
     >
-      <a class="resource-title" href="${escape(entry.url)}">${escape(entry.title)}</a>
+      <a class="resource-title" href="${escape(entry.url)}">${escape(entry.title)}${newBadge ? ` ${newBadge}` : ""}</a>
       <p class="resource-meta">${metadata.map(escape).join(" · ")}</p>
       <p class="resource-why">${escape(entry.why)}</p>
       ${tags}
@@ -402,17 +429,17 @@ function renderContents(catalog) {
   }).join("\n");
 }
 
-function renderRecent(entries) {
-  if (!entries.length) return "";
+function renderRecent(recent, rssIcon = "", newBadge = "") {
+  if (!recent.length) return "";
 
   return `
     <section id="recent" class="recent-section" aria-labelledby="recent-title">
       <div class="section-heading">
         <h2 id="recent-title">Recently added</h2>
-        <a href="feed.xml">RSS feed</a>
+        <a href="feed.xml">${rssIcon}RSS feed</a>
       </div>
       <ul class="recent-list">
-        ${entries.slice(0, 8).map(entry => `
+        ${recent.slice(0, 8).map(entry => `
           <li>
             <a href="${pageUrl(entry.subject)}#${escape(entry.anchor)}">${escape(entry.title)}</a>
             <span class="muted">${escape(entry.subjectTitle)}</span>
@@ -421,7 +448,7 @@ function renderRecent(entries) {
     </section>`;
 }
 
-function renderSubjectBody(subject, entries, catalog, index) {
+function renderSubjectBody(subject, entries, catalog, index, newBadge = "") {
   const sections = Object.entries(SECTION_LABELS)
     .map(([key, label]) => {
       const matching = entries.filter(entry => entry.section === key);
@@ -432,7 +459,19 @@ function renderSubjectBody(subject, entries, catalog, index) {
         <section class="resource-group" aria-labelledby="group-${key}">
           <h2 id="group-${key}">${escape(label)}</h2>
           <ul class="resource-list">
-            ${matching.map(renderEntry).join("\n")}
+            ${matching.map(entry => {
+              const today = new Date().toISOString().slice(0, 10);
+              const cutoff = new Date();
+              cutoff.setUTCDate(cutoff.getUTCDate() - 14);
+
+              const cutoffDate = cutoff.toISOString().slice(0, 10);
+
+              const isNew = entry.added &&
+                entry.added >= cutoffDate &&
+                entry.added <= today;
+
+              return renderEntry(entry, isNew ? newBadge : "");
+            }).join("\n")}
           </ul>
         </section>`;
     })
@@ -684,8 +723,7 @@ function renderXItem(entry) {
 
   return `
     <li class="x-item" id="${escape(entry.anchor)}">
-      <a href="${escape(entry.url)}"
-        target="_blank"
+      <a href="${escape(entry.url)}" target="_blank"
         rel="noopener noreferrer">${escape(entry.title)}</a>
 
       <span class="meta">by ${author}</span>${
@@ -733,7 +771,7 @@ function renderXCard(entry, hidden = false) {
     </figure>`;
 }
 
-function renderXTeaser(collection) {
+function renderXTeaser(collection, newBadge = "") {
   if (!collection || !collection.entries.length) return "";
 
   const articles = collection.entries.filter(entry => entry.kind === "article");
@@ -755,7 +793,7 @@ function renderXTeaser(collection) {
 
   return `
     <section id="best-of-x" class="x-section" aria-labelledby="x-title">
-      <h2 id="x-title">${escape(collection.title)}</h2>
+      <h2 id="x-title">${escape(collection.title)}${newBadge ? ` ${newBadge}` : ""}</h2>
       <p>Banger articles and screenshots from X, collected in one place.</p>${list}${grid}
       <p class="x-more">
         <a href="x.html">See all ${collection.entries.length} ${articles.length && shots.length ? "posts" : shots.length ? "screenshots" : "articles"} on the ${escape(collection.title)} page</a>
@@ -794,6 +832,7 @@ function renderXPage(collection) {
 function build() {
   const catalog = loadCatalog();
   const site = readSite();
+  const xCollection = loadXCollection();
 
   if (process.argv.includes("--validate")) {
     console.log(
@@ -803,9 +842,12 @@ function build() {
     return;
   }
 
-  const xCollection = loadXCollection();
   const hasX = Boolean(xCollection && xCollection.entries.length);
   const xLink = hasX ? '<a href="x.html">Best of X</a>' : "";
+  const newBadge = site.badges.new ? renderBadge("new", "New", 30, 15) : "";
+  const xNavItem = hasX
+    ? `<span class="nav-item">${xLink}${newBadge}</span>`
+    : "";
 
   const recent = recentEntries(catalog.entries);
   const availableFormats = new Set(
@@ -821,6 +863,21 @@ function build() {
     ? `<a href="${escape(site.submit)}">Submit a resource</a>`
     : "";
   const donateSection = renderDonate(site);
+
+  const rssIcon = renderRssIcon(site.badges.rss);
+  const flag = site.badges.canada
+    ? ` ${renderBadge("canada", "Canadian flag", 32, 25)}`
+    : "";
+
+  // Without an email address, the Contact link opens the GitHub issue form.
+  const contactHref = site.email ? `mailto:${site.email}` : site.submit;
+  const contactLink = contactHref
+    ? `<a class="contact-link" href="${escape(contactHref)}">${site.badges.mail ? renderBadge("mail", "", 45, 52) : ""}<span>Contact</span></a>`
+    : "";
+
+  const sourceLink = site.source
+    ? `<a href="${escape(site.source)}" rel="noopener noreferrer">Source code</a>`
+    : "";
 
   const supportHref = donateSection
     ? "index.html#support"
@@ -871,7 +928,7 @@ function build() {
       <a class="brand" href="index.html"><img src="images/logo.webp" alt="${escape(site.title)}" width="628" height="73" decoding="async"></a>
       <nav class="main-nav" aria-label="Main navigation">
         <a href="index.html#contents">Subjects</a>
-        ${xLink}
+        ${xNavItem}
         <a href="index.html#about">About</a>
         ${submit}
         ${supportButton}
@@ -883,12 +940,13 @@ function build() {
   <footer class="site-footer">
     <div class="container">
       <p><strong>${escape(site.title)}</strong>. For the endlessly curious.</p>
-      <p class="made-by">Made with <span role="img" aria-label="love">❤️</span> by ${site.author.url ? `<a href="${escape(site.author.url)}" rel="noopener">${escape(site.author.name)}</a>` : escape(site.author.name)}</p>
+      <p class="made-by">Made with <span role="img" aria-label="love">❤️</span> by ${site.author.url ? `<a href="${escape(site.author.url)}" rel="noopener">${escape(site.author.name)}</a>` : escape(site.author.name)}${flag}</p>
       <nav class="footer-links" aria-label="Footer navigation">
-        ${xLink}
         ${submit}
+        ${sourceLink}
+        ${contactLink}
         ${support}
-        <a href="feed.xml">RSS</a>
+        <a href="feed.xml">${rssIcon}RSS</a>
         <a href="#top">Back to top ↑</a>
       </nav>
       <p class="meta">© ${new Date().getUTCFullYear()} ${escape(site.title)}. Linked works belong to their respective creators.</p>
@@ -936,7 +994,7 @@ function build() {
     RESOURCE_COUNT: catalog.entries.length.toLocaleString("en-US"),
     SUBJECT_COUNT: String(catalog.subjects.length),
     CONTENTS: renderContents(catalog),
-    RECENT: renderRecent(recent),
+    RECENT: renderRecent(recent, rssIcon, newBadge),
     DONATE: donateSection,
     VERSE: verseHtml,
     X_SECTION: xTeaser,
@@ -956,7 +1014,7 @@ function build() {
       entry => entry.subject === subject.id
     );
     const group = catalog.groups.find(item => item.id === subject.group);
-    const body = renderSubjectBody(subject, entries, catalog, index);
+    const body = renderSubjectBody(subject, entries, catalog, index, newBadge);
 
     const description =
       `${entries.length} curated resources on ${subject.title}: ` +
