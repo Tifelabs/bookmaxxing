@@ -907,7 +907,8 @@ function build() {
   <link rel="canonical" href="${escape(new URL(file, site.base).href)}">
   <link rel="stylesheet" href="style.css">
   <link rel="alternate" type="application/rss+xml" title="${escape(site.title)}: recently added" href="${escape(new URL("feed.xml", site.base).href)}">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%238a3b24'/%3E%3Ctext x='32' y='47' font-size='42' font-family='Georgia,serif' text-anchor='middle' fill='%23fbf8f1'%3EB%3C/text%3E%3C/svg%3E">
+ <link rel="icon" type="image/webp" href="images/B.webp">
+ <link rel="apple-touch-icon" href="images/B.webp">
   <meta property="og:type" content="website">
   <meta property="og:title" content="${escape(title)}">
   <meta property="og:description" content="${escape(description)}">
