@@ -472,6 +472,8 @@ module.exports = {
   isObject,
   isText,
   isHttpUrl,
+  isDate,
+  isLocalImage,
   readJson,
   validateEntry,
   loadCatalog

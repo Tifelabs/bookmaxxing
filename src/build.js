@@ -71,6 +71,7 @@ function readSite() {
 
   const donate = isObject(site.donate) ? site.donate : {};
   const evmAddress = /^0x[0-9a-fA-F]{40}$/u;
+
   const EVM_NETWORKS = new Set([
     "ethereum",
     "base",
@@ -79,7 +80,6 @@ function readSite() {
     "polygon"
   ]);
 
-  // A Solana address is 32 bytes written in base58.
   const BASE58 =
     "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz";
 
@@ -133,7 +133,6 @@ function readSite() {
     }
   }
 
-  // "verses" is a list. A single "verse" object still works.
   const rawVerses = Array.isArray(site.verses)
     ? site.verses
     : isObject(site.verse)
@@ -169,7 +168,6 @@ function readSite() {
   }
 
   const badgeFlags = isObject(site.badges) ? site.badges : {};
-
   const author = isObject(site.author) ? site.author : {};
 
   if (author.url && !isHttpUrl(author.url)) {
@@ -194,8 +192,6 @@ function readSite() {
     verses,
     verseInterval: seconds * 1000,
     eth,
-    // Ethereum-style networks can share the ETH address. Solana never
-    // does, so a Solana USDC address must always be set explicitly.
     usdc: donate.usdcAddress || (isSolana ? "" : eth),
     usdcNetwork: isSolana
       ? "Solana"
@@ -312,6 +308,43 @@ function renderDonate(site) {
 
       <p id="copy-status" class="visually-hidden" role="status" aria-live="polite"></p>
     </section>`;
+}
+
+function isValidDate(date) {
+  if (
+    typeof date !== "string" ||
+    !/^\d{4}-\d{2}-\d{2}$/u.test(date)
+  ) {
+    return false;
+  }
+
+  const parsed = new Date(`${date}T00:00:00Z`);
+
+  return (
+    Number.isFinite(parsed.getTime()) &&
+    parsed.toISOString().slice(0, 10) === date
+  );
+}
+
+function isWithinDays(date, days) {
+  if (!isValidDate(date) || !Number.isInteger(days) || days < 1) {
+    return false;
+  }
+
+  const today = new Date().toISOString().slice(0, 10);
+  const cutoff = new Date(`${today}T00:00:00Z`);
+
+  cutoff.setUTCDate(cutoff.getUTCDate() - days);
+
+  return (
+    date >= cutoff.toISOString().slice(0, 10) &&
+    date <= today
+  );
+}
+
+// NEW badge remains visible for seven days after publication.
+function isNewEntry(entry) {
+  return Boolean(entry.added && isWithinDays(entry.added, 7));
 }
 
 function renderEntry(entry, newBadge = "") {
@@ -441,7 +474,7 @@ function renderRecent(recent, rssIcon = "", newBadge = "") {
       <ul class="recent-list">
         ${recent.slice(0, 8).map(entry => `
           <li>
-            <a href="${pageUrl(entry.subject)}#${escape(entry.anchor)}">${escape(entry.title)}</a>
+            <a href="${pageUrl(entry.subject)}#${escape(entry.anchor)}">${escape(entry.title)}${isNewEntry(entry) && newBadge ? ` ${newBadge}` : ""}</a>
             <span class="muted">${escape(entry.subjectTitle)}</span>
           </li>`).join("\n")}
       </ul>
@@ -459,19 +492,9 @@ function renderSubjectBody(subject, entries, catalog, index, newBadge = "") {
         <section class="resource-group" aria-labelledby="group-${key}">
           <h2 id="group-${key}">${escape(label)}</h2>
           <ul class="resource-list">
-            ${matching.map(entry => {
-              const today = new Date().toISOString().slice(0, 10);
-              const cutoff = new Date();
-              cutoff.setUTCDate(cutoff.getUTCDate() - 14);
-
-              const cutoffDate = cutoff.toISOString().slice(0, 10);
-
-              const isNew = entry.added &&
-                entry.added >= cutoffDate &&
-                entry.added <= today;
-
-              return renderEntry(entry, isNew ? newBadge : "");
-            }).join("\n")}
+            ${matching.map(entry =>
+              renderEntry(entry, isNewEntry(entry) ? newBadge : "")
+            ).join("\n")}
           </ul>
         </section>`;
     })
@@ -511,8 +534,6 @@ const X_FILE_CANDIDATES = [
   path.join(ROOT, "data", "_x-bangers.json")
 ];
 
-
-
 function loadXCollection() {
   const file = X_FILE_CANDIDATES.find(candidate => fs.existsSync(candidate));
 
@@ -533,6 +554,14 @@ function loadXCollection() {
     raw = JSON.parse(fs.readFileSync(file, "utf8"));
   } catch (error) {
     throw new Error(`${label} is not valid JSON: ${error.message}`);
+  }
+
+  if (!isObject(raw)) {
+    throw new Error(`${label}: collection must contain a JSON object.`);
+  }
+
+  if (raw.entries !== undefined && !Array.isArray(raw.entries)) {
+    throw new Error(`${label}: "entries" must be an array.`);
   }
 
   const hosts = new Set([
@@ -569,16 +598,12 @@ function loadXCollection() {
     let url = "";
     let handle = "";
 
-    try {
+       try {
+      if (!isHttpUrl(link)) {
+        throw new Error("invalid HTTP(S) URL");
+      }
+
       const parsed = new URL(link);
-
-      if (!["https:", "http:"].includes(parsed.protocol)) {
-        throw new Error("invalid protocol");
-      }
-
-      if (parsed.username || parsed.password) {
-        throw new Error("credentials are not allowed");
-      }
 
       if (hosts.has(parsed.hostname.toLowerCase())) {
         const match = parsed.pathname.match(
@@ -590,7 +615,6 @@ function loadXCollection() {
         handle = match[1];
         url = `https://x.com/${match[1]}/status/${match[2]}`;
       } else {
-        // Accept external articles and personal websites.
         url = parsed.href;
       }
     } catch {
@@ -644,8 +668,15 @@ function loadXCollection() {
         errors.push(
           `${at}: screenshots need an "image" like images/x/name.png`
         );
-      } else if (local && !fs.existsSync(path.join(ROOT, image))) {
-        errors.push(`${at}: image file not found: ${image}`);
+        } else if (local) {
+        const imageFile = path.join(ROOT, image);
+
+        if (
+          !fs.existsSync(imageFile) ||
+          !fs.statSync(imageFile).isFile()
+        ) {
+          errors.push(`${at}: screenshot file not found: ${image}`);
+        }
       }
     }
 
@@ -702,7 +733,6 @@ function loadXCollection() {
   };
 }
 
-
 function renderXAuthor(entry) {
   const profile = entry.profile ||
     (entry.handle ? `https://x.com/${entry.handle}` : "");
@@ -716,7 +746,6 @@ function renderXAuthor(entry) {
     target="_blank"
     rel="noopener noreferrer">${author}</a>`;
 }
-
 
 function renderXItem(entry) {
   const author = renderXAuthor(entry);
@@ -733,7 +762,6 @@ function renderXItem(entry) {
       }
     </li>`;
 }
-
 
 function renderXCard(entry, hidden = false) {
   const caption = [
@@ -783,7 +811,6 @@ function renderXTeaser(collection, newBadge = "") {
       </ul>`
     : "";
 
-  // Three screenshots show at a time. x.js picks a different set on each visit.
   const grid = shots.length
     ? `
       <h3 class="x-subhead">Screenshots</h3>
@@ -845,32 +872,37 @@ function build() {
   const hasX = Boolean(xCollection && xCollection.entries.length);
   const xLink = hasX ? '<a href="x.html">Best of X</a>' : "";
   const newBadge = site.badges.new ? renderBadge("new", "New", 30, 15) : "";
+
   const xNavItem = hasX
     ? `<span class="nav-item">${xLink}${newBadge}</span>`
     : "";
 
   const recent = recentEntries(catalog.entries);
+
   const availableFormats = new Set(
     catalog.entries.map(entry => entry.format)
   );
+
   const hasOg = fs.existsSync(path.join(ROOT, "images", "og.png"));
 
   const read = name => fs.readFileSync(path.join(__dirname, name), "utf8");
+
   const homeTemplate = read("template.html");
   const subjectTemplate = read("subject.html");
 
   const submit = site.submit
     ? `<a href="${escape(site.submit)}">Submit a resource</a>`
     : "";
-  const donateSection = renderDonate(site);
 
+  const donateSection = renderDonate(site);
   const rssIcon = renderRssIcon(site.badges.rss);
+
   const flag = site.badges.canada
     ? ` ${renderBadge("canada", "Canadian flag", 32, 25)}`
     : "";
 
-  // Without an email address, the Contact link opens the GitHub issue form.
   const contactHref = site.email ? `mailto:${site.email}` : site.submit;
+
   const contactLink = contactHref
     ? `<a class="contact-link" href="${escape(contactHref)}">${site.badges.mail ? renderBadge("mail", "", 45, 52) : ""}<span>Contact</span></a>`
     : "";
@@ -907,8 +939,8 @@ function build() {
   <link rel="canonical" href="${escape(new URL(file, site.base).href)}">
   <link rel="stylesheet" href="style.css">
   <link rel="alternate" type="application/rss+xml" title="${escape(site.title)}: recently added" href="${escape(new URL("feed.xml", site.base).href)}">
- <link rel="icon" type="image/webp" href="images/B.webp">
- <link rel="apple-touch-icon" href="images/B.webp">
+  <link rel="icon" type="image/webp" href="images/B.webp">
+  <link rel="apple-touch-icon" href="images/B.webp">
   <meta property="og:type" content="website">
   <meta property="og:title" content="${escape(title)}">
   <meta property="og:description" content="${escape(description)}">
@@ -966,7 +998,6 @@ function build() {
   const verseHtml = renderVerse(site);
   const xTeaser = renderXTeaser(xCollection);
 
-  // A missing placeholder would otherwise fail silently.
   for (const [key, html, what] of [
     ["VERSE", verseHtml, "the verses"],
     ["DONATE", donateSection, "the support section"],
@@ -1014,8 +1045,16 @@ function build() {
     const entries = catalog.entries.filter(
       entry => entry.subject === subject.id
     );
+
     const group = catalog.groups.find(item => item.id === subject.group);
-    const body = renderSubjectBody(subject, entries, catalog, index, newBadge);
+
+    const body = renderSubjectBody(
+      subject,
+      entries,
+      catalog,
+      index,
+      newBadge
+    );
 
     const description =
       `${entries.length} curated resources on ${subject.title}: ` +
@@ -1024,7 +1063,12 @@ function build() {
     fs.writeFileSync(
       path.join(OUTPUT, pageUrl(subject.id)),
       fill(subjectTemplate, {
-        HEAD: head(`${subject.title} — ${site.title}`, description, pageUrl(subject.id), false),
+        HEAD: head(
+          `${subject.title} — ${site.title}`,
+          description,
+          pageUrl(subject.id),
+          false
+        ),
         BANNER: banner,
         FOOTER: footer,
         SUBJECT_ID: escape(subject.id),
