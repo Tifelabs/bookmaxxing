@@ -13,5 +13,8 @@
     "check-links": "node scripts/check-links.js",
     "merge": "node scripts/merge-entries.js",
     "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
   }
 }

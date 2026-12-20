@@ -1,4 +1,5 @@
 "use strict";
+require("dotenv").config();
 
 const fs = require("node:fs");
 const path = require("node:path");
@@ -926,9 +927,14 @@ function build() {
   const HOME_SCRIPTS = ["search.js", "support.js", "verse.js", "x.js"];
 
   const scriptTags = list =>
-    (list === true ? HOME_SCRIPTS : list || [])
-      .map(file => `<script src="${file}" defer></script>`)
-      .join("\n  ");
+  [
+    ...(list === true ? HOME_SCRIPTS : list || []),
+    "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2",
+    "presence-config.js",
+    "presence.js"
+  ]
+    .map(file => `<script src="${escape(file)}" defer></script>`)
+    .join("\n  ");
 
   const head = (title, description, file, script) => `
   <meta charset="utf-8">
@@ -974,6 +980,7 @@ function build() {
     <div class="container">
       <p><strong>${escape(site.title)}</strong>. For the endlessly curious.</p>
       <p class="made-by">Made with <span role="img" aria-label="love">❤️</span> by ${site.author.url ? `<a href="${escape(site.author.url)}" rel="noopener">${escape(site.author.name)}</a>` : escape(site.author.name)}${flag}</p>
+
       <nav class="footer-links" aria-label="Footer navigation">
         ${submit}
         ${sourceLink}
@@ -1013,6 +1020,25 @@ function build() {
 
   fs.rmSync(OUTPUT, { recursive: true, force: true });
   fs.mkdirSync(OUTPUT, { recursive: true });
+
+    // Generate public Supabase configuration.
+  const supabaseConfig = {
+    url: process.env.SUPABASE_URL || "",
+    key: process.env.SUPABASE_PUBLISHABLE_KEY || ""
+  };
+
+  if (supabaseConfig.url && supabaseConfig.key) {
+    const url = new URL(supabaseConfig.url);
+
+    if (url.protocol !== "https:") {
+      throw new Error("SUPABASE_URL must use HTTPS.");
+    }
+  }
+
+  fs.writeFileSync(
+    path.join(OUTPUT, "presence-config.js"),
+    `window.BOOKMAXXING_SUPABASE = ${JSON.stringify(supabaseConfig)};\n`
+  );
 
   // Home page
   const homeTitle = `${site.title} — ${site.tagline}`;
@@ -1127,7 +1153,14 @@ function build() {
 
   fs.writeFileSync(path.join(OUTPUT, "feed.xml"), renderFeed(site, recent));
 
-  for (const file of ["style.css", "search.js", "support.js", "verse.js", "x.js"]) {
+  for (const file of [
+  "style.css",
+  "search.js",
+  "support.js",
+  "verse.js",
+  "x.js",
+  "presence.js"
+  ]) {
     fs.copyFileSync(path.join(__dirname, file), path.join(OUTPUT, file));
   }
 
