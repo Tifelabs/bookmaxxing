@@ -48,6 +48,14 @@ jobs:
       - name: Run tests
         run: npm test
 
+      - name: Check Supabase configuration
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
+        run: |
+          [ -n "$SUPABASE_URL" ] && echo "SUPABASE_URL: PRESENT" || echo "SUPABASE_URL: MISSING"
+          [ -n "$SUPABASE_PUBLISHABLE_KEY" ] && echo "SUPABASE_PUBLISHABLE_KEY: PRESENT" || echo "SUPABASE_PUBLISHABLE_KEY: MISSING"
+
       - name: Build production website
         run: npm run build
         env:
