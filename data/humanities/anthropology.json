@@ -34,6 +34,984 @@
       "url": "https://en.wikipedia.org/wiki/Clifford_Geertz",
       "why": "Reading a culture the way you would read a text.",
       "added": "2026-11-08"
+    },
+
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Gift",
+      "creator": "Marcel Mauss",
+      "year": 1925,
+      "url": "https://en.wikipedia.org/wiki/The_Gift_(book)",
+      "why": "Why giving creates obligations in every society.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Argonauts of the Western Pacific",
+      "creator": "Bronisław Malinowski",
+      "year": 1922,
+      "url": "https://en.wikipedia.org/wiki/Argonauts_of_the_Western_Pacific",
+      "why": "The book that defined modern fieldwork.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Interpretation of Cultures",
+      "creator": "Clifford Geertz",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/The_Interpretation_of_Cultures",
+      "why": "Essays on reading a culture as a text.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Debt: The First 5,000 Years",
+      "creator": "David Graeber",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Debt:_The_First_5,000_Years",
+      "why": "A challenge to the story economists tell about money.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Dawn of Everything",
+      "creator": "Graeber and Wengrow",
+      "year": 2021,
+      "url": "https://en.wikipedia.org/wiki/The_Dawn_of_Everything",
+      "why": "A new look at the origins of inequality and society.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Patterns of Culture",
+      "creator": "Ruth Benedict",
+      "year": 1934,
+      "url": "https://en.wikipedia.org/wiki/Patterns_of_Culture",
+      "why": "Cultures as distinct, coherent wholes.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Chrysanthemum and the Sword",
+      "creator": "Ruth Benedict",
+      "year": 1946,
+      "url": "https://en.wikipedia.org/wiki/The_Chrysanthemum_and_the_Sword",
+      "why": "A wartime study of Japanese culture.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Coming of Age in Samoa",
+      "creator": "Margaret Mead",
+      "year": 1928,
+      "url": "https://en.wikipedia.org/wiki/Coming_of_Age_in_Samoa",
+      "why": "A founding, and disputed, work of cultural anthropology.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Tristes Tropiques",
+      "creator": "Claude Lévi-Strauss",
+      "year": 1955,
+      "url": "https://en.wikipedia.org/wiki/Tristes_Tropiques",
+      "why": "Travel, fieldwork, and reflection.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Structural Anthropology",
+      "creator": "Claude Lévi-Strauss",
+      "year": 1958,
+      "url": "https://en.wikipedia.org/wiki/Structural_Anthropology",
+      "why": "Applying structuralism to myth and kinship.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Savage Mind",
+      "creator": "Claude Lévi-Strauss",
+      "year": 1962,
+      "url": "https://en.wikipedia.org/wiki/The_Savage_Mind",
+      "why": "How classification shapes thought.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Purity and Danger",
+      "creator": "Mary Douglas",
+      "year": 1966,
+      "url": "https://en.wikipedia.org/wiki/Purity_and_Danger",
+      "why": "Why cultures fear pollution and dirt.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Nuer",
+      "creator": "E. E. Evans-Pritchard",
+      "year": 1940,
+      "url": "https://en.wikipedia.org/wiki/The_Nuer",
+      "why": "A classic study of a pastoral people in Sudan.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Witchcraft, Oracles and Magic Among the Azande",
+      "creator": "E. E. Evans-Pritchard",
+      "year": 1937,
+      "url": "https://en.wikipedia.org/wiki/Witchcraft,_Oracles_and_Magic_Among_the_Azande",
+      "why": "How a belief system hangs together.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Golden Bough",
+      "creator": "James Frazer",
+      "year": 1890,
+      "url": "https://en.wikipedia.org/wiki/The_Golden_Bough",
+      "why": "A sprawling study of magic and religion.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Primitive Culture",
+      "creator": "Edward Burnett Tylor",
+      "year": 1871,
+      "url": "https://en.wikipedia.org/wiki/Primitive_Culture",
+      "why": "The first anthropological definition of culture.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Ancient Society",
+      "creator": "Lewis Henry Morgan",
+      "year": 1877,
+      "url": "https://en.wikipedia.org/wiki/Ancient_Society",
+      "why": "An early evolutionary theory of social development.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Rites of Passage",
+      "creator": "Arnold van Gennep",
+      "year": 1909,
+      "url": "https://en.wikipedia.org/wiki/The_Rites_of_Passage",
+      "why": "Separation, transition, and incorporation.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Ritual Process",
+      "creator": "Victor Turner",
+      "year": 1969,
+      "url": "https://en.wikipedia.org/wiki/The_Ritual_Process",
+      "why": "Liminality and communitas.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Stone Age Economics",
+      "creator": "Marshall Sahlins",
+      "year": 1972,
+      "url": "https://en.wikipedia.org/wiki/Stone_Age_Economics",
+      "why": "The case that hunter-gatherers were the original affluent society.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Forest People",
+      "creator": "Colin Turnbull",
+      "year": 1961,
+      "url": "https://en.wikipedia.org/wiki/The_Forest_People",
+      "why": "A portrait of the Mbuti of the Congo.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Writing Culture",
+      "creator": "Clifford and Marcus",
+      "year": 1986,
+      "url": "https://en.wikipedia.org/wiki/Writing_Culture",
+      "why": "A turning point in how ethnography is written.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Decolonizing Methodologies",
+      "creator": "Linda Tuhiwai Smith",
+      "year": 1999,
+      "url": "https://en.wikipedia.org/wiki/Decolonizing_Methodologies",
+      "why": "Research seen from the perspective of Indigenous peoples.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Spirit Catches You and You Fall Down",
+      "creator": "Anne Fadiman",
+      "year": 1997,
+      "url": "https://en.wikipedia.org/wiki/The_Spirit_Catches_You_and_You_Fall_Down",
+      "why": "A Hmong family and American medicine.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Braiding Sweetgrass",
+      "creator": "Robin Wall Kimmerer",
+      "year": 2013,
+      "url": "https://en.wikipedia.org/wiki/Braiding_Sweetgrass",
+      "why": "Indigenous knowledge and the science of plants.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "In the Shadow of Man",
+      "creator": "Jane Goodall",
+      "year": 1971,
+      "url": "https://en.wikipedia.org/wiki/In_the_Shadow_of_Man",
+      "why": "Years among the chimpanzees of Gombe.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Gorillas in the Mist",
+      "creator": "Dian Fossey",
+      "year": 1983,
+      "url": "https://en.wikipedia.org/wiki/Gorillas_in_the_Mist",
+      "why": "Fieldwork with mountain gorillas in Rwanda.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Third Chimpanzee",
+      "creator": "Jared Diamond",
+      "year": 1991,
+      "url": "https://en.wikipedia.org/wiki/The_Third_Chimpanzee",
+      "why": "Human evolution and what makes us unique.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Naked Ape",
+      "creator": "Desmond Morris",
+      "year": 1967,
+      "url": "https://en.wikipedia.org/wiki/The_Naked_Ape",
+      "why": "Humans seen as another animal.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Songlines",
+      "creator": "Bruce Chatwin",
+      "year": 1987,
+      "url": "https://en.wikipedia.org/wiki/The_Songlines",
+      "why": "The Aboriginal songlines of Australia.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Perspectives: An Open Introduction to Cultural Anthropology",
+      "creator": "Society for Anthropological Sciences",
+      "url": "https://perspectives.pressbooks.com/",
+      "why": "A free introductory textbook.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Explorations: An Open Invitation to Biological Anthropology",
+      "creator": "American Anthropological Association",
+      "url": "https://explorations.americananthro.org/",
+      "why": "A free textbook on human evolution and variation.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "eHRAF World Cultures",
+      "creator": "Yale University",
+      "url": "https://ehrafworldcultures.yale.edu/",
+      "why": "Ethnographic texts on hundreds of cultures.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "SAPIENS",
+      "creator": "Wenner-Gren Foundation",
+      "url": "https://www.sapiens.org/",
+      "why": "Anthropology for general readers.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "American Anthropological Association",
+      "creator": "AAA",
+      "url": "https://www.americananthro.org/",
+      "why": "The main U.S. professional society.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Royal Anthropological Institute",
+      "creator": "RAI",
+      "url": "https://www.therai.org.uk/",
+      "why": "News and resources, including archives.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Savage Minds",
+      "creator": "Anthropologists",
+      "url": "https://savageminds.org/",
+      "why": "Anthropologists on their field and the world.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Allegra Lab",
+      "creator": "Allegra",
+      "url": "https://allegralaboratory.net/",
+      "why": "Anthropology, law, and politics.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Cultural Survival",
+      "creator": "Cultural Survival",
+      "url": "https://www.culturalsurvival.org/",
+      "why": "Advocacy for the rights of Indigenous peoples.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Smithsonian: What Does It Mean to Be Human?",
+      "creator": "Smithsonian",
+      "url": "https://humanorigins.si.edu/",
+      "why": "A guide to human origins and the fossil record.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Pitt Rivers Museum",
+      "creator": "University of Oxford",
+      "url": "https://www.prm.ox.ac.uk/",
+      "why": "A museum of world cultures and its collections.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Penn Museum",
+      "creator": "University of Pennsylvania",
+      "url": "https://www.penn.museum/",
+      "why": "Archaeology and anthropology collections.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Peabody Museum",
+      "creator": "Harvard University",
+      "url": "https://peabody.harvard.edu/",
+      "why": "Collections in archaeology and ethnology.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "tool",
+      "title": "Native Land",
+      "creator": "Native Land Digital",
+      "url": "https://native-land.ca/",
+      "why": "A map of Indigenous territories, languages, and treaties.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Body Ritual among the Nacirema",
+      "creator": "Horace Miner",
+      "year": 1956,
+      "url": "https://en.wikipedia.org/wiki/Nacirema",
+      "why": "A satire that makes American habits look strange.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Outline of anthropology",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Outline_of_anthropology",
+      "why": "A map of the subfields.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Deep Play: Notes on the Balinese Cockfight",
+      "creator": "Clifford Geertz",
+      "year": 1972,
+      "url": "https://en.wikipedia.org/wiki/Clifford_Geertz",
+      "why": "Reading a culture the way you would read a text.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Thick description",
+      "creator": "Clifford Geertz",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/Thick_description",
+      "why": "Describing meaning, not only behavior.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Participant observation",
+      "creator": "Bronisław Malinowski",
+      "year": 1922,
+      "url": "https://en.wikipedia.org/wiki/Participant_observation",
+      "why": "Learning a culture by living in it.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Cultural relativism",
+      "creator": "Franz Boas",
+      "year": 1911,
+      "url": "https://en.wikipedia.org/wiki/Cultural_relativism",
+      "why": "Understanding beliefs within their own context.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Kula ring",
+      "year": 1922,
+      "url": "https://en.wikipedia.org/wiki/Kula_ring",
+      "why": "A ceremonial exchange system across Pacific islands.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The potlatch",
+      "year": 1800,
+      "url": "https://en.wikipedia.org/wiki/Potlatch",
+      "why": "A gift-giving feast of Pacific Northwest peoples.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Cargo cults",
+      "year": 1940,
+      "url": "https://en.wikipedia.org/wiki/Cargo_cult",
+      "why": "Movements built around hopes for goods from outside.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Totem and Taboo",
+      "creator": "Sigmund Freud",
+      "year": 1913,
+      "url": "https://en.wikipedia.org/wiki/Totem_and_Taboo",
+      "why": "Freud’s speculation on the origins of culture.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The gift economy",
+      "year": 1925,
+      "url": "https://en.wikipedia.org/wiki/Gift_economy",
+      "why": "Exchange without money or barter.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Rites of passage",
+      "year": 1909,
+      "url": "https://en.wikipedia.org/wiki/Rite_of_passage",
+      "why": "Ceremonies that mark changes in status.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Liminality",
+      "creator": "Victor Turner",
+      "year": 1967,
+      "url": "https://en.wikipedia.org/wiki/Liminality",
+      "why": "The in-between stage of a ritual.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Neolithic Revolution",
+      "creator": "V. Gordon Childe",
+      "year": 1936,
+      "url": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
+      "why": "The shift from foraging to farming.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Göbekli Tepe",
+      "creator": "Klaus Schmidt",
+      "year": 1994,
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
+      "why": "Monumental temples built before agriculture.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Çatalhöyük",
+      "creator": "James Mellaart",
+      "year": 1958,
+      "url": "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk",
+      "why": "A huge Neolithic town in Anatolia.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Lascaux",
+      "year": 1940,
+      "url": "https://en.wikipedia.org/wiki/Lascaux",
+      "why": "Paleolithic cave paintings in France.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Recent African origin of modern humans",
+      "year": 1987,
+      "url": "https://en.wikipedia.org/wiki/Recent_African_origin_of_modern_humans",
+      "why": "The out-of-Africa model.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Homo naledi",
+      "creator": "Lee Berger",
+      "year": 2015,
+      "url": "https://en.wikipedia.org/wiki/Homo_naledi",
+      "why": "A small-brained human relative found in South Africa.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Neanderthals",
+      "year": 1856,
+      "url": "https://en.wikipedia.org/wiki/Neanderthal",
+      "why": "Our closest extinct relatives.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Denisovans",
+      "year": 2010,
+      "url": "https://en.wikipedia.org/wiki/Denisovan",
+      "why": "A human group known mainly from DNA.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Olduvai Gorge",
+      "creator": "Louis and Mary Leakey",
+      "year": 1959,
+      "url": "https://en.wikipedia.org/wiki/Olduvai_Gorge",
+      "why": "A key site for early human fossils.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Nanook of the North",
+      "creator": "Robert Flaherty",
+      "year": 1922,
+      "url": "https://en.wikipedia.org/wiki/Nanook_of_the_North",
+      "why": "The first feature-length documentary.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Dead Birds",
+      "creator": "Robert Gardner",
+      "year": 1963,
+      "url": "https://en.wikipedia.org/wiki/Dead_Birds_(film)",
+      "why": "Life and warfare among the Dani of New Guinea.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The Hunters",
+      "creator": "John Marshall",
+      "year": 1957,
+      "url": "https://en.wikipedia.org/wiki/The_Hunters_(1957_film)",
+      "why": "A giraffe hunt among the Ju/ʼhoansi.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Les Maîtres fous",
+      "creator": "Jean Rouch",
+      "year": 1955,
+      "url": "https://en.wikipedia.org/wiki/Les_Ma%C3%AEtres_fous",
+      "why": "A ritual of possession in colonial Ghana.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The Ax Fight",
+      "creator": "Asch and Chagnon",
+      "year": 1975,
+      "url": "https://en.wikipedia.org/wiki/The_Ax_Fight",
+      "why": "A film that analyzes a conflict in four ways.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Human Planet",
+      "creator": "BBC",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Human_Planet",
+      "why": "How people live in every environment.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Walking with Cavemen",
+      "creator": "BBC",
+      "year": 2003,
+      "url": "https://en.wikipedia.org/wiki/Walking_with_Cavemen",
+      "why": "Our ancestors reconstructed on screen.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Lucy: The Beginnings of Humankind",
+      "creator": "Johanson and Edey",
+      "year": 1981,
+      "url": "https://en.wikipedia.org/wiki/Lucy:_The_Beginnings_of_Humankind",
+      "why": "The story of a famous fossil discovery.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Expression of the Emotions in Man and Animals",
+      "creator": "Charles Darwin",
+      "year": 1872,
+      "url": "https://en.wikipedia.org/wiki/The_Expression_of_the_Emotions_in_Man_and_Animals",
+      "why": "Darwin on the evolution of emotional expression.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Mules and Men",
+      "creator": "Zora Neale Hurston",
+      "year": 1935,
+      "url": "https://en.wikipedia.org/wiki/Mules_and_Men",
+      "why": "Folklore collected in the American South.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Tell My Horse",
+      "creator": "Zora Neale Hurston",
+      "year": 1938,
+      "url": "https://en.wikipedia.org/wiki/Tell_My_Horse",
+      "why": "Fieldwork in Jamaica and Haiti.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Mind of Primitive Man",
+      "creator": "Franz Boas",
+      "year": 1911,
+      "url": "https://en.wikipedia.org/wiki/The_Mind_of_Primitive_Man",
+      "why": "A founder of the field argues against racial hierarchy.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Culture and Imperialism",
+      "creator": "Edward Said",
+      "year": 1993,
+      "url": "https://en.wikipedia.org/wiki/Culture_and_Imperialism",
+      "why": "How empire shaped literature and culture.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Nisa",
+      "creator": "Marjorie Shostak",
+      "year": 1981,
+      "url": "https://en.wikipedia.org/wiki/Nisa:_The_Life_and_Words_of_a_!Kung_Woman",
+      "why": "A woman of the Kalahari tells her life.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Harmless People",
+      "creator": "Elizabeth Marshall Thomas",
+      "year": 1959,
+      "url": "https://en.wikipedia.org/wiki/The_Harmless_People",
+      "why": "A portrait of the San of the Kalahari.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Shamanism",
+      "creator": "Mircea Eliade",
+      "year": 1951,
+      "url": "https://en.wikipedia.org/wiki/Shamanism:_Archaic_Techniques_of_Ecstasy",
+      "why": "A comparative study of shamanic practice.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Hidden Dimension",
+      "creator": "Edward T. Hall",
+      "year": 1966,
+      "url": "https://en.wikipedia.org/wiki/The_Hidden_Dimension",
+      "why": "How people use space across cultures.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Silent Language",
+      "creator": "Edward T. Hall",
+      "year": 1959,
+      "url": "https://en.wikipedia.org/wiki/The_Silent_Language",
+      "why": "How culture shapes time and gesture.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Distinction",
+      "creator": "Pierre Bourdieu",
+      "year": 1979,
+      "url": "https://en.wikipedia.org/wiki/Distinction_(book)",
+      "why": "How taste reflects and reproduces class.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Outline of a Theory of Practice",
+      "creator": "Pierre Bourdieu",
+      "year": 1972,
+      "url": "https://en.wikipedia.org/wiki/Outline_of_a_Theory_of_Practice",
+      "why": "Habitus and the logic of everyday action.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Anthropology",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Anthropology",
+      "why": "An overview of the discipline and its branches.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Cultural anthropology",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cultural_anthropology",
+      "why": "The comparative study of human cultures.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Biological anthropology",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Biological_anthropology",
+      "why": "Human evolution and variation.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Linguistic anthropology",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Linguistic_anthropology",
+      "why": "Language in its social and cultural setting.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Archaeology",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Archaeology",
+      "why": "The study of the human past through material remains.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Ethnography",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ethnography",
+      "why": "The research method at the heart of the field.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Kinship",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kinship",
+      "why": "How societies organize family ties.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Emic and etic",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Emic_and_etic",
+      "why": "Insider and outsider views of a culture.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Ethnocentrism",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ethnocentrism",
+      "why": "Judging other cultures by your own.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Franz Boas",
+      "creator": "Franz Boas",
+      "year": 1911,
+      "url": "https://en.wikipedia.org/wiki/Franz_Boas",
+      "why": "The father of American anthropology.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Margaret Mead",
+      "creator": "Margaret Mead",
+      "year": 1928,
+      "url": "https://en.wikipedia.org/wiki/Margaret_Mead",
+      "why": "A pioneer of cultural anthropology.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Zora Neale Hurston",
+      "creator": "Zora Neale Hurston",
+      "year": 1935,
+      "url": "https://en.wikipedia.org/wiki/Zora_Neale_Hurston",
+      "why": "Novelist and anthropologist of Black folklore.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Claude Lévi-Strauss",
+      "creator": "Claude Lévi-Strauss",
+      "year": 1949,
+      "url": "https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss",
+      "why": "The founder of structural anthropology.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Mary Leakey",
+      "creator": "Mary Leakey",
+      "year": 1959,
+      "url": "https://en.wikipedia.org/wiki/Mary_Leakey",
+      "why": "A pioneering paleoanthropologist.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "First Contact",
+      "creator": "Connolly and Anderson",
+      "year": 1983,
+      "url": "https://en.wikipedia.org/wiki/First_Contact_(1983_film)",
+      "why": "Highland Papua New Guineans meet outsiders for the first time.",
+      "added": "2026-12-09"
     }
   ]
 }

@@ -43,6 +43,768 @@
       "url": "https://en.wikipedia.org/wiki/Linguistic_relativity",
       "why": "Does the language you speak shape how you think?",
       "added": "2026-11-07"
+    },
+
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Language Instinct",
+      "creator": "Steven Pinker",
+      "year": 1994,
+      "url": "https://en.wikipedia.org/wiki/The_Language_Instinct",
+      "why": "The case that language is built into the human brain.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Syntactic Structures",
+      "creator": "Noam Chomsky",
+      "year": 1957,
+      "url": "https://en.wikipedia.org/wiki/Syntactic_Structures",
+      "why": "The book that began modern linguistics.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Course in General Linguistics",
+      "creator": "Ferdinand de Saussure",
+      "year": 1916,
+      "url": "https://en.wikipedia.org/wiki/Course_in_General_Linguistics",
+      "why": "The founding text of structural linguistics.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Language",
+      "creator": "Edward Sapir",
+      "year": 1921,
+      "url": "https://en.wikipedia.org/wiki/Language:_An_Introduction_to_the_Study_of_Speech",
+      "why": "A graceful, wide-ranging introduction.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Aspects of the Theory of Syntax",
+      "creator": "Noam Chomsky",
+      "year": 1965,
+      "url": "https://en.wikipedia.org/wiki/Aspects_of_the_Theory_of_Syntax",
+      "why": "Chomsky’s most influential statement of syntactic theory.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Language and Mind",
+      "creator": "Noam Chomsky",
+      "year": 1968,
+      "url": "https://en.wikipedia.org/wiki/Language_and_Mind",
+      "why": "Lectures on language and the human mind.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Metaphors We Live By",
+      "creator": "Lakoff and Johnson",
+      "year": 1980,
+      "url": "https://en.wikipedia.org/wiki/Metaphors_We_Live_By",
+      "why": "Metaphor as a basic part of how we think.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Women, Fire, and Dangerous Things",
+      "creator": "George Lakoff",
+      "year": 1987,
+      "url": "https://en.wikipedia.org/wiki/Women,_Fire,_and_Dangerous_Things",
+      "why": "How categories shape thought.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Stuff of Thought",
+      "creator": "Steven Pinker",
+      "year": 2007,
+      "url": "https://en.wikipedia.org/wiki/The_Stuff_of_Thought",
+      "why": "Language as a window into human nature.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Words and Rules",
+      "creator": "Steven Pinker",
+      "year": 1999,
+      "url": "https://en.wikipedia.org/wiki/Words_and_Rules",
+      "why": "The ingredients of language.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Unfolding of Language",
+      "creator": "Guy Deutscher",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/The_Unfolding_of_Language",
+      "why": "How language evolves, told with wit.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Through the Language Glass",
+      "creator": "Guy Deutscher",
+      "year": 2010,
+      "url": "https://en.wikipedia.org/wiki/Through_the_Language_Glass",
+      "why": "Does language shape the way we see the world?",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Empires of the Word",
+      "creator": "Nicholas Ostler",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/Empires_of_the_Word",
+      "why": "A history of the world’s great languages.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Mother Tongue",
+      "creator": "Bill Bryson",
+      "year": 1990,
+      "url": "https://en.wikipedia.org/wiki/The_Mother_Tongue",
+      "why": "A lively history of English.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Spoken Here",
+      "creator": "Mark Abley",
+      "year": 2003,
+      "url": "https://en.wikipedia.org/wiki/Spoken_Here",
+      "why": "Travels among threatened languages.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "In the Land of Invented Languages",
+      "creator": "Arika Okrent",
+      "year": 2009,
+      "url": "https://en.wikipedia.org/wiki/In_the_Land_of_Invented_Languages",
+      "why": "Esperanto, Klingon, and the dream of a perfect language.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Word by Word",
+      "creator": "Kory Stamper",
+      "year": 2017,
+      "url": "https://en.wikipedia.org/wiki/Word_by_Word",
+      "why": "A lexicographer on making dictionaries.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Professor and the Madman",
+      "creator": "Simon Winchester",
+      "year": 1998,
+      "url": "https://en.wikipedia.org/wiki/The_Professor_and_the_Madman",
+      "why": "The making of the Oxford English Dictionary.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Because Internet",
+      "creator": "Gretchen McCulloch",
+      "year": 2019,
+      "url": "https://en.wikipedia.org/wiki/Because_Internet",
+      "why": "Understanding how the internet changes language.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "An Introduction to Language",
+      "creator": "Fromkin, Rodman, Hyams",
+      "year": 1974,
+      "url": "https://en.wikipedia.org/wiki/An_Introduction_to_Language",
+      "why": "A standard introductory textbook.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Essentials of Linguistics",
+      "creator": "Anderson and Dyck",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics/",
+      "why": "A free, open introductory textbook.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Language Log",
+      "creator": "Mark Liberman and others",
+      "url": "https://languagelog.ldc.upenn.edu/nll/",
+      "why": "Linguists on language in the news and in daily life.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "World Atlas of Language Structures",
+      "creator": "Dryer and Haspelmath",
+      "url": "https://wals.info/",
+      "why": "Maps of how the world’s languages differ.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Ethnologue",
+      "creator": "SIL International",
+      "url": "https://www.ethnologue.com/",
+      "why": "A catalog of the world’s languages.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Glottolog",
+      "creator": "Max Planck Institute",
+      "url": "https://glottolog.org/",
+      "why": "A reference for languages and language families.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Endangered Languages Project",
+      "creator": "Google and First Peoples’ Cultural Council",
+      "url": "https://www.endangeredlanguages.com/",
+      "why": "Resources on languages at risk of disappearing.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "UNESCO Atlas of the World’s Languages in Danger",
+      "creator": "UNESCO",
+      "url": "https://www.unesco.org/languagesatlas/",
+      "why": "A map of endangered languages.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The LINGUIST List",
+      "creator": "Indiana University",
+      "url": "https://linguistlist.org/",
+      "why": "News and resources for the field.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Linguistic Society of America",
+      "creator": "LSA",
+      "url": "https://www.linguisticsociety.org/",
+      "why": "The main U.S. professional society.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "The International Phonetic Alphabet Chart",
+      "creator": "International Phonetic Association",
+      "url": "https://www.internationalphoneticassociation.org/content/full-ipa-chart",
+      "why": "The chart of speech sounds in the world’s languages.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "tool",
+      "title": "Seeing Speech",
+      "creator": "University of Glasgow",
+      "url": "https://www.seeingspeech.ac.uk/",
+      "why": "Videos and MRI of how speech sounds are made.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Omniglot",
+      "creator": "Simon Ager",
+      "url": "https://omniglot.com/",
+      "why": "A guide to the world’s writing systems and languages.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Language Hat",
+      "creator": "Languagehat",
+      "url": "https://languagehat.com/",
+      "why": "A blog on languages, literature, and etymology.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Separated by a Common Language",
+      "creator": "Lynneguist",
+      "url": "https://separatedbyacommonlanguage.blogspot.com/",
+      "why": "British and American English compared.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Wordnik",
+      "creator": "Wordnik",
+      "url": "https://www.wordnik.com/",
+      "why": "A dictionary and word explorer.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Speech Accent Archive",
+      "creator": "George Mason University",
+      "url": "https://accent.gmu.edu/",
+      "why": "Speakers from around the world read the same paragraph.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "UCLA Phonetics Lab Archive",
+      "creator": "UCLA",
+      "url": "http://archive.phonetics.ucla.edu/",
+      "why": "Recordings of the sounds of many languages.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Rosetta Project",
+      "creator": "Long Now Foundation",
+      "url": "https://rosettaproject.org/",
+      "why": "An archive of the world’s languages.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "International Linguistics Olympiad",
+      "creator": "IOL",
+      "url": "https://ioling.org/",
+      "why": "Language puzzles for students.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Outline of linguistics",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Outline_of_linguistics",
+      "why": "A map of the field.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "List of language families",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_language_families",
+      "why": "The world’s languages grouped by origin.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "International Phonetic Alphabet",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/International_Phonetic_Alphabet",
+      "why": "How speech sounds are written.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "paper",
+      "title": "Colorless green ideas sleep furiously",
+      "creator": "Noam Chomsky",
+      "year": 1957,
+      "url": "https://en.wikipedia.org/wiki/Colorless_green_ideas_sleep_furiously",
+      "why": "A sentence that is grammatical but meaningless.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Linguistic relativity",
+      "creator": "Edward Sapir and Benjamin Whorf",
+      "year": 1930,
+      "url": "https://en.wikipedia.org/wiki/Linguistic_relativity",
+      "why": "Does the language you speak shape how you think?",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Universal grammar",
+      "creator": "Noam Chomsky",
+      "year": 1957,
+      "url": "https://en.wikipedia.org/wiki/Universal_grammar",
+      "why": "The idea of an innate language faculty.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The poverty of the stimulus",
+      "creator": "Noam Chomsky",
+      "year": 1980,
+      "url": "https://en.wikipedia.org/wiki/Poverty_of_the_stimulus",
+      "why": "Children learn more than the input explains.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The critical period hypothesis",
+      "creator": "Eric Lenneberg",
+      "year": 1967,
+      "url": "https://en.wikipedia.org/wiki/Critical_period_hypothesis",
+      "why": "Is there a window for learning language?",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Zipf’s law",
+      "creator": "George Zipf",
+      "year": 1935,
+      "url": "https://en.wikipedia.org/wiki/Zipf%27s_law",
+      "why": "Word frequency follows a power law.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Grimm’s law",
+      "creator": "Jacob Grimm",
+      "year": 1822,
+      "url": "https://en.wikipedia.org/wiki/Grimm%27s_law",
+      "why": "Regular sound changes across Indo-European languages.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Proto-Indo-European",
+      "year": -4500,
+      "url": "https://en.wikipedia.org/wiki/Proto-Indo-European_language",
+      "why": "The reconstructed ancestor of many languages.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "William Jones and Sanskrit",
+      "creator": "William Jones",
+      "year": 1786,
+      "url": "https://en.wikipedia.org/wiki/William_Jones_(philologist)",
+      "why": "The insight that Sanskrit, Greek, and Latin share a source.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Pirahã",
+      "creator": "Daniel Everett",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/Pirah%C3%A3_language",
+      "why": "A language that tests universal theories.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Nicaraguan Sign Language",
+      "year": 1980,
+      "url": "https://en.wikipedia.org/wiki/Nicaraguan_Sign_Language",
+      "why": "A language that emerged among deaf children.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Creole languages",
+      "year": 1800,
+      "url": "https://en.wikipedia.org/wiki/Creole_language",
+      "why": "New languages that form from contact.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Pidgins",
+      "year": 1800,
+      "url": "https://en.wikipedia.org/wiki/Pidgin",
+      "why": "Simplified languages for contact between groups.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Code-switching",
+      "creator": "John Gumperz",
+      "year": 1972,
+      "url": "https://en.wikipedia.org/wiki/Code-switching",
+      "why": "Moving between languages in conversation.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Speech act theory",
+      "creator": "J. L. Austin",
+      "year": 1962,
+      "url": "https://en.wikipedia.org/wiki/Speech_act",
+      "why": "Words as actions.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The cooperative principle",
+      "creator": "H. P. Grice",
+      "year": 1975,
+      "url": "https://en.wikipedia.org/wiki/Cooperative_principle",
+      "why": "The unwritten rules of conversation.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Pragmatics",
+      "year": 1938,
+      "url": "https://en.wikipedia.org/wiki/Pragmatics",
+      "why": "Meaning in context.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Language death",
+      "year": 1990,
+      "url": "https://en.wikipedia.org/wiki/Language_death",
+      "why": "Why languages disappear.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Esperanto",
+      "creator": "L. L. Zamenhof",
+      "year": 1887,
+      "url": "https://en.wikipedia.org/wiki/Esperanto",
+      "why": "The most successful constructed language.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The phoneme",
+      "year": 1900,
+      "url": "https://en.wikipedia.org/wiki/Phoneme",
+      "why": "The smallest unit of sound that distinguishes words.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The morpheme",
+      "year": 1900,
+      "url": "https://en.wikipedia.org/wiki/Morpheme",
+      "why": "The smallest unit of meaning.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Linguistic typology",
+      "creator": "Joseph Greenberg",
+      "year": 1963,
+      "url": "https://en.wikipedia.org/wiki/Linguistic_typology",
+      "why": "Classifying languages by structure.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Historical linguistics",
+      "year": 1800,
+      "url": "https://en.wikipedia.org/wiki/Historical_linguistics",
+      "why": "How languages change over time.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Computational linguistics",
+      "year": 1950,
+      "url": "https://en.wikipedia.org/wiki/Computational_linguistics",
+      "why": "Language and computers.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Natural language processing",
+      "year": 1950,
+      "url": "https://en.wikipedia.org/wiki/Natural_language_processing",
+      "why": "Teaching computers to handle language.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Corpus linguistics",
+      "year": 1960,
+      "url": "https://en.wikipedia.org/wiki/Corpus_linguistics",
+      "why": "Studying language through large text collections.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Sociolinguistics",
+      "creator": "William Labov",
+      "year": 1966,
+      "url": "https://en.wikipedia.org/wiki/Sociolinguistics",
+      "why": "Language and society.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "William Labov",
+      "creator": "William Labov",
+      "year": 1966,
+      "url": "https://en.wikipedia.org/wiki/William_Labov",
+      "why": "The founder of variationist sociolinguistics.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Arrival",
+      "creator": "Denis Villeneuve",
+      "year": 2016,
+      "url": "https://en.wikipedia.org/wiki/Arrival_(film)",
+      "why": "A linguist tries to read an alien language.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The Linguists",
+      "creator": "Seth Kramer and others",
+      "year": 2008,
+      "url": "https://en.wikipedia.org/wiki/The_Linguists_(film)",
+      "why": "Linguists race to document dying languages.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "My Fair Lady",
+      "creator": "George Cukor",
+      "year": 1964,
+      "url": "https://en.wikipedia.org/wiki/My_Fair_Lady_(film)",
+      "why": "A phonetician transforms a flower girl’s speech.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The Story of English",
+      "creator": "BBC",
+      "year": 1986,
+      "url": "https://en.wikipedia.org/wiki/The_Story_of_English",
+      "why": "A television history of the English language.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Planet Word",
+      "creator": "Stephen Fry",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Planet_Word",
+      "why": "Stephen Fry explores language.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "NativLang",
+      "creator": "NativLang",
+      "url": "https://www.youtube.com/@NativLang",
+      "why": "Animated lessons on language history and families.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Langfocus",
+      "creator": "Paul",
+      "url": "https://www.youtube.com/@Langfocus",
+      "why": "Short overviews of the world’s languages.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Lexicon Valley",
+      "creator": "Slate",
+      "url": "https://slate.com/podcasts/lexicon-valley",
+      "why": "A podcast about language.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "The Allusionist",
+      "creator": "Helen Zaltzman",
+      "url": "https://www.theallusionist.org/",
+      "why": "A podcast about words and where they come from.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Introduction to Linguistics (24.900)",
+      "creator": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/",
+      "why": "MIT’s intro linguistics course.",
+      "added": "2026-12-09"
     }
   ]
 }

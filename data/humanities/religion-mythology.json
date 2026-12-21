@@ -32,6 +32,1060 @@
       "url": "https://sacred-texts.com/",
       "why": "Free texts from many religious and mythic traditions.",
       "added": "2026-11-04"
+    },
+
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Hero with a Thousand Faces",
+      "creator": "Joseph Campbell",
+      "year": 1949,
+      "url": "https://en.wikipedia.org/wiki/The_Hero_with_a_Thousand_Faces",
+      "why": "One story pattern found in myths around the world.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Epic of Gilgamesh",
+      "creator": "Anonymous",
+      "year": -2100,
+      "url": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh",
+      "why": "One of the oldest written stories, about a king afraid to die.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Varieties of Religious Experience",
+      "creator": "William James",
+      "year": 1902,
+      "url": "https://www.gutenberg.org/ebooks/621",
+      "why": "A psychologist studies what religious experience is like.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Bible (King James Version)",
+      "creator": "Various",
+      "year": 1611,
+      "url": "https://www.gutenberg.org/ebooks/10",
+      "why": "The text that shaped English language and culture.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Hebrew Bible",
+      "creator": "Various",
+      "year": -500,
+      "url": "https://en.wikipedia.org/wiki/Hebrew_Bible",
+      "why": "The scriptures of Judaism.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Book of Job",
+      "creator": "Unknown",
+      "year": -500,
+      "url": "https://en.wikipedia.org/wiki/Book_of_Job",
+      "why": "A man tests God over innocent suffering.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Psalms",
+      "creator": "Various",
+      "year": -1000,
+      "url": "https://en.wikipedia.org/wiki/Psalms",
+      "why": "One hundred fifty prayers and songs.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Quran",
+      "creator": "Muhammad",
+      "year": 650,
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "why": "The central text of Islam.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Upanishads",
+      "creator": "Various",
+      "year": -700,
+      "url": "https://en.wikipedia.org/wiki/Upanishads",
+      "why": "Philosophical texts at the heart of Hinduism.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Rigveda",
+      "creator": "Various",
+      "year": -1500,
+      "url": "https://en.wikipedia.org/wiki/Rigveda",
+      "why": "The oldest Hindu scripture.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Mahabharata",
+      "creator": "Vyasa",
+      "year": -400,
+      "url": "https://en.wikipedia.org/wiki/Mahabharata",
+      "why": "The great Indian epic, with the Bhagavad Gita inside.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Ramayana",
+      "creator": "Valmiki",
+      "year": -300,
+      "url": "https://en.wikipedia.org/wiki/Ramayana",
+      "why": "The Indian epic of Rama and Sita.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Bhagavad Gita",
+      "creator": "Anonymous",
+      "year": -200,
+      "url": "https://en.wikipedia.org/wiki/Bhagavad_Gita",
+      "why": "A battlefield dialogue on duty and action.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Dhammapada",
+      "creator": "Buddhist tradition",
+      "year": -300,
+      "url": "https://en.wikipedia.org/wiki/Dhammapada",
+      "why": "Verses on the mind and the path.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Sutta Pitaka",
+      "creator": "Buddhist tradition",
+      "year": -400,
+      "url": "https://en.wikipedia.org/wiki/Sutta_Pitaka",
+      "why": "The Buddha’s discourses in the Pali canon.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Lotus Sutra",
+      "creator": "Mahayana tradition",
+      "year": 100,
+      "url": "https://en.wikipedia.org/wiki/Lotus_Sutra",
+      "why": "A central scripture of East Asian Buddhism.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Heart Sutra",
+      "creator": "Mahayana tradition",
+      "year": 300,
+      "url": "https://en.wikipedia.org/wiki/Heart_Sutra",
+      "why": "Buddhist teaching on emptiness in a few lines.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Tibetan Book of the Dead",
+      "creator": "Padmasambhava",
+      "year": 800,
+      "url": "https://en.wikipedia.org/wiki/Tibetan_Book_of_the_Dead",
+      "why": "A guide to the states between death and rebirth.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Tao Te Ching",
+      "creator": "Laozi",
+      "year": -400,
+      "url": "https://en.wikipedia.org/wiki/Tao_Te_Ching",
+      "why": "Eighty-one short chapters on acting without forcing.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "I Ching",
+      "creator": "Various",
+      "year": -1000,
+      "url": "https://en.wikipedia.org/wiki/I_Ching",
+      "why": "The Chinese Book of Changes.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Mencius",
+      "creator": "Mencius",
+      "year": -300,
+      "url": "https://en.wikipedia.org/wiki/Mencius_(book)",
+      "why": "A Confucian on human nature and government.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Avesta",
+      "creator": "Zoroastrian tradition",
+      "year": -1000,
+      "url": "https://en.wikipedia.org/wiki/Avesta",
+      "why": "The sacred texts of Zoroastrianism.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Egyptian Book of the Dead",
+      "creator": "Ancient Egyptians",
+      "year": -1550,
+      "url": "https://en.wikipedia.org/wiki/Book_of_the_Dead",
+      "why": "Spells to guide the dead in the afterlife.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Popol Vuh",
+      "creator": "K’iche’ Maya",
+      "year": 1550,
+      "url": "https://en.wikipedia.org/wiki/Popol_Vuh",
+      "why": "The Maya creation story.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Poetic Edda",
+      "creator": "Anonymous",
+      "year": 1270,
+      "url": "https://en.wikipedia.org/wiki/Poetic_Edda",
+      "why": "Norse myth in poetry.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Prose Edda",
+      "creator": "Snorri Sturluson",
+      "year": 1220,
+      "url": "https://en.wikipedia.org/wiki/Prose_Edda",
+      "why": "The best-known source of Norse mythology.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Kalevala",
+      "creator": "Elias Lönnrot",
+      "year": 1835,
+      "url": "https://en.wikipedia.org/wiki/Kalevala",
+      "why": "The Finnish national epic.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Mabinogion",
+      "creator": "Anonymous",
+      "year": 1350,
+      "url": "https://en.wikipedia.org/wiki/Mabinogion",
+      "why": "Medieval Welsh tales.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Theogony",
+      "creator": "Hesiod",
+      "year": -700,
+      "url": "https://en.wikipedia.org/wiki/Theogony",
+      "why": "The origin of the Greek gods.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Works and Days",
+      "creator": "Hesiod",
+      "year": -700,
+      "url": "https://en.wikipedia.org/wiki/Works_and_Days",
+      "why": "Farming, justice, and the Ages of Man.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Homeric Hymns",
+      "creator": "Anonymous",
+      "year": -600,
+      "url": "https://en.wikipedia.org/wiki/Homeric_Hymns",
+      "why": "Songs to the Greek gods.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Bulfinch’s Mythology",
+      "creator": "Thomas Bulfinch",
+      "year": 1867,
+      "url": "https://en.wikipedia.org/wiki/Bulfinch%27s_Mythology",
+      "why": "A classic retelling of Greek, Roman, and Norse myths.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Mythology",
+      "creator": "Edith Hamilton",
+      "year": 1942,
+      "url": "https://en.wikipedia.org/wiki/Mythology_(Hamilton_book)",
+      "why": "A popular guide to Greek and Roman myths.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Masks of God",
+      "creator": "Joseph Campbell",
+      "year": 1959,
+      "url": "https://en.wikipedia.org/wiki/The_Masks_of_God",
+      "why": "A four-volume comparative mythology.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Power of Myth",
+      "creator": "Campbell and Moyers",
+      "year": 1988,
+      "url": "https://en.wikipedia.org/wiki/The_Power_of_Myth",
+      "why": "Conversations on why myths matter.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Sacred and the Profane",
+      "creator": "Mircea Eliade",
+      "year": 1957,
+      "url": "https://en.wikipedia.org/wiki/The_Sacred_and_the_Profane",
+      "why": "How religious people experience the world.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Idea of the Holy",
+      "creator": "Rudolf Otto",
+      "year": 1917,
+      "url": "https://en.wikipedia.org/wiki/The_Idea_of_the_Holy",
+      "why": "The experience of the numinous.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Elementary Forms of Religious Life",
+      "creator": "Émile Durkheim",
+      "year": 1912,
+      "url": "https://en.wikipedia.org/wiki/The_Elementary_Forms_of_Religious_Life",
+      "why": "Religion as a social phenomenon.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Protestant Ethic and the Spirit of Capitalism",
+      "creator": "Max Weber",
+      "year": 1905,
+      "url": "https://en.wikipedia.org/wiki/The_Protestant_Ethic_and_the_Spirit_of_Capitalism",
+      "why": "Religion and the rise of capitalism.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Future of an Illusion",
+      "creator": "Sigmund Freud",
+      "year": 1927,
+      "url": "https://en.wikipedia.org/wiki/The_Future_of_an_Illusion",
+      "why": "Freud’s case against religious belief.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Mere Christianity",
+      "creator": "C. S. Lewis",
+      "year": 1952,
+      "url": "https://en.wikipedia.org/wiki/Mere_Christianity",
+      "why": "A popular defense of Christian belief.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The God Delusion",
+      "creator": "Richard Dawkins",
+      "year": 2006,
+      "url": "https://en.wikipedia.org/wiki/The_God_Delusion",
+      "why": "A popular case against religious belief.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "A History of God",
+      "creator": "Karen Armstrong",
+      "year": 1993,
+      "url": "https://en.wikipedia.org/wiki/A_History_of_God",
+      "why": "The long story of monotheism.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The World’s Religions",
+      "creator": "Huston Smith",
+      "year": 1958,
+      "url": "https://en.wikipedia.org/wiki/The_World%27s_Religions",
+      "why": "A widely read introduction to major faiths.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Religion Explained",
+      "creator": "Pascal Boyer",
+      "year": 2001,
+      "url": "https://en.wikipedia.org/wiki/Religion_Explained",
+      "why": "A cognitive account of why religion is common.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Gnostic Gospels",
+      "creator": "Elaine Pagels",
+      "year": 1979,
+      "url": "https://en.wikipedia.org/wiki/The_Gnostic_Gospels",
+      "why": "Early Christian texts found at Nag Hammadi.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Misquoting Jesus",
+      "creator": "Bart Ehrman",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/Misquoting_Jesus",
+      "why": "How the New Testament text changed in copying.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Autobiography of a Yogi",
+      "creator": "Paramahansa Yogananda",
+      "year": 1946,
+      "url": "https://en.wikipedia.org/wiki/Autobiography_of_a_Yogi",
+      "why": "A yogi’s memoir that introduced many to Indian spirituality.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Religion in Human Evolution",
+      "creator": "Robert Bellah",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/Religion_in_Human_Evolution",
+      "why": "From the Paleolithic to the Axial Age.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Internet Sacred Text Archive",
+      "url": "https://sacred-texts.com/",
+      "why": "Free texts from many religious and mythic traditions.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Bible Gateway",
+      "creator": "Bible Gateway",
+      "url": "https://www.biblegateway.com/",
+      "why": "The Bible in many translations.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Sefaria",
+      "creator": "Sefaria",
+      "url": "https://www.sefaria.org/",
+      "why": "Jewish texts in Hebrew and English, with commentary.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Quran.com",
+      "creator": "Quran.com",
+      "url": "https://quran.com/",
+      "why": "The Quran with translations and recitation.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Access to Insight",
+      "creator": "Access to Insight",
+      "url": "https://www.accesstoinsight.org/",
+      "why": "Theravada Buddhist texts in English.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "SuttaCentral",
+      "creator": "SuttaCentral",
+      "url": "https://suttacentral.net/",
+      "why": "Early Buddhist texts in many languages.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Pew Research: Religion",
+      "creator": "Pew Research Center",
+      "url": "https://www.pewresearch.org/religion/",
+      "why": "Data on religion around the world.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Association of Religion Data Archives",
+      "creator": "ARDA",
+      "url": "https://www.thearda.com/",
+      "why": "Surveys and data on religion.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "BBC Religions",
+      "creator": "BBC",
+      "url": "https://www.bbc.co.uk/religion/religions/",
+      "why": "Short guides to the world’s religions.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Pluralism Project",
+      "creator": "Harvard University",
+      "url": "https://pluralism.org/",
+      "why": "Religious diversity in America.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Encyclopedia Mythica",
+      "creator": "Encyclopedia Mythica",
+      "url": "https://pantheon.org/",
+      "why": "An encyclopedia of mythology and folklore.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Theoi Project",
+      "creator": "Aaron Atsma",
+      "url": "https://www.theoi.com/",
+      "why": "A guide to Greek mythology and its ancient sources.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Norse Mythology for Smart People",
+      "creator": "Daniel McCoy",
+      "url": "https://norse-mythology.org/",
+      "why": "Norse myths and the sources behind them.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Outline of religion",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Outline_of_religion",
+      "why": "A map of religions and religious studies.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "List of mythologies",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_mythologies",
+      "why": "Mythologies of the world, by tradition.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Comparative mythology",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Comparative_mythology",
+      "why": "Shared patterns across mythologies.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Axial Age",
+      "creator": "Karl Jaspers",
+      "year": 1949,
+      "url": "https://en.wikipedia.org/wiki/Axial_Age",
+      "why": "The era when major philosophies and religions arose.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Animism",
+      "creator": "Edward Tylor",
+      "year": 1871,
+      "url": "https://en.wikipedia.org/wiki/Animism",
+      "why": "The belief that things have spirits.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Totemism",
+      "year": 1791,
+      "url": "https://en.wikipedia.org/wiki/Totemism",
+      "why": "Sacred ties between groups and natural things.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Shamanism",
+      "year": -30000,
+      "url": "https://en.wikipedia.org/wiki/Shamanism",
+      "why": "Healing and spirit contact in many cultures.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Monotheism",
+      "year": -1350,
+      "url": "https://en.wikipedia.org/wiki/Monotheism",
+      "why": "The belief in a single god.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Polytheism",
+      "year": -3000,
+      "url": "https://en.wikipedia.org/wiki/Polytheism",
+      "why": "The worship of many gods.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Gnosticism",
+      "year": 100,
+      "url": "https://en.wikipedia.org/wiki/Gnosticism",
+      "why": "Ancient movements centered on secret knowledge.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Mysticism",
+      "year": -500,
+      "url": "https://en.wikipedia.org/wiki/Mysticism",
+      "why": "Direct experience of the divine.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Secularization",
+      "year": 1800,
+      "url": "https://en.wikipedia.org/wiki/Secularization",
+      "why": "The decline of religion’s public role.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Theodicy",
+      "creator": "Gottfried Leibniz",
+      "year": 1710,
+      "url": "https://en.wikipedia.org/wiki/Theodicy",
+      "why": "Why a good God permits evil.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Apophatic theology",
+      "year": 500,
+      "url": "https://en.wikipedia.org/wiki/Apophatic_theology",
+      "why": "Describing God by what God is not.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Protestant Reformation",
+      "creator": "Martin Luther",
+      "year": 1517,
+      "url": "https://en.wikipedia.org/wiki/Protestant_Reformation",
+      "why": "The split that remade Western Christianity.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The First Council of Nicaea",
+      "year": 325,
+      "url": "https://en.wikipedia.org/wiki/First_Council_of_Nicaea",
+      "why": "The council that shaped Christian doctrine.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Nag Hammadi library",
+      "year": 1945,
+      "url": "https://en.wikipedia.org/wiki/Nag_Hammadi_library",
+      "why": "Early Christian and Gnostic texts found in Egypt.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Five Pillars of Islam",
+      "year": 630,
+      "url": "https://en.wikipedia.org/wiki/Five_Pillars_of_Islam",
+      "why": "The core practices of Muslims.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Four Noble Truths",
+      "creator": "The Buddha",
+      "year": -500,
+      "url": "https://en.wikipedia.org/wiki/Four_Noble_Truths",
+      "why": "The heart of Buddhist teaching.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Karma",
+      "year": -800,
+      "url": "https://en.wikipedia.org/wiki/Karma",
+      "why": "Action and its consequences.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Dharma",
+      "year": -800,
+      "url": "https://en.wikipedia.org/wiki/Dharma",
+      "why": "Duty, order, and the teaching.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Zen",
+      "year": 600,
+      "url": "https://en.wikipedia.org/wiki/Zen",
+      "why": "A school of Buddhism that stresses meditation.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Sufism",
+      "year": 800,
+      "url": "https://en.wikipedia.org/wiki/Sufism",
+      "why": "The mystical tradition of Islam.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Kabbalah",
+      "year": 1200,
+      "url": "https://en.wikipedia.org/wiki/Kabbalah",
+      "why": "Jewish mystical tradition.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Sikhism",
+      "creator": "Guru Nanak",
+      "year": 1500,
+      "url": "https://en.wikipedia.org/wiki/Sikhism",
+      "why": "A religion founded in Punjab.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Jainism",
+      "year": -600,
+      "url": "https://en.wikipedia.org/wiki/Jainism",
+      "why": "A religion of nonviolence.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Shinto",
+      "year": 700,
+      "url": "https://en.wikipedia.org/wiki/Shinto",
+      "why": "The indigenous religion of Japan.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Zoroastrianism",
+      "creator": "Zoroaster",
+      "year": -1000,
+      "url": "https://en.wikipedia.org/wiki/Zoroastrianism",
+      "why": "One of the oldest living religions.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Indigenous religions",
+      "year": -30000,
+      "url": "https://en.wikipedia.org/wiki/Indigenous_religions",
+      "why": "The varied traditions of native peoples.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Greek mythology",
+      "year": -800,
+      "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+      "why": "The gods, heroes, and stories of ancient Greece.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Norse mythology",
+      "year": 800,
+      "url": "https://en.wikipedia.org/wiki/Norse_mythology",
+      "why": "Odin, Thor, and the end of the world.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Ancient Egyptian religion",
+      "year": -3000,
+      "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_religion",
+      "why": "The gods and afterlife beliefs of Egypt.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Celtic mythology",
+      "year": -500,
+      "url": "https://en.wikipedia.org/wiki/Celtic_mythology",
+      "why": "Myths of the Celtic peoples.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Mesopotamian mythology",
+      "year": -3000,
+      "url": "https://en.wikipedia.org/wiki/Mesopotamian_mythology",
+      "why": "The myths of Sumer, Akkad, and Babylon.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Hindu mythology",
+      "year": -1500,
+      "url": "https://en.wikipedia.org/wiki/Hindu_mythology",
+      "why": "Gods, avatars, and cosmic cycles.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Maya religion",
+      "year": -1000,
+      "url": "https://en.wikipedia.org/wiki/Maya_religion",
+      "why": "Maya gods, calendars, and rituals.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Aztec religion",
+      "year": 1300,
+      "url": "https://en.wikipedia.org/wiki/Aztec_religion",
+      "why": "The gods and rituals of the Aztecs.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The Story of God with Morgan Freeman",
+      "creator": "National Geographic",
+      "year": 2016,
+      "url": "https://en.wikipedia.org/wiki/The_Story_of_God_with_Morgan_Freeman",
+      "why": "A tour of how faiths approach big questions.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Introduction to the Old Testament",
+      "creator": "Christine Hayes, Yale",
+      "url": "https://oyc.yale.edu/religious-studies/rlst-145",
+      "why": "A full Yale course on the Hebrew Bible.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Introduction to New Testament History and Literature",
+      "creator": "Dale Martin, Yale",
+      "url": "https://oyc.yale.edu/religious-studies/rlst-152",
+      "why": "A full Yale course on the New Testament.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Myths and Legends",
+      "creator": "Jason Weiser",
+      "url": "https://mythsandlegends.com/",
+      "why": "Stories from folklore and mythology, retold.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "The Gospel According to St. Matthew",
+      "creator": "Pier Paolo Pasolini",
+      "year": 1964,
+      "url": "https://en.wikipedia.org/wiki/The_Gospel_According_to_St._Matthew_(film)",
+      "why": "A spare, powerful film of the Gospel.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Kundun",
+      "creator": "Martin Scorsese",
+      "year": 1997,
+      "url": "https://en.wikipedia.org/wiki/Kundun",
+      "why": "The early life of the Dalai Lama.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Silence",
+      "creator": "Martin Scorsese",
+      "year": 2016,
+      "url": "https://en.wikipedia.org/wiki/Silence_(2016_film)",
+      "why": "Jesuit priests in seventeenth-century Japan.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "The Tree of Life",
+      "creator": "Terrence Malick",
+      "year": 2011,
+      "url": "https://en.wikipedia.org/wiki/The_Tree_of_Life_(film)",
+      "why": "A meditation on grace, nature, and loss.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Life of Pi",
+      "creator": "Ang Lee",
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/Life_of_Pi_(film)",
+      "why": "A boy, a tiger, and a story about faith.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Of Gods and Men",
+      "creator": "Xavier Beauvois",
+      "year": 2010,
+      "url": "https://en.wikipedia.org/wiki/Of_Gods_and_Men",
+      "why": "French monks face violence in Algeria.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Princess Mononoke",
+      "creator": "Hayao Miyazaki",
+      "year": 1997,
+      "url": "https://en.wikipedia.org/wiki/Princess_Mononoke",
+      "why": "Nature spirits and human industry.",
+      "added": "2026-12-09"
     }
   ]
 }

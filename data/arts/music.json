@@ -32,6 +32,994 @@
       "url": "https://en.wikipedia.org/wiki/Young_People%27s_Concerts",
       "why": "A great conductor explains music to children, and adults.",
       "added": "2026-11-09"
+    },
+
+     {
+      "section": "books",
+      "type": "book",
+      "title": "This Is Your Brain on Music",
+      "creator": "Daniel Levitin",
+      "year": 2006,
+      "url": "https://en.wikipedia.org/wiki/This_Is_Your_Brain_on_Music",
+      "why": "What happens in the brain when you listen.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Rest Is Noise",
+      "creator": "Alex Ross",
+      "year": 2007,
+      "url": "https://en.wikipedia.org/wiki/The_Rest_Is_Noise",
+      "why": "Twentieth-century music told through its history.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "On the Sensations of Tone",
+      "creator": "Hermann von Helmholtz",
+      "year": 1863,
+      "url": "https://en.wikipedia.org/wiki/On_the_Sensations_of_Tone",
+      "why": "The science of why some sounds are harmonious.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Musicophilia",
+      "creator": "Oliver Sacks",
+      "year": 2007,
+      "url": "https://en.wikipedia.org/wiki/Musicophilia",
+      "why": "Music and the brain, told through case histories.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Listen to This",
+      "creator": "Alex Ross",
+      "year": 2010,
+      "url": "https://en.wikipedia.org/wiki/Listen_to_This_(book)",
+      "why": "Essays on music from Mozart to Radiohead.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "How Music Works",
+      "creator": "David Byrne",
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/How_Music_Works",
+      "why": "A musician on how context shapes what we hear.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Music, Language, and the Brain",
+      "creator": "Aniruddh Patel",
+      "year": 2008,
+      "url": "https://en.wikipedia.org/wiki/Music,_Language,_and_the_Brain",
+      "why": "How music and speech share neural machinery.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Sweet Anticipation",
+      "creator": "David Huron",
+      "year": 2006,
+      "url": "https://en.wikipedia.org/wiki/Sweet_Anticipation",
+      "why": "Why music moves us: expectation and surprise.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Musicking",
+      "creator": "Christopher Small",
+      "year": 1998,
+      "url": "https://en.wikipedia.org/wiki/Musicking",
+      "why": "Music as something people do, not just a thing.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Theory of Harmony",
+      "creator": "Arnold Schoenberg",
+      "year": 1911,
+      "url": "https://en.wikipedia.org/wiki/Theory_of_Harmony",
+      "why": "A composer’s textbook that opened the way to atonality.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Traité de l’harmonie",
+      "creator": "Jean-Philippe Rameau",
+      "year": 1722,
+      "url": "https://en.wikipedia.org/wiki/Trait%C3%A9_de_l%27harmonie",
+      "why": "The founding treatise of Western harmony.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Gradus ad Parnassum",
+      "creator": "Johann Joseph Fux",
+      "year": 1725,
+      "url": "https://en.wikipedia.org/wiki/Gradus_ad_Parnassum_(Fux)",
+      "why": "The counterpoint textbook that taught Haydn and Mozart.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Well-Tempered Clavier",
+      "creator": "Johann Sebastian Bach",
+      "year": 1722,
+      "url": "https://en.wikipedia.org/wiki/The_Well-Tempered_Clavier",
+      "why": "Forty-eight preludes and fugues in every key.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Heiligenstadt Testament",
+      "creator": "Ludwig van Beethoven",
+      "year": 1802,
+      "url": "https://en.wikipedia.org/wiki/Heiligenstadt_Testament",
+      "why": "A composer writes about going deaf.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Kind of Blue",
+      "creator": "Ashley Kahn",
+      "year": 2000,
+      "url": "https://en.wikipedia.org/wiki/Kind_of_Blue:_The_Making_of_the_Miles_Davis_Masterpiece",
+      "why": "How a landmark jazz record was made.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Chronicles: Volume One",
+      "creator": "Bob Dylan",
+      "year": 2004,
+      "url": "https://en.wikipedia.org/wiki/Chronicles:_Volume_One",
+      "why": "Dylan’s memoir of his early years.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Just Kids",
+      "creator": "Patti Smith",
+      "year": 2010,
+      "url": "https://en.wikipedia.org/wiki/Just_Kids",
+      "why": "A memoir of art and music in 1970s New York.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Born to Run",
+      "creator": "Bruce Springsteen",
+      "year": 2016,
+      "url": "https://en.wikipedia.org/wiki/Born_to_Run_(autobiography)",
+      "why": "A rock musician on his life and craft.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Rip It Up and Start Again",
+      "creator": "Simon Reynolds",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/Rip_It_Up_and_Start_Again",
+      "why": "The history of post-punk.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Can’t Stop Won’t Stop",
+      "creator": "Jeff Chang",
+      "year": 2005,
+      "url": "https://en.wikipedia.org/wiki/Can%27t_Stop_Won%27t_Stop",
+      "why": "A history of the hip-hop generation.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "Bach: Music in the Castle of Heaven",
+      "creator": "John Eliot Gardiner",
+      "year": 2013,
+      "url": "https://en.wikipedia.org/wiki/Bach:_Music_in_the_Castle_of_Heaven",
+      "why": "A conductor’s portrait of Bach.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "books",
+      "type": "textbook",
+      "title": "Open Music Theory",
+      "creator": "Viva Pressbooks",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "why": "A free, interactive music theory textbook.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "IMSLP Petrucci Music Library",
+      "url": "https://imslp.org/",
+      "why": "Free public-domain sheet music.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "musictheory.net",
+      "creator": "Ricci Adams",
+      "url": "https://www.musictheory.net/",
+      "why": "Free lessons and exercises in music theory.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "teoria",
+      "creator": "Teoria",
+      "url": "https://www.teoria.com/",
+      "why": "Tutorials and ear-training exercises.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Smithsonian Folkways",
+      "creator": "Smithsonian",
+      "url": "https://folkways.si.edu/",
+      "why": "Recordings of the world’s music and sounds.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "National Jukebox",
+      "creator": "Library of Congress",
+      "url": "https://www.loc.gov/collections/national-jukebox/",
+      "why": "Historical recordings from the early twentieth century.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "The Great 78 Project",
+      "creator": "Internet Archive",
+      "url": "https://great78.archive.org/",
+      "why": "Thousands of digitized 78 rpm records.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "MusicBrainz",
+      "creator": "MetaBrainz",
+      "url": "https://musicbrainz.org/",
+      "why": "An open encyclopedia of recorded music.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Discogs",
+      "creator": "Discogs",
+      "url": "https://www.discogs.com/",
+      "why": "The largest database of recordings and releases.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "AllMusic",
+      "creator": "AllMusic",
+      "url": "https://www.allmusic.com/",
+      "why": "Reviews, biographies, and genre guides.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Pitchfork",
+      "creator": "Condé Nast",
+      "url": "https://pitchfork.com/",
+      "why": "Reviews and features on new music.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "The Quietus",
+      "creator": "The Quietus",
+      "url": "https://thequietus.com/",
+      "why": "Writing on adventurous music.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Gramophone",
+      "creator": "Gramophone",
+      "url": "https://www.gramophone.co.uk/",
+      "why": "Classical music reviews and news.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "NPR Music",
+      "creator": "NPR",
+      "url": "https://www.npr.org/music/",
+      "why": "Interviews, live sessions, and criticism.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "The Rest Is Noise",
+      "creator": "Alex Ross",
+      "url": "https://www.therestisnoise.com/",
+      "why": "The New Yorker critic’s blog on music.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Association for Cultural Equity: Alan Lomax Archive",
+      "creator": "ACE",
+      "url": "https://archive.culturalequity.org/",
+      "why": "Lomax’s field recordings of folk music.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "The Global Jukebox",
+      "creator": "Association for Cultural Equity",
+      "url": "https://theglobaljukebox.org/",
+      "why": "Songs from around the world, linked by style.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Society for Ethnomusicology",
+      "creator": "SEM",
+      "url": "https://www.ethnomusicology.org/",
+      "why": "The study of music in culture.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Outline of music",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Outline_of_music",
+      "why": "A map of the field.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "History of music",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_music",
+      "why": "From prehistoric instruments to today.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Glossary of music terminology",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_music_terminology",
+      "why": "Quick definitions of common terms.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Music theory",
+      "creator": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Music_theory",
+      "why": "A guide to the concepts of the subject.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Pythagorean tuning",
+      "creator": "Pythagoras",
+      "year": -500,
+      "url": "https://en.wikipedia.org/wiki/Pythagorean_tuning",
+      "why": "Intervals built from simple ratios.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Equal temperament",
+      "year": 1584,
+      "url": "https://en.wikipedia.org/wiki/Equal_temperament",
+      "why": "The tuning system of modern pianos.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Well temperament",
+      "creator": "Andreas Werckmeister",
+      "year": 1691,
+      "url": "https://en.wikipedia.org/wiki/Well_temperament",
+      "why": "Tunings that make every key playable.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The circle of fifths",
+      "year": 1679,
+      "url": "https://en.wikipedia.org/wiki/Circle_of_fifths",
+      "why": "How the twelve keys relate to one another.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The harmonic series",
+      "year": 1636,
+      "url": "https://en.wikipedia.org/wiki/Harmonic_series_(music)",
+      "why": "The overtones that give each sound its color.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Counterpoint",
+      "year": 1300,
+      "url": "https://en.wikipedia.org/wiki/Counterpoint",
+      "why": "Independent melodies sounding together.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The fugue",
+      "year": 1400,
+      "url": "https://en.wikipedia.org/wiki/Fugue",
+      "why": "A theme answered and developed by other voices.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Sonata form",
+      "year": 1750,
+      "url": "https://en.wikipedia.org/wiki/Sonata_form",
+      "why": "The structure behind the symphony.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The twelve-tone technique",
+      "creator": "Arnold Schoenberg",
+      "year": 1921,
+      "url": "https://en.wikipedia.org/wiki/Twelve-tone_technique",
+      "why": "Composing with all twelve notes on equal footing.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Gregorian chant",
+      "year": 600,
+      "url": "https://en.wikipedia.org/wiki/Gregorian_chant",
+      "why": "Unaccompanied sacred song of the medieval church.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Staff notation",
+      "creator": "Guido of Arezzo",
+      "year": 1025,
+      "url": "https://en.wikipedia.org/wiki/Guido_of_Arezzo",
+      "why": "The teacher who gave us the staff and solfege.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Musical notation",
+      "year": 900,
+      "url": "https://en.wikipedia.org/wiki/Musical_notation",
+      "why": "How music came to be written down.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The blues",
+      "year": 1900,
+      "url": "https://en.wikipedia.org/wiki/Blues",
+      "why": "A root of jazz, rock, and R&B.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Jazz",
+      "year": 1910,
+      "url": "https://en.wikipedia.org/wiki/Jazz",
+      "why": "Improvisation and swing, born in New Orleans.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Bebop",
+      "creator": "Parker, Gillespie, Monk",
+      "year": 1944,
+      "url": "https://en.wikipedia.org/wiki/Bebop",
+      "why": "Fast, complex small-group jazz.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Rock and roll",
+      "year": 1954,
+      "url": "https://en.wikipedia.org/wiki/Rock_and_roll",
+      "why": "The sound that changed popular music.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Hip hop",
+      "year": 1973,
+      "url": "https://en.wikipedia.org/wiki/Hip_hop",
+      "why": "A culture of rap, DJing, and breakdancing from the Bronx.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Gamelan",
+      "year": 800,
+      "url": "https://en.wikipedia.org/wiki/Gamelan",
+      "why": "The bronze percussion orchestras of Indonesia.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Raga",
+      "year": 200,
+      "url": "https://en.wikipedia.org/wiki/Raga",
+      "why": "The melodic framework of Indian classical music.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Maqam",
+      "year": 700,
+      "url": "https://en.wikipedia.org/wiki/Arabic_maqam",
+      "why": "The melodic modes of Arab music.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Musique concrète",
+      "creator": "Pierre Schaeffer",
+      "year": 1948,
+      "url": "https://en.wikipedia.org/wiki/Musique_concr%C3%A8te",
+      "why": "Composing with recorded sounds.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Minimal music",
+      "creator": "Reich, Glass, Riley",
+      "year": 1964,
+      "url": "https://en.wikipedia.org/wiki/Minimal_music",
+      "why": "Repetition and gradual change.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Electronic music",
+      "year": 1950,
+      "url": "https://en.wikipedia.org/wiki/Electronic_music",
+      "why": "Music made with electronic instruments.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "MIDI",
+      "year": 1983,
+      "url": "https://en.wikipedia.org/wiki/MIDI",
+      "why": "The standard that lets instruments talk to computers.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Absolute pitch",
+      "year": 1900,
+      "url": "https://en.wikipedia.org/wiki/Absolute_pitch",
+      "why": "The rare ability to name a note by ear.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Earworms",
+      "year": 1885,
+      "url": "https://en.wikipedia.org/wiki/Earworm",
+      "why": "Why songs get stuck in our heads.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Music and emotion",
+      "year": 1956,
+      "url": "https://en.wikipedia.org/wiki/Music_and_emotion",
+      "why": "How and why music moves us.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The tritone",
+      "year": 1000,
+      "url": "https://en.wikipedia.org/wiki/Tritone",
+      "why": "The “devil’s interval”.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "lecture",
+      "title": "Young People’s Concerts",
+      "creator": "Leonard Bernstein",
+      "year": 1958,
+      "url": "https://en.wikipedia.org/wiki/Young_People%27s_Concerts",
+      "why": "A great conductor explains music to children, and adults.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Listening to Music",
+      "creator": "Craig Wright, Yale",
+      "url": "https://oyc.yale.edu/music/musi-112",
+      "why": "A full Yale course for non-specialists.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Rick Beato",
+      "creator": "Rick Beato",
+      "url": "https://www.youtube.com/@RickBeato",
+      "why": "A producer on songs, theory, and ear training.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Adam Neely",
+      "creator": "Adam Neely",
+      "url": "https://www.youtube.com/@AdamNeely",
+      "why": "A bassist on music theory and culture.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Polyphonic",
+      "creator": "Polyphonic",
+      "url": "https://www.youtube.com/@Polyphonic",
+      "why": "Video essays on music and its history.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "12tone",
+      "creator": "Adam Neely and others",
+      "url": "https://www.youtube.com/@12tone",
+      "why": "Music theory explained with clarity.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "NPR Tiny Desk Concerts",
+      "creator": "NPR",
+      "url": "https://www.npr.org/series/tiny-desk-concerts/",
+      "why": "Live music from behind a desk.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "KEXP",
+      "creator": "KEXP",
+      "url": "https://www.youtube.com/@KEXP",
+      "why": "Live studio sessions from a Seattle radio station.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Song Exploder",
+      "creator": "Hrishikesh Hirway",
+      "url": "https://songexploder.net/",
+      "why": "Musicians take apart their songs.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Switched On Pop",
+      "creator": "Charlie Harding and Nate Sloan",
+      "url": "https://www.switchedonpop.com/",
+      "why": "The music theory behind pop hits.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Amadeus",
+      "creator": "Milos Forman",
+      "year": 1984,
+      "url": "https://en.wikipedia.org/wiki/Amadeus_(film)",
+      "why": "Mozart through the eyes of his rival.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Whiplash",
+      "creator": "Damien Chazelle",
+      "year": 2014,
+      "url": "https://en.wikipedia.org/wiki/Whiplash_(2014_film)",
+      "why": "A drummer and his teacher.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "The Pianist",
+      "creator": "Roman Polanski",
+      "year": 2002,
+      "url": "https://en.wikipedia.org/wiki/The_Pianist_(2002_film)",
+      "why": "A pianist survives the Warsaw ghetto.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "Immortal Beloved",
+      "creator": "Bernard Rose",
+      "year": 1994,
+      "url": "https://en.wikipedia.org/wiki/Immortal_Beloved_(film)",
+      "why": "A search for Beethoven’s unnamed love.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Buena Vista Social Club",
+      "creator": "Wim Wenders",
+      "year": 1999,
+      "url": "https://en.wikipedia.org/wiki/Buena_Vista_Social_Club_(film)",
+      "why": "Cuban musicians reunite in Havana.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Searching for Sugar Man",
+      "creator": "Malik Bendjelloul",
+      "year": 2012,
+      "url": "https://en.wikipedia.org/wiki/Searching_for_Sugar_Man",
+      "why": "The search for a forgotten American singer.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "20 Feet from Stardom",
+      "creator": "Morgan Neville",
+      "year": 2013,
+      "url": "https://en.wikipedia.org/wiki/20_Feet_from_Stardom",
+      "why": "The backup singers behind famous songs.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Jazz",
+      "creator": "Ken Burns",
+      "year": 2001,
+      "url": "https://en.wikipedia.org/wiki/Jazz_(miniseries)",
+      "why": "A ten-part history of American jazz.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Summer of Soul",
+      "creator": "Questlove",
+      "year": 2021,
+      "url": "https://en.wikipedia.org/wiki/Summer_of_Soul",
+      "why": "The 1969 Harlem Cultural Festival.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Stop Making Sense",
+      "creator": "Jonathan Demme",
+      "year": 1984,
+      "url": "https://en.wikipedia.org/wiki/Stop_Making_Sense",
+      "why": "Talking Heads in concert.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The Wrecking Crew",
+      "creator": "Denny Tedesco",
+      "year": 2008,
+      "url": "https://en.wikipedia.org/wiki/The_Wrecking_Crew_(2008_film)",
+      "why": "The session musicians behind the hits.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Art of Fugue",
+      "creator": "Johann Sebastian Bach",
+      "year": 1750,
+      "url": "https://en.wikipedia.org/wiki/The_Art_of_Fugue",
+      "why": "Bach’s unfinished study in counterpoint.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Goldberg Variations",
+      "creator": "Johann Sebastian Bach",
+      "year": 1741,
+      "url": "https://en.wikipedia.org/wiki/Goldberg_Variations",
+      "why": "Thirty variations on a single bass line.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Mass in B minor",
+      "creator": "Johann Sebastian Bach",
+      "year": 1749,
+      "url": "https://en.wikipedia.org/wiki/Mass_in_B_minor",
+      "why": "Bach’s great choral summation.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Requiem",
+      "creator": "Wolfgang Amadeus Mozart",
+      "year": 1791,
+      "url": "https://en.wikipedia.org/wiki/Requiem_(Mozart)",
+      "why": "Mozart’s unfinished final work.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Symphony No. 9",
+      "creator": "Ludwig van Beethoven",
+      "year": 1824,
+      "url": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)",
+      "why": "The symphony with the “Ode to Joy”.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "The Rite of Spring",
+      "creator": "Igor Stravinsky",
+      "year": 1913,
+      "url": "https://en.wikipedia.org/wiki/The_Rite_of_Spring",
+      "why": "The ballet that caused a riot.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Kind of Blue",
+      "creator": "Miles Davis",
+      "year": 1959,
+      "url": "https://en.wikipedia.org/wiki/Kind_of_Blue",
+      "why": "The best-selling jazz album of all time.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "A Love Supreme",
+      "creator": "John Coltrane",
+      "year": 1965,
+      "url": "https://en.wikipedia.org/wiki/A_Love_Supreme",
+      "why": "A spiritual jazz suite in four parts.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Pet Sounds",
+      "creator": "The Beach Boys",
+      "year": 1966,
+      "url": "https://en.wikipedia.org/wiki/Pet_Sounds",
+      "why": "A landmark of studio-crafted pop.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Sgt. Pepper’s Lonely Hearts Club Band",
+      "creator": "The Beatles",
+      "year": 1967,
+      "url": "https://en.wikipedia.org/wiki/Sgt._Pepper%27s_Lonely_Hearts_Club_Band",
+      "why": "The album as a unified work of art.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "What’s Going On",
+      "creator": "Marvin Gaye",
+      "year": 1971,
+      "url": "https://en.wikipedia.org/wiki/What%27s_Going_On_(album)",
+      "why": "Soul music as social commentary.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "papers",
+      "type": "topic",
+      "title": "Blue",
+      "creator": "Joni Mitchell",
+      "year": 1971,
+      "url": "https://en.wikipedia.org/wiki/Blue_(Joni_Mitchell_album)",
+      "why": "A confessional singer-songwriter classic.",
+      "added": "2026-12-09"
     }
   ]
 }
