@@ -66,14 +66,14 @@ jobs:
         run: cp CNAME dist/CNAME
 
       - name: Upload build for security scanning
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: bookmaxxing-dist
           path: dist/
           retention-days: 1
 
       - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
@@ -105,7 +105,7 @@ jobs:
 
       - name: Download production build
         if: needs.build.result == 'success'
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v6
         with:
           name: bookmaxxing-dist
           path: dist/
@@ -116,7 +116,7 @@ jobs:
 
       - name: Upload security reports
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: bookmaxxing-security-reports
           path: |
@@ -127,7 +127,7 @@ jobs:
 
       - name: Upload SARIF to GitHub Code Scanning
         if: always() && github.event_name != 'pull_request' && hashFiles('security-report.sarif') != ''
-        uses: github/codeql-action/upload-sarif@v3
+        uses: github/codeql-action/upload-sarif@v4
         with:
           sarif_file: security-report.sarif
           category: bookmaxxing-security-auditor
