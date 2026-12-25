@@ -1578,3 +1578,52 @@ h2 .badge {
   background: #269b62;
   box-shadow: 0 0 0 3px rgb(38 155 98 / 12%);
 }
+
+
+/* ---------- Christmas snowfall ---------- */
+
+.snowfall {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  user-select: none;
+}
+
+@media (prefers-reduced-motion: reduce), print {
+  .snowfall {
+    display: none !important;
+  }
+}
+
+/* Christmas hat on the Bookmaxxing logo */
+
+.brand {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.brand-logo {
+  display: block;
+  width: 638px;
+  max-width: 100%;
+  height: auto;
+}
+
+.brand-hat {
+  position: absolute !important;
+  display: block !important;
+  width: 54px !important;
+  height: 54px !important;
+  max-width: none !important;
+  top: -24px;
+  left: -20px;
+  object-fit: contain;
+  transform: rotate(-15deg);
+  z-index: 10;
+  pointer-events: none;
+}

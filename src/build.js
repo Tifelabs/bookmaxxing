@@ -924,17 +924,20 @@ function build() {
     ? `<a class="donate-button" href="${escape(supportHref)}">Support</a>`
     : "";
 
-  const HOME_SCRIPTS = ["search.js", "support.js", "verse.js", "x.js"];
 
-  const scriptTags = list =>
-  [
-    ...(list === true ? HOME_SCRIPTS : list || []),
-    "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2",
-    "presence-config.js",
-    "presence.js"
-  ]
-    .map(file => `<script src="${escape(file)}" defer></script>`)
-    .join("\n  ");
+const HOME_SCRIPTS = ["search.js", "support.js", "verse.js", "x.js"];
+
+const scriptTags = list =>
+[
+  ...(list === true ? HOME_SCRIPTS : list || []),
+  "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2",
+  "presence-config.js",
+  "presence.js",
+  "snow.js"
+]
+  .map(file => `<script src="${escape(file)}" defer></script>`)
+  .join("\n  ");
+
 
   const head = (title, description, file, script) => `
   <meta charset="utf-8">
@@ -964,7 +967,11 @@ function build() {
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html"><img src="images/logo.webp" alt="${escape(site.title)}" width="628" height="73" decoding="async"></a>
+    <a class="brand" href="index.html">
+  <img class="brand-logo" src="images/logo.webp" alt="Bookmaxxing">
+  <img class="brand-hat" src="images/hat.png" alt="" aria-hidden="true">
+  </a>
+
       <nav class="main-nav" aria-label="Main navigation">
         <a href="index.html#contents">Subjects</a>
         ${xNavItem}
@@ -1153,13 +1160,15 @@ function build() {
 
   fs.writeFileSync(path.join(OUTPUT, "feed.xml"), renderFeed(site, recent));
 
+
   for (const file of [
-  "style.css",
-  "search.js",
-  "support.js",
-  "verse.js",
-  "x.js",
-  "presence.js"
+    "style.css",
+    "search.js",
+    "support.js",
+    "verse.js",
+    "x.js",
+    "presence.js",
+    "snow.js"
   ]) {
     fs.copyFileSync(path.join(__dirname, file), path.join(OUTPUT, file));
   }
