@@ -969,7 +969,6 @@ const scriptTags = list =>
     <div class="container header-inner">
     <a class="brand" href="index.html">
   <img class="brand-logo" src="images/logo.webp" alt="Bookmaxxing">
-  <img class="brand-hat" src="images/hat.png" alt="" aria-hidden="true">
   </a>
 
       <nav class="main-nav" aria-label="Main navigation">
