@@ -258,27 +258,47 @@ function renderDonate(site) {
     );
   }
 
-  if (site.eth) {
-    pills.push(
-      `<a class="donate-button donate-button--large" href="#wallet-eth" data-copy="${escape(site.eth)}" aria-label="Copy ETH address">Ξ ETH</a>`
-    );
-    wallets.push(`
-        <div class="wallet" id="wallet-eth">
-          <dt>ETH <span class="muted">on Ethereum</span></dt>
-          <dd><code>${escape(site.eth)}</code></dd>
-        </div>`);
-  }
+if (site.eth) {
+  pills.push(`
+    <a
+      class="donate-button donate-button--large donate-button--crypto"
+      href="#wallet-eth"
+      data-copy="${escape(site.eth)}"
+      aria-label="Copy ETH address"
+    >
+      <img
+        src="images/donations/ethereum.png"
+        alt=""
+        width="24"
+        height="24"
+        loading="lazy"
+        decoding="async"
+      >
+      <span>ETH</span>
+    </a>
+  `);
+}
 
-  if (site.usdc) {
-    pills.push(
-      `<a class="donate-button donate-button--large" href="#wallet-usdc" data-copy="${escape(site.usdc)}" aria-label="Copy USDC address on ${escape(site.usdcNetwork)}">$ USDC on ${escape(site.usdcNetwork)}</a>`
-    );
-    wallets.push(`
-        <div class="wallet" id="wallet-usdc">
-          <dt>USDC <span class="muted">on ${escape(site.usdcNetwork)}</span></dt>
-          <dd><code>${escape(site.usdc)}</code></dd>
-        </div>`);
-  }
+if (site.usdc) {
+  pills.push(`
+    <a
+      class="donate-button donate-button--large donate-button--crypto"
+      href="#wallet-usdc"
+      data-copy="${escape(site.usdc)}"
+      aria-label="Copy USDC address on ${escape(site.usdcNetwork)}"
+    >
+      <img
+        src="images/donations/usdc.png"
+        alt=""
+        width="24"
+        height="24"
+        loading="lazy"
+        decoding="async"
+      >
+      <span>USDC on ${escape(site.usdcNetwork)}</span>
+    </a>
+  `);
+}
 
   if (!pills.length) return "";
 
