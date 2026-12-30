@@ -463,6 +463,521 @@
       "url": "https://www.cooperhewitt.org/explore-design-across-the-united-states-of-america/",
       "why": "Discover objects that connect American communities, local histories, and the decisions designers make.",
       "added": "2026-11-26"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Places Journal",
+      "creator": "Places Journal",
+      "url": "https://placesjournal.org/",
+      "why": "Public scholarship on architecture, landscape, and urbanism.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Places Journal: 10 by 10",
+      "creator": "Places Journal",
+      "year": 2019,
+      "url": "https://placesjournal.org/article/places-journal-10-by-10/",
+      "why": "A guided tour of a decade’s best design writing.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Longform: Architecture",
+      "creator": "Longform",
+      "url": "https://longform.org/archive/tags/architecture",
+      "why": "Long articles on buildings and cities, collected from many publications.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Longform: Places Journal",
+      "creator": "Longform",
+      "url": "https://longform.org/archive/publications/places-journal",
+      "why": "Standout Places Journal essays in one list.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "article",
+      "title": "The best New Yorker articles on buildings, cities, and landscapes",
+      "creator": "Archinect",
+      "year": 2019,
+      "url": "https://archinect.com/news/article/105331734/the-best-new-yorker-articles-on-buildings-cities-and-landscapes",
+      "why": "A reading list from the magazine’s archive.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Dezeen",
+      "creator": "Dezeen",
+      "url": "https://www.dezeen.com/",
+      "why": "Daily architecture, interiors, and design news.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "The Architectural Review",
+      "creator": "Emap",
+      "url": "https://www.architectural-review.com/",
+      "why": "Criticism and essays on buildings, since 1896.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Architectural Record",
+      "creator": "McGraw Hill",
+      "url": "https://www.architecturalrecord.com/",
+      "why": "News and projects from the profession.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Metropolis",
+      "creator": "Metropolis",
+      "url": "https://metropolismag.com/",
+      "why": "Architecture and design in the urban context.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Archinect",
+      "creator": "Archinect",
+      "url": "https://archinect.com/",
+      "why": "News, jobs, and discussion for architects.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Archello",
+      "creator": "Archello",
+      "url": "https://archello.com/",
+      "why": "A large catalog of built projects and products.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Great Buildings",
+      "creator": "Great Buildings",
+      "url": "https://www.greatbuildings.com/",
+      "why": "A guide to notable buildings and the architects who made them.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "UNESCO World Heritage List",
+      "creator": "UNESCO",
+      "url": "https://whc.unesco.org/en/list/",
+      "why": "Places of outstanding universal value, with descriptions.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Historic American Buildings Survey",
+      "creator": "Library of Congress",
+      "url": "https://www.loc.gov/collections/historic-american-buildings-landscapes-and-engineering-records/",
+      "why": "Measured drawings and photographs of thousands of American buildings.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Canadian Centre for Architecture",
+      "creator": "CCA",
+      "url": "https://www.cca.qc.ca/en/",
+      "why": "An international research center and museum in Montréal.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Pritzker Architecture Prize",
+      "creator": "Hyatt Foundation",
+      "url": "https://www.pritzkerprize.com/",
+      "why": "Laureates, projects, and acceptance speeches.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Frank Lloyd Wright Foundation",
+      "creator": "FLW Foundation",
+      "url": "https://franklloydwright.org/",
+      "why": "Wright’s work, archives, and sites.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Fondation Le Corbusier",
+      "creator": "Fondation Le Corbusier",
+      "url": "https://www.fondationlecorbusier.fr/",
+      "why": "Archives and works of Le Corbusier.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Alvar Aalto Foundation",
+      "creator": "Alvar Aalto Foundation",
+      "url": "https://www.alvaraalto.fi/en/",
+      "why": "The work of the Finnish modernist.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Bauhaus Dessau Foundation",
+      "creator": "Stiftung Bauhaus Dessau",
+      "url": "https://www.bauhaus-dessau.de/en/",
+      "why": "The home of the Bauhaus and its legacy.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Sagrada Família",
+      "creator": "Fundació Junta Constructora",
+      "url": "https://sagradafamilia.org/en/",
+      "why": "The basilica Gaudí began, still under construction.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Strong Towns",
+      "creator": "Strong Towns",
+      "url": "https://www.strongtowns.org/",
+      "why": "Practical ideas for building financially resilient places.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Project for Public Spaces",
+      "creator": "PPS",
+      "url": "https://www.pps.org/",
+      "why": "How to make places that people love.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Congress for the New Urbanism",
+      "creator": "CNU",
+      "url": "https://www.cnu.org/",
+      "why": "Walkable, mixed-use urban design.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Places Journal Reading Lists",
+      "creator": "Places Journal",
+      "url": "https://placesjournal.org/reading-lists/",
+      "why": "Curated lists of essays by theme.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Design Observer",
+      "creator": "Design Observer",
+      "url": "https://designobserver.com/",
+      "why": "Essays and criticism on design and culture.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Core77",
+      "creator": "Core77",
+      "url": "https://www.core77.com/",
+      "why": "Industrial design news, discussion, and portfolios.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Eye on Design",
+      "creator": "AIGA",
+      "url": "https://eyeondesign.aiga.org/",
+      "why": "Graphic design stories and criticism.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "It’s Nice That",
+      "creator": "It’s Nice That",
+      "url": "https://www.itsnicethat.com/",
+      "why": "Creative work from around the world.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "AIGA",
+      "creator": "AIGA",
+      "url": "https://www.aiga.org/",
+      "why": "The professional association for design.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Cooper Hewitt",
+      "creator": "Smithsonian",
+      "url": "https://www.cooperhewitt.org/",
+      "why": "The Smithsonian’s design museum, with an online collection.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Victoria and Albert Museum",
+      "creator": "V&A",
+      "url": "https://www.vam.ac.uk/",
+      "why": "The world’s leading museum of art, design, and performance.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Design Museum",
+      "creator": "Design Museum",
+      "url": "https://designmuseum.org/",
+      "why": "A London museum of contemporary design.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Ten principles for good design",
+      "creator": "Dieter Rams",
+      "year": 1970,
+      "url": "https://www.vitsoe.com/gb/about/good-design",
+      "why": "The ten principles, with examples from Vitsœ.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Eames Office",
+      "creator": "Eames Office",
+      "url": "https://www.eamesoffice.com/",
+      "why": "The work and philosophy of Charles and Ray Eames.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Edward Tufte",
+      "creator": "Edward Tufte",
+      "url": "https://www.edwardtufte.com/",
+      "why": "Essays and books on information design.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Magic Ink: Information Software and the Graphical Interface",
+      "creator": "Bret Victor",
+      "year": 2006,
+      "url": "http://worrydream.com/MagicInk/",
+      "why": "A manifesto for information-first software design.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Hackers and Painters",
+      "creator": "Paul Graham",
+      "year": 2003,
+      "url": "https://paulgraham.com/hp.html",
+      "why": "Why making software is closer to painting than science.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Taste for Makers",
+      "creator": "Paul Graham",
+      "year": 2002,
+      "url": "https://paulgraham.com/taste.html",
+      "why": "What good design has in common.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "10 Usability Heuristics for User Interface Design",
+      "creator": "Jakob Nielsen",
+      "year": 1994,
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "why": "The classic checklist for usable interfaces.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Nielsen Norman Group Articles",
+      "creator": "NN/g",
+      "url": "https://www.nngroup.com/articles/",
+      "why": "Research-based articles on user experience.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Practical Typography",
+      "creator": "Matthew Butterick",
+      "url": "https://practicaltypography.com/",
+      "why": "A free, opinionated guide to typography.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "A List Apart",
+      "creator": "A Book Apart",
+      "url": "https://alistapart.com/",
+      "why": "Articles for people who make websites.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Smashing Magazine",
+      "creator": "Smashing Media",
+      "url": "https://www.smashingmagazine.com/",
+      "why": "Web design and development resources.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Human Interface Guidelines",
+      "creator": "Apple",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/",
+      "why": "Apple’s guide to designing for its platforms.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "IDEO Design Kit",
+      "creator": "IDEO.org",
+      "url": "https://www.designkit.org/",
+      "why": "Free methods for human-centered design.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Stanford d.school",
+      "creator": "Stanford",
+      "url": "https://dschool.stanford.edu/",
+      "why": "Resources on design thinking.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Useful Work versus Useless Toil",
+      "creator": "William Morris",
+      "year": 1884,
+      "url": "https://www.marxists.org/archive/morris/works/1884/useful.htm",
+      "why": "Morris on why the making of things should give pleasure.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "99% Invisible",
+      "creator": "Roman Mars",
+      "url": "https://99percentinvisible.org/",
+      "why": "Short stories about the design hidden in everyday things.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Design Matters",
+      "creator": "Debbie Millman",
+      "url": "https://www.designmattersmedia.com/",
+      "why": "Interviews with creative people about their work.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Not Just Bikes",
+      "creator": "Jason Slaughter",
+      "url": "https://www.youtube.com/@NotJustBikes",
+      "why": "Urban design lessons from the Netherlands.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "City Beautiful",
+      "creator": "City Beautiful",
+      "url": "https://www.youtube.com/@CityBeautiful",
+      "why": "Short films on urbanism and architecture.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Abstract: The Art of Design",
+      "creator": "Netflix",
+      "url": "https://www.netflix.com/title/80057883",
+      "why": "Designers across fields on how they work.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Helvetica",
+      "creator": "Gary Hustwit",
+      "year": 2007,
+      "url": "https://www.hustwit.com/helvetica",
+      "why": "A film about one typeface and design culture.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Objectified",
+      "creator": "Gary Hustwit",
+      "year": 2009,
+      "url": "https://www.hustwit.com/objectified",
+      "why": "A film about the design of everyday objects.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Urbanized",
+      "creator": "Gary Hustwit",
+      "year": 2011,
+      "url": "https://www.hustwit.com/urbanized",
+      "why": "A film about the design of cities.",
+      "added": "2026-12-09"
     }
   ]
 }

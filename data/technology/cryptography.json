@@ -13,7 +13,8 @@
       "creator": "Simon Singh",
       "year": 1999,
       "url": "https://en.wikipedia.org/wiki/The_Code_Book",
-      "why": "The history of secret writing, from Caesar to quantum."
+      "why": "The history of secret writing, from Caesar to quantum.",
+      "added": "2026-12-03"
     },
     {
       "section": "reading",
@@ -21,7 +22,8 @@
       "title": "Schneier on Security",
       "creator": "Bruce Schneier",
       "url": "https://www.schneier.com/",
-      "why": "The best-known writer on security and its trade-offs."
+      "why": "The best-known writer on security and its trade-offs.",
+      "added": "2026-11-22"
     },
     {
       "section": "reading",
@@ -30,7 +32,8 @@
       "creator": "Auguste Kerckhoffs",
       "year": 1883,
       "url": "https://en.wikipedia.org/wiki/Kerckhoffs%27s_principle",
-      "why": "A system should stay secure even if everything but the key is public."
+      "why": "A system should stay secure even if everything but the key is public.",
+      "added": "2026-11-10"
     },
     {
       "section": "papers",
@@ -39,7 +42,8 @@
       "creator": "Diffie and Hellman",
       "year": 1976,
       "url": "https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange",
-      "why": "How two strangers can agree on a secret in public."
+      "why": "How two strangers can agree on a secret in public.",
+      "added": "2026-10-29"
     },
     {
       "section": "papers",
@@ -48,7 +52,8 @@
       "creator": "Rivest, Shamir, Adleman",
       "year": 1978,
       "url": "https://en.wikipedia.org/wiki/RSA_(cryptosystem)",
-      "why": "The RSA algorithm."
+      "why": "The RSA algorithm.",
+      "added": "2026-10-17"
     },
     {
       "section": "papers",
@@ -57,7 +62,8 @@
       "creator": "Satoshi Nakamoto",
       "year": 2008,
       "url": "https://bitcoin.org/bitcoin.pdf",
-      "why": "Nine pages that combine hashing, signatures, and incentives."
+      "why": "Nine pages that combine hashing, signatures, and incentives.",
+      "added": "2026-10-05"
     },
     {
       "section": "watch",
@@ -65,7 +71,8 @@
       "title": "The Cryptopals Crypto Challenges",
       "creator": "Matasano Security",
       "url": "https://cryptopals.com/",
-      "why": "Learn by breaking real systems, one exercise at a time."
+      "why": "Learn by breaking real systems, one exercise at a time.",
+      "added": "2026-09-23"
     },
     {
       "section": "books",

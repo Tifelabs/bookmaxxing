@@ -71,6 +71,733 @@
       "url": "https://en.wikipedia.org/wiki/Lindy_effect",
       "why": "The longer an idea has survived, the longer you can expect it to last.",
       "added": "2026-11-03"
+    },
+
+     {
+      "section": "reading",
+      "type": "site",
+      "title": "Atlas Obscura",
+      "creator": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/",
+      "why": "A guide to the world’s unusual places and stories.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Damn Interesting",
+      "creator": "Alan Bellows",
+      "url": "https://www.damninteresting.com/",
+      "why": "Long, well-researched stories about strange events.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Futility Closet",
+      "creator": "Greg Ross",
+      "url": "https://www.futilitycloset.com/",
+      "why": "Odd facts, puzzles, and curiosities from history.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Public Domain Review",
+      "creator": "Open Knowledge Foundation",
+      "url": "https://publicdomainreview.org/",
+      "why": "Odd and wonderful works from the public domain.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Open Culture",
+      "creator": "Dan Colman",
+      "url": "https://www.openculture.com/",
+      "why": "Free cultural and educational media.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Kottke.org",
+      "creator": "Jason Kottke",
+      "url": "https://kottke.org/",
+      "why": "Links to interesting things since 1998.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Boing Boing",
+      "creator": "Boing Boing",
+      "url": "https://boingboing.net/",
+      "why": "A directory of wonderful things.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Messy Nessy Chic",
+      "creator": "Vanessa Pappas",
+      "url": "https://www.messynessychic.com/",
+      "why": "Forgotten places, odd history, and vintage oddities.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Today I Found Out",
+      "creator": "Daven Hiskey",
+      "url": "https://www.todayifoundout.com/",
+      "why": "Short articles on surprising facts.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Mental Floss",
+      "creator": "Mental Floss",
+      "url": "https://www.mentalfloss.com/",
+      "why": "Surprising facts and stories.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Smithsonian Magazine",
+      "creator": "Smithsonian Institution",
+      "url": "https://www.smithsonianmag.com/",
+      "why": "History, science, and culture, with a love of the odd.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Nautilus",
+      "creator": "Nautilus",
+      "url": "https://nautil.us/",
+      "why": "Science stories told through ideas and connections.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Cabinet",
+      "creator": "Cabinet Magazine",
+      "url": "https://www.cabinetmagazine.org/",
+      "why": "A quarterly of art, culture, and the curious.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Longreads",
+      "creator": "Longreads",
+      "url": "https://longreads.com/",
+      "why": "The best long-form stories on the web.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Longform",
+      "creator": "Longform",
+      "url": "https://longform.org/",
+      "why": "Long articles from many magazines, curated daily.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Museum of Hoaxes",
+      "creator": "Alex Boese",
+      "url": "http://hoaxes.org/",
+      "why": "A history of pranks, hoaxes, and fakes.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Weird Universe",
+      "creator": "Weird Universe",
+      "url": "https://www.weirduniverse.net/",
+      "why": "Strange news and forgotten oddities.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Snopes",
+      "creator": "Snopes Media Group",
+      "url": "https://www.snopes.com/",
+      "why": "Fact-checking of rumors and legends.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Skeptoid",
+      "creator": "Brian Dunning",
+      "url": "https://skeptoid.com/",
+      "why": "Critical looks at strange claims and mysteries.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Improbable Research",
+      "creator": "Marc Abrahams",
+      "url": "https://www.improbable.com/",
+      "why": "Research that makes you laugh, then think; home of the Ig Nobel Prizes.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Museum of Jurassic Technology",
+      "creator": "David Wilson",
+      "url": "https://mjt.org/",
+      "why": "A Los Angeles museum of the strange and the uncertain.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Mütter Museum",
+      "creator": "College of Physicians of Philadelphia",
+      "url": "https://muttermuseum.org/",
+      "why": "A museum of medical oddities and history.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Lapham’s Quarterly",
+      "creator": "Lapham’s Quarterly",
+      "url": "https://www.laphamsquarterly.org/",
+      "why": "History through primary sources, by theme.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Prelinger Archives",
+      "creator": "Rick Prelinger",
+      "url": "https://archive.org/details/prelinger",
+      "why": "Thousands of free ephemeral films.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Library of Babel",
+      "creator": "Jonathan Basile",
+      "url": "https://libraryofbabel.info/",
+      "why": "A website containing every possible page of text, after Borges.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Antikythera Mechanism Research Project",
+      "creator": "AMRP",
+      "url": "https://www.antikythera-mechanism.gr/",
+      "why": "The researchers who reconstructed the ancient device.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Voyager Golden Record",
+      "creator": "NASA JPL",
+      "url": "https://voyager.jpl.nasa.gov/golden-record/",
+      "why": "The sounds and images of Earth sent into space.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Long Now Foundation",
+      "creator": "Long Now",
+      "url": "https://longnow.org/",
+      "why": "A foundation for thinking over ten thousand years.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Clock of the Long Now",
+      "creator": "Long Now",
+      "url": "https://longnow.org/clock/",
+      "why": "A clock built to run for 10,000 years.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Svalbard Global Seed Vault",
+      "creator": "Norwegian Government",
+      "url": "https://www.seedvault.no/",
+      "why": "An Arctic backup of the world’s crop seeds.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Pitch Drop Experiment",
+      "creator": "University of Queensland",
+      "url": "https://smp.uq.edu.au/content/pitch-drop-experiment",
+      "why": "The world’s longest-running lab experiment.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Nazca Lines and Pampas de Jumana",
+      "creator": "UNESCO",
+      "url": "https://whc.unesco.org/en/list/700",
+      "why": "The giant desert geoglyphs of Peru.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Rapa Nui National Park",
+      "creator": "UNESCO",
+      "url": "https://whc.unesco.org/en/list/715",
+      "why": "The moai and ceremonial sites of Easter Island.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Göbekli Tepe",
+      "creator": "UNESCO",
+      "url": "https://whc.unesco.org/en/list/1572",
+      "why": "Monumental temples older than farming.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Stonehenge",
+      "creator": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/",
+      "why": "The history and mystery of the stone circle.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Çatalhöyük",
+      "creator": "Çatalhöyük Research Project",
+      "url": "http://www.catalhoyuk.com/",
+      "why": "A Neolithic town in Anatolia, with its archive.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Digital Bodleian",
+      "creator": "Bodleian Libraries",
+      "url": "https://digital.bodleian.ox.ac.uk/",
+      "why": "Medieval manuscripts and rare books, free to browse.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "The Dead Sea Scrolls Digital Library",
+      "creator": "Israel Antiquities Authority",
+      "url": "https://www.deadseascrolls.org.il/",
+      "why": "High-resolution images of the scrolls.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "The Rosetta Stone",
+      "creator": "British Museum",
+      "url": "https://www.britishmuseum.org/collection/object/Y_EA24",
+      "why": "The key to reading Egyptian hieroglyphs.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "The Gutenberg Bible",
+      "creator": "British Library",
+      "url": "https://www.bl.uk/collection-items/gutenberg-bible",
+      "why": "The first major book printed with movable type in Europe.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "The Diamond Sutra",
+      "creator": "British Library",
+      "url": "https://www.bl.uk/collection-items/the-diamond-sutra",
+      "why": "The oldest dated printed book.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "The Waldseemüller Map",
+      "creator": "Library of Congress",
+      "url": "https://www.loc.gov/item/2003626426/",
+      "why": "The first map to use the name “America”.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "The Relativity of Wrong",
+      "creator": "Isaac Asimov",
+      "year": 1989,
+      "url": "https://hermiene.net/essays-trans/relativity_of_wrong.html",
+      "why": "Why a wrong theory can be less wrong than another.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "The Bus Ticket Theory of Genius",
+      "creator": "Paul Graham",
+      "year": 2019,
+      "url": "https://paulgraham.com/genius.html",
+      "why": "Why obsession leads to great work.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "How to Stop Worrying and Learn to Love the Internet",
+      "creator": "Douglas Adams",
+      "year": 1999,
+      "url": "http://www.douglasadams.com/dna/19990901-00-a.html",
+      "why": "Adams on new technologies, in 1999.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "Carl Sagan’s Baloney Detection Kit",
+      "creator": "Carl Sagan",
+      "year": 1995,
+      "url": "https://www.openculture.com/2016/09/carl-sagans-baloney-detection-kit.html",
+      "why": "Tools for thinking skeptically about claims.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Thing Explainer",
+      "creator": "Randall Munroe",
+      "url": "https://xkcd.com/thing-explainer/",
+      "why": "Complicated things explained in the thousand most common words.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Antikythera mechanism",
+      "year": -100,
+      "url": "https://www.britannica.com/topic/Antikythera-mechanism",
+      "why": "An ancient geared device for predicting the heavens.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The Voynich manuscript",
+      "year": 1400,
+      "url": "https://www.britannica.com/topic/Voynich-manuscript",
+      "why": "An illustrated book in a script no one can read.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Stonehenge",
+      "year": -3000,
+      "url": "https://www.britannica.com/topic/Stonehenge",
+      "why": "A prehistoric circle of standing stones.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The Phaistos disk",
+      "year": -1700,
+      "url": "https://www.britannica.com/topic/Phaistos-disk",
+      "why": "A clay disc stamped with undeciphered symbols.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The Tunguska event",
+      "year": 1908,
+      "url": "https://www.britannica.com/event/Tunguska-event",
+      "why": "A mysterious explosion over Siberia.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Easter Island",
+      "year": 1250,
+      "url": "https://www.britannica.com/place/Easter-Island",
+      "why": "The island of the moai.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The Nazca Lines",
+      "year": -500,
+      "url": "https://www.britannica.com/place/Nazca-Lines",
+      "why": "Giant figures etched in the Peruvian desert.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The Dead Sea Scrolls",
+      "year": -200,
+      "url": "https://www.britannica.com/topic/Dead-Sea-Scrolls",
+      "why": "Ancient manuscripts found in desert caves.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Atlantis",
+      "creator": "Plato",
+      "year": -360,
+      "url": "https://www.britannica.com/place/Atlantis-legendary-island",
+      "why": "Plato’s lost island civilization.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The Bermuda Triangle",
+      "year": 1964,
+      "url": "https://www.britannica.com/place/Bermuda-Triangle",
+      "why": "A stretch of ocean with a spooky reputation.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The Loch Ness monster",
+      "year": 1933,
+      "url": "https://www.britannica.com/topic/Loch-Ness-monster",
+      "why": "Scotland’s most famous cryptid.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Piltdown man",
+      "year": 1912,
+      "url": "https://www.britannica.com/topic/Piltdown-Man",
+      "why": "A fossil hoax that fooled scientists for 40 years.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The Mary Celeste",
+      "year": 1872,
+      "url": "https://www.britannica.com/topic/Mary-Celeste",
+      "why": "A ship found afloat with no one aboard.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Lascaux",
+      "year": -17000,
+      "url": "https://www.britannica.com/place/Lascaux-Grotto",
+      "why": "Paleolithic cave paintings in France.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Göbekli Tepe",
+      "year": -9500,
+      "url": "https://www.britannica.com/place/Gobekli-Tepe",
+      "why": "Temples built before agriculture.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The Library of Alexandria",
+      "year": -285,
+      "url": "https://www.britannica.com/topic/Library-of-Alexandria",
+      "why": "The great library of the ancient world.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Greek fire",
+      "year": 672,
+      "url": "https://www.britannica.com/technology/Greek-fire",
+      "why": "A Byzantine incendiary weapon whose recipe was lost.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Damascus steel",
+      "year": 300,
+      "url": "https://www.britannica.com/technology/Damascus-steel",
+      "why": "Legendary patterned blades.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "The Analytical Engine",
+      "creator": "Charles Babbage",
+      "year": 1837,
+      "url": "https://www.britannica.com/technology/Analytical-Engine",
+      "why": "A design for the first general-purpose computer.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "topic",
+      "title": "Ball lightning",
+      "year": 1638,
+      "url": "https://www.britannica.com/science/ball-lightning",
+      "why": "Glowing spheres reported in thunderstorms.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "The Memory Palace",
+      "creator": "Nate DiMeo",
+      "url": "https://thememorypalace.us/",
+      "why": "Short, beautiful stories from history.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Decoder Ring",
+      "creator": "Willa Paskin",
+      "url": "https://www.slate.com/podcasts/decoder-ring",
+      "why": "Investigations into cultural mysteries.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Lore",
+      "creator": "Aaron Mahnke",
+      "url": "https://www.lorepodcast.com/",
+      "why": "The true stories behind legends and superstitions.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Everything Everywhere Daily",
+      "creator": "Gary Arndt",
+      "url": "https://everything-everywhere.com/",
+      "why": "A daily look at history, science, and geography.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Futility Closet Podcast",
+      "creator": "Greg Ross",
+      "url": "https://www.futilitycloset.com/podcast/",
+      "why": "Odd stories from history, read aloud.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Imaginary Worlds",
+      "creator": "Eric Molinsky",
+      "url": "https://www.imaginaryworldspodcast.org/",
+      "why": "The worlds of science fiction and fantasy.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "podcast",
+      "title": "Ologies",
+      "creator": "Alie Ward",
+      "url": "https://www.alieward.com/ologies",
+      "why": "Interviews with experts in every -ology.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Vsauce",
+      "creator": "Michael Stevens",
+      "url": "https://www.youtube.com/@Vsauce",
+      "why": "Curious questions about the universe.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "CGP Grey",
+      "creator": "CGP Grey",
+      "url": "https://www.youtube.com/@CGPGrey",
+      "why": "Short explainers on how the world works.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Half as Interesting",
+      "creator": "Sam Denby",
+      "url": "https://www.youtube.com/@halfasinteresting",
+      "why": "Short stories about odd things in the world.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Vi Hart",
+      "creator": "Vi Hart",
+      "url": "https://www.youtube.com/@Vihart",
+      "why": "Playful videos about math and doodling.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Jacob Geller",
+      "creator": "Jacob Geller",
+      "url": "https://www.youtube.com/@JacobGeller",
+      "why": "Video essays on art, games, and ideas.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Tom Scott",
+      "creator": "Tom Scott",
+      "url": "https://www.youtube.com/@TomScottGo",
+      "why": "Short, clear explainers on how things work.",
+      "added": "2026-12-09"
     }
   ]
 }

@@ -457,6 +457,386 @@
       "url": "https://smarthistory.org/curated-guide/understanding-museums/",
       "why": "Ask how museums shape meaning, build collections, and confront questions of ownership and restitution.",
       "added": "2026-11-17"
+    },
+    {
+      "section": "books",
+      "type": "book",
+      "title": "The Notebooks of Leonardo da Vinci",
+      "creator": "Leonardo da Vinci",
+      "year": 1500,
+      "url": "https://www.gutenberg.org/ebooks/5000",
+      "why": "Leonardo’s own notes on art, science, and nature.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "essay",
+      "title": "The Work of Art in the Age of Mechanical Reproduction",
+      "creator": "Walter Benjamin",
+      "year": 1935,
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/benjamin.htm",
+      "why": "What changes when art can be copied endlessly.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Smarthistory",
+      "creator": "Khan Academy and partners",
+      "url": "https://smarthistory.org/",
+      "why": "Free essays and videos on art history, written by scholars.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Art Story",
+      "creator": "The Art Story",
+      "url": "https://www.theartstory.org/",
+      "why": "Guides to movements, artists, and ideas in modern art.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "WikiArt",
+      "creator": "WikiArt",
+      "url": "https://www.wikiart.org/",
+      "why": "A large visual encyclopedia of paintings by artist and movement.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Rijksstudio",
+      "creator": "Rijksmuseum",
+      "url": "https://www.rijksmuseum.nl/en/rijksstudio",
+      "why": "High-resolution Dutch masters, free to download.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "National Gallery of Art Open Access",
+      "creator": "National Gallery of Art",
+      "url": "https://www.nga.gov/open-access-images.html",
+      "why": "Free images of works in the public domain.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Cleveland Museum of Art Open Access",
+      "creator": "Cleveland Museum of Art",
+      "url": "https://openaccess.clevelandart.org/",
+      "why": "Over 60,000 images under a public-domain license.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Yale Center for British Art Collections",
+      "creator": "Yale Center for British Art",
+      "url": "https://collections.britishart.yale.edu/",
+      "why": "Free access to a major British collection.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Getty Open Content Program",
+      "creator": "J. Paul Getty Trust",
+      "url": "https://www.getty.edu/projects/open-content-program/",
+      "why": "Free images, data, and publications.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Musée d’Orsay",
+      "creator": "Musée d’Orsay",
+      "url": "https://www.musee-orsay.fr/en",
+      "why": "Impressionist and post-impressionist masterpieces.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Museo del Prado",
+      "creator": "Museo del Prado",
+      "url": "https://www.museodelprado.es/en",
+      "why": "A great collection of Spanish and European painting.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Uffizi Galleries",
+      "creator": "Gallerie degli Uffizi",
+      "url": "https://www.uffizi.it/en",
+      "why": "The home of the Italian Renaissance.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Vatican Museums",
+      "creator": "Vatican",
+      "url": "https://www.museivaticani.va/",
+      "why": "The Sistine Chapel, Raphael Rooms, and more.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "MoMA Collection",
+      "creator": "Museum of Modern Art",
+      "url": "https://www.moma.org/collection/",
+      "why": "A leading collection of modern and contemporary art.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Tate Art",
+      "creator": "Tate",
+      "url": "https://www.tate.org.uk/art",
+      "why": "British and international modern art, with essays.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Guggenheim",
+      "creator": "Guggenheim Foundation",
+      "url": "https://www.guggenheim.org/",
+      "why": "Modern and contemporary art, with free artwork pages.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "SFMOMA",
+      "creator": "San Francisco Museum of Modern Art",
+      "url": "https://www.sfmoma.org/",
+      "why": "Art, essays, and a rich online archive.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Whitney Museum of American Art",
+      "creator": "Whitney Museum",
+      "url": "https://whitney.org/",
+      "why": "American art of the twentieth and twenty-first centuries.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "National Gallery of Canada",
+      "creator": "National Gallery of Canada",
+      "url": "https://www.gallery.ca/",
+      "why": "The national collection of Canadian and international art.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Art Gallery of Ontario",
+      "creator": "AGO",
+      "url": "https://ago.ca/",
+      "why": "A major Canadian art museum in Toronto.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Art Gallery of Alberta",
+      "creator": "AGA",
+      "url": "https://youraga.ca/",
+      "why": "Contemporary art in Edmonton.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Canadian Art",
+      "creator": "Canadian Art Foundation",
+      "url": "https://canadianart.ca/",
+      "why": "Writing on art in Canada.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Frieze",
+      "creator": "Frieze",
+      "url": "https://www.frieze.com/",
+      "why": "Contemporary art criticism.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Hyperallergic",
+      "creator": "Hyperallergic Media",
+      "url": "https://hyperallergic.com/",
+      "why": "Art news, criticism, and commentary.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "ARTnews",
+      "creator": "Penske Media",
+      "url": "https://www.artnews.com/",
+      "why": "The oldest art magazine in the world.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "The Art Newspaper",
+      "creator": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/",
+      "why": "News from the international art world.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Apollo",
+      "creator": "Apollo Magazine",
+      "url": "https://www.apollo-magazine.com/",
+      "why": "Art history and criticism.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Artnet News",
+      "creator": "Artnet",
+      "url": "https://news.artnet.com/",
+      "why": "Art market and art world reporting.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Artsy",
+      "creator": "Artsy",
+      "url": "https://www.artsy.net/",
+      "why": "A guide to contemporary art by artist, gallery, and fair.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Colossal",
+      "creator": "Colossal",
+      "url": "https://www.thisiscolossal.com/",
+      "why": "A daily look at art, design, and craft.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Art21",
+      "creator": "Art21",
+      "url": "https://art21.org/",
+      "why": "Films and essays about contemporary artists.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Wikimedia Commons: Featured Pictures",
+      "creator": "Wikimedia",
+      "url": "https://commons.wikimedia.org/wiki/Commons:Featured_pictures",
+      "why": "High-quality free images, including artworks.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Drawabox",
+      "creator": "Uncomfortable",
+      "url": "https://drawabox.com/",
+      "why": "A free, rigorous course in drawing.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Ctrl+Paint",
+      "creator": "Matt Kohr",
+      "url": "https://www.ctrlpaint.com/",
+      "why": "Free digital painting lessons.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Proko",
+      "creator": "Stan Prokopenko",
+      "url": "https://www.youtube.com/@ProkoTV",
+      "why": "Figure drawing and anatomy for artists.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "The Art Assignment",
+      "creator": "PBS Digital Studios",
+      "url": "https://www.youtube.com/@theartassignment",
+      "why": "Short films and assignments on art ideas.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Great Art Explained",
+      "creator": "James Payne",
+      "url": "https://www.youtube.com/@GreatArtExplained",
+      "why": "Close readings of famous paintings.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Art History",
+      "creator": "Khan Academy",
+      "url": "https://www.khanacademy.org/humanities/art-history",
+      "why": "Free lessons across eras and regions.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Modern Art & Ideas",
+      "creator": "Museum of Modern Art",
+      "url": "https://www.coursera.org/learn/modern-art-ideas",
+      "why": "A free MoMA course on how artists work.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Roman Architecture",
+      "creator": "Diana Kleiner, Yale",
+      "url": "https://oyc.yale.edu/history-art/hsar-252",
+      "why": "A full Yale course on Roman building and art.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Waldemar Januszczak: Renaissance Revolution",
+      "creator": "Waldemar Januszczak",
+      "url": "https://www.imdb.com/name/nm1228403/",
+      "why": "A critic’s documentaries on art history.",
+      "added": "2026-12-09"
     }
   ]
 }

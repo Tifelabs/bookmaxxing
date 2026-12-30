@@ -765,6 +765,196 @@
       "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/",
       "why": "MIT’s intro linguistics course.",
       "added": "2026-12-09"
+    },
+
+     {
+      "section": "reading",
+      "type": "podcast",
+      "title": "Lingthusiasm",
+      "creator": "Gretchen McCulloch and Lauren Gawne",
+      "url": "https://lingthusiasm.com/",
+      "why": "A podcast that is enthusiastic about linguistics.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Glossa",
+      "creator": "Open Library of Humanities",
+      "url": "https://www.glossa-journal.org/",
+      "why": "An open-access journal of general linguistics.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Atlas of North American English",
+      "creator": "William Labov and others",
+      "url": "https://www.ling.upenn.edu/phono_atlas/",
+      "why": "Maps and recordings of American accents.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Dictionary of American Regional English",
+      "creator": "University of Wisconsin",
+      "url": "https://dare.wisc.edu/",
+      "why": "American dialects by region.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Linguistic Atlas Projects",
+      "creator": "University of Georgia",
+      "url": "https://www.lap.uga.edu/",
+      "why": "Dialect surveys of the United States.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "tool",
+      "title": "Merriam-Webster Time Traveler",
+      "creator": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/time-traveler",
+      "why": "See which words entered English in a given year.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Cambridge Dictionary Blog",
+      "creator": "Cambridge University Press",
+      "url": "https://dictionaryblog.cambridge.org/",
+      "why": "Notes on new words and how English is used.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Noam Chomsky",
+      "creator": "Noam Chomsky",
+      "url": "https://chomsky.info/",
+      "why": "Writings, talks, and archives.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Steven Pinker",
+      "creator": "Steven Pinker",
+      "url": "https://stevenpinker.com/",
+      "why": "Articles and lectures on language and mind.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Living Tongues Institute",
+      "creator": "Living Tongues",
+      "url": "https://livingtongues.org/",
+      "why": "Documenting endangered languages.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "FirstVoices",
+      "creator": "First Peoples’ Cultural Council",
+      "url": "https://www.firstvoices.com/",
+      "why": "Indigenous language archives from British Columbia.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "PHOIBLE",
+      "creator": "Max Planck Institute",
+      "url": "https://phoible.org/",
+      "why": "The sound inventories of the world’s languages.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "Grambank",
+      "creator": "Max Planck Institute",
+      "url": "https://grambank.clld.org/",
+      "why": "Grammar features of the world’s languages.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "Universal Dependencies",
+      "creator": "UD community",
+      "url": "https://universaldependencies.org/",
+      "why": "Consistent grammar annotation across many languages.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Common Voice",
+      "creator": "Mozilla",
+      "url": "https://commonvoice.mozilla.org/",
+      "why": "An open dataset of voices in many languages.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Linguistic Data Consortium",
+      "creator": "University of Pennsylvania",
+      "url": "https://www.ldc.upenn.edu/",
+      "why": "Datasets for language research.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Strong Language",
+      "creator": "Stan Carey and others",
+      "url": "https://stronglang.wordpress.com/",
+      "why": "Writing on swearing and expressive language.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Sounds of Speech",
+      "creator": "University of Iowa",
+      "url": "https://soundsofspeech.uiowa.edu/",
+      "why": "Animations of how speech sounds are made.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Accents and Dialects",
+      "creator": "British Library",
+      "url": "https://sounds.bl.uk/Accents-and-dialects",
+      "why": "Recordings of British speech.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "BBC Voices",
+      "creator": "BBC",
+      "url": "https://www.bbc.co.uk/voices/",
+      "why": "The sounds of British English.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "SIL International Resources",
+      "creator": "SIL",
+      "url": "https://www.sil.org/resources",
+      "why": "Tools and data for language documentation.",
+      "added": "2026-12-09"
     }
   ]
 }

@@ -463,6 +463,527 @@
       "url": "https://www.nfb.ca/film/begone_dull_care/",
       "why": "Colors and shapes painted directly onto film dance to the Oscar Peterson Trio. Check regional streaming availability.",
       "added": "2026-11-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Magnum Photos",
+      "creator": "Magnum",
+      "url": "https://www.magnumphotos.com/",
+      "why": "The archive of one of the great photography cooperatives.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Criterion Collection: Current",
+      "creator": "Criterion",
+      "url": "https://www.criterion.com/current",
+      "why": "Essays, interviews, and notes on landmark films.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Criterion Channel",
+      "creator": "Criterion",
+      "url": "https://www.criterionchannel.com/",
+      "why": "A streaming library of classic and contemporary cinema.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Senses of Cinema",
+      "creator": "Senses of Cinema",
+      "url": "https://www.sensesofcinema.com/",
+      "why": "An online journal of cinema studies and criticism.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Film Comment",
+      "creator": "Film at Lincoln Center",
+      "url": "https://www.filmcomment.com/",
+      "why": "Criticism and features from a long-running film magazine.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Sight and Sound",
+      "creator": "British Film Institute",
+      "url": "https://www.bfi.org.uk/sight-and-sound",
+      "why": "The BFI’s magazine, home of the decennial greatest-films poll.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Mubi Notebook",
+      "creator": "Mubi",
+      "url": "https://mubi.com/en/notebook",
+      "why": "Essays and reviews on cinema.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "David Bordwell’s Website on Cinema",
+      "creator": "David Bordwell",
+      "url": "https://www.davidbordwell.net/",
+      "why": "A leading film scholar on how movies work.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Jonathan Rosenbaum",
+      "creator": "Jonathan Rosenbaum",
+      "url": "https://www.jonathanrosenbaum.net/",
+      "why": "Essays and reviews by a veteran critic.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Cinephilia & Beyond",
+      "creator": "Cinephilia & Beyond",
+      "url": "https://cinephiliabeyond.org/",
+      "why": "Deep dives into films and filmmakers.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Film Studies for Free",
+      "creator": "Catherine Grant",
+      "url": "https://filmstudiesforfree.blogspot.com/",
+      "why": "Free links to film scholarship and videos.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Letterboxd",
+      "creator": "Letterboxd",
+      "url": "https://letterboxd.com/",
+      "why": "A social network for film lovers, with lists and reviews.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "database",
+      "title": "IMDb",
+      "creator": "IMDb",
+      "url": "https://www.imdb.com/",
+      "why": "The largest database of films, shows, and people.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "National Film Registry",
+      "creator": "Library of Congress",
+      "url": "https://www.loc.gov/programs/national-film-preservation-board/film-registry/",
+      "why": "Films chosen for preservation, with essays.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "National Film Board of Canada",
+      "creator": "NFB",
+      "url": "https://www.nfb.ca/",
+      "why": "Free documentaries and animations from Canada.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "British Film Institute",
+      "creator": "BFI",
+      "url": "https://www.bfi.org.uk/",
+      "why": "Film culture, archive, and education.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "American Film Institute",
+      "creator": "AFI",
+      "url": "https://www.afi.com/",
+      "why": "Lists, awards, and education in American film.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "TIFF",
+      "creator": "Toronto International Film Festival",
+      "url": "https://tiff.net/",
+      "why": "Programs and writing from a leading festival.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Film Foundation",
+      "creator": "Martin Scorsese and others",
+      "url": "https://www.film-foundation.org/",
+      "why": "Dedicated to the preservation of film.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Internet Archive: Feature Films",
+      "creator": "Internet Archive",
+      "url": "https://archive.org/details/feature_films",
+      "why": "Thousands of public-domain features.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Prelinger Archives",
+      "creator": "Rick Prelinger",
+      "url": "https://archive.org/details/prelinger",
+      "why": "Thousands of free ephemeral and industrial films.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Screenonline",
+      "creator": "BFI",
+      "url": "http://www.screenonline.org.uk/",
+      "why": "A guide to British film and television history.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Internet Movie Script Database",
+      "creator": "IMSDb",
+      "url": "https://imsdb.com/",
+      "why": "Screenplays of many films, free to read.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "No Film School",
+      "creator": "No Film School",
+      "url": "https://nofilmschool.com/",
+      "why": "Filmmaking craft, gear, and advice.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "StudioBinder Blog",
+      "creator": "StudioBinder",
+      "url": "https://www.studiobinder.com/blog/",
+      "why": "Guides to screenwriting, directing, and cinematography.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Script Lab",
+      "creator": "The Script Lab",
+      "url": "https://thescriptlab.com/",
+      "why": "Screenwriting articles and breakdowns.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "Aperture",
+      "creator": "Aperture Foundation",
+      "url": "https://aperture.org/",
+      "why": "A leading photography publication and foundation.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "LensCulture",
+      "creator": "LensCulture",
+      "url": "https://www.lensculture.com/",
+      "why": "Photography features and a global community.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "magazine",
+      "title": "PetaPixel",
+      "creator": "PetaPixel",
+      "url": "https://petapixel.com/",
+      "why": "Photography news and tutorials.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "International Center of Photography",
+      "creator": "ICP",
+      "url": "https://www.icp.org/",
+      "why": "Exhibitions, education, and a collection.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "George Eastman Museum",
+      "creator": "George Eastman Museum",
+      "url": "https://www.eastman.org/",
+      "why": "One of the oldest museums of photography and film.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Prints & Photographs Online Catalog",
+      "creator": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/",
+      "why": "A vast archive of historical photographs.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "FSA/OWI Photographs",
+      "creator": "Library of Congress",
+      "url": "https://www.loc.gov/pictures/collection/fsa/",
+      "why": "Depression-era images by Dorothea Lange, Walker Evans, and others.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Getty Museum Collection",
+      "creator": "J. Paul Getty Museum",
+      "url": "https://www.getty.edu/art/collection/",
+      "why": "Photographs and other works, searchable online.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "reference",
+      "title": "History of Photography Timeline",
+      "creator": "Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/hd/phot/hd_phot.htm",
+      "why": "A short history of the medium, with images.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "archive",
+      "title": "Niépce’s First Photograph",
+      "creator": "Harry Ransom Center",
+      "url": "https://www.hrc.utexas.edu/niepce-heliograph/",
+      "why": "The oldest surviving camera photograph.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "World Press Photo",
+      "creator": "World Press Photo Foundation",
+      "url": "https://www.worldpressphoto.org/",
+      "why": "The year’s best photojournalism.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "The Ansel Adams Gallery",
+      "creator": "Ansel Adams Gallery",
+      "url": "https://www.anseladams.com/",
+      "why": "Prints and the story of a great landscape photographer.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Vivian Maier",
+      "creator": "Maloof Collection",
+      "url": "https://www.vivianmaier.com/",
+      "why": "The street photographer discovered after her death.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "Strobist",
+      "creator": "David Hobby",
+      "url": "https://strobist.blogspot.com/",
+      "why": "The classic free course in off-camera lighting.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "blog",
+      "title": "The Online Photographer",
+      "creator": "Mike Johnston",
+      "url": "https://theonlinephotographer.typepad.com/",
+      "why": "Essays on photography and the photographic life.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Cambridge in Colour Tutorials",
+      "creator": "Cambridge in Colour",
+      "url": "https://www.cambridgeincolour.com/tutorials.htm",
+      "why": "Clear tutorials on exposure, lenses, and processing.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Digital Photography School",
+      "creator": "Digital Photography School",
+      "url": "https://digital-photography-school.com/",
+      "why": "Tips and tutorials for beginners.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "reading",
+      "type": "site",
+      "title": "Fstoppers",
+      "creator": "Fstoppers",
+      "url": "https://fstoppers.com/",
+      "why": "Photography tutorials and discussion.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Every Frame a Painting",
+      "creator": "Tony Zhou and Taylor Ramos",
+      "url": "https://www.youtube.com/@everyframeapainting",
+      "why": "Video essays on how great films are made.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Nerdwriter",
+      "creator": "Evan Puschak",
+      "url": "https://www.youtube.com/@Nerdwriter1",
+      "why": "Video essays on art, film, and culture.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "video-series",
+      "title": "Lessons from the Screenplay",
+      "creator": "Michael Tucker",
+      "url": "https://www.youtube.com/@LessonsfromtheScreenplay",
+      "why": "Screenwriting lessons drawn from films.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "archive",
+      "title": "Kanopy",
+      "creator": "Kanopy",
+      "url": "https://www.kanopy.com/",
+      "why": "Free films through many public libraries.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "course",
+      "title": "Film Studies",
+      "creator": "Open Culture",
+      "url": "https://www.openculture.com/free_film_courses",
+      "why": "A list of free film courses and lectures.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The Story of Film: An Odyssey",
+      "creator": "Mark Cousins",
+      "year": 2011,
+      "url": "https://www.imdb.com/title/tt1815395/",
+      "why": "A fifteen-hour history of world cinema.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Hearts of Darkness: A Filmmaker’s Apocalypse",
+      "creator": "Hickenlooper and Bahr",
+      "year": 1991,
+      "url": "https://www.imdb.com/title/tt0102103/",
+      "why": "The making of Apocalypse Now.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Finding Vivian Maier",
+      "creator": "John Maloof and Charlie Siskel",
+      "year": 2013,
+      "url": "https://www.imdb.com/title/tt2427134/",
+      "why": "The nanny whose hidden photographs became famous.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "The Salt of the Earth",
+      "creator": "Wim Wenders and Juliano Salgado",
+      "year": 2014,
+      "url": "https://www.imdb.com/title/tt3074214/",
+      "why": "A portrait of photographer Sebastião Salgado.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Bill Cunningham New York",
+      "creator": "Richard Press",
+      "year": 2010,
+      "url": "https://www.imdb.com/title/tt1710308/",
+      "why": "A street photographer of New York fashion.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Faces Places",
+      "creator": "Agnès Varda and JR",
+      "year": 2017,
+      "url": "https://www.imdb.com/title/tt6543706/",
+      "why": "A photographer and a filmmaker travel rural France.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "documentary",
+      "title": "Cameraperson",
+      "creator": "Kirsten Johnson",
+      "year": 2016,
+      "url": "https://www.imdb.com/title/tt5576602/",
+      "why": "A cinematographer’s memoir in footage.",
+      "added": "2026-12-09"
+    },
+    {
+      "section": "watch",
+      "type": "film",
+      "title": "A Personal Journey with Martin Scorsese Through American Movies",
+      "creator": "Martin Scorsese",
+      "year": 1995,
+      "url": "https://www.imdb.com/title/tt0166226/",
+      "why": "A filmmaker on the films that shaped him.",
+      "added": "2026-12-09"
     }
   ]
 }
