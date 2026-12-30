@@ -5,14 +5,16 @@
   "description": "A curated digital museum of knowledge.",
   "type": "commonjs",
   "engines": {
-    "node": "24"
+    "node": "24.x"
   },
   "scripts": {
     "build": "node src/build.js",
     "validate": "node src/build.js --validate",
+    "test": "node --test tests/*.test.js",
     "check-links": "node scripts/check-links.js",
-    "merge": "node scripts/merge-entries.js",
-    "test": "node --test tests/*.test.js"
+    "dedupe": "node scripts/dedupe.js",
+    "dedupe:fix": "node scripts/dedupe.js --fix",
+    "merge": "node scripts/merge.js"
   },
   "dependencies": {
     "dotenv": "^18.0.10"
